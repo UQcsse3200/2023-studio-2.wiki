@@ -2,6 +2,7 @@
 You can use the navigation bar on the right to find the page you're looking for.
 
 **A recommended starting place is [Getting Started](Getting-Started).**
+**For information about the Escaping Earth Game see the [Game-Design-Document](Game Design Document).**
 
 ## Game Engine Links:
 * Entities and Components
