@@ -1,4 +1,3 @@
-STUDIO 2 - Escaping Earth Game
 # Game Goals and Objectives
 ## Game Direction
 You are a lone survivor in a world overcome by zombies, and your only hope for survival is to escape Earth and find another habitable planet. The journey is hard, requiring you to hop from planet to planet to find the right one. In your journey, you must battle foes of increasing strength while your collectors extract materials required for your voyage through the stars. As you defeat enemies, you learn to strategize and you gain the necessary components to upgrade your gear and gain powerups. Along your journey your robot companion can help you in various ways and different strategies can be executed by using the buildables to help defend against enemies.
