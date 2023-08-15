@@ -12,6 +12,7 @@ You are a lone survivor in a world overcome by zombies, and your only hope for s
 * Multiple planets to fly between to advance towards a final goal
 * Top down action with player customization
 * Strategic gameplay for challenging sections - Defensive structure placement, weapon, and vehicle choice for each stage
+
 ## Emotional Goals
 At the beginning of the game and during encounters with zombies or powerful enemies, the players should feel fear/tension as they navigate a world filled with danger and uncertainty, in addition to the timer counting down their demise if they do not complete their tasks in time.
 
@@ -36,6 +37,34 @@ Towards the climax of the game, players should experience moments of hope as the
 Players should be given incentives / rewarded in the form of new cool weapons and abilities for clearing challenging sections of the game / collecting enough rewards for upgrades.
 
 These emotional goals should be woven into the narrative and gameplay to provide users the best experience with this game
+
+# General Gameplay
+<img width="447" alt="general gameplay" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/cdada027-d2a8-49d8-b50a-2e293ba43dfd">
+
+* The player has to defend the extractor from a variety of enemies. 
+
+<img width="447" alt="general gameplay2" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/382aad79-573a-4746-af4f-1bb7f05802a9">
+
+* The player can utilise various weapons, mines, barricades, turrets and terrain advantages. Can have companions operate turrets.
+* The multitude of options given to the player for defending the objective allow the player to utilise their creativity.
+
+<img width="447" alt="general gameplay3" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/a5c5b265-f528-47d8-8323-b441c190cfa2">
+
+* The player has to repair the extractor if it is damaged. The player repair the extractor by activating the repair minigame in close proximity of the extractor.
+
+<img width="447" alt="general gameplay4" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/b17d7c54-ae36-4cbf-9ef3-3825c774b8ff">
+
+* Game over when extractor is destroyed. 
+
+<img width="447" alt="general gameplay5" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/bcc62b63-5932-4ef5-9a33-88a11b153a1e">
+
+* The player can use powerups to increase various abilities. This is done by activating the powerup pickup minigame in close proximity of the powerup.
+*  Powerups can help players progress through difficult sections and let players feel OVERWHELMING POWER/INVINCIBLE.
+
+<img width="447" alt="general gameplay6" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/b69ce0c2-7287-4517-b9f7-43eb705019ee">
+
+* Move to other maps/planets/space stations with space ship minigame/game mode, dodging rocks/debris and fight/flee from pirates/enemies. At the bottom of the screen is the progress bar. This minigame is complete when progress bar reaches 100%
+
 
 # Influences and Concept Art
 (These are examples and not necessarily agreed upon by the design team, also note, our designs and gameplay will be significantly more crude)
