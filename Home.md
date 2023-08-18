@@ -3,7 +3,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 
 **A recommended starting place is [Getting Started](Getting-Started).**
 
-**For information about the Escaping Earth Game see the [Game Design Document](Game-Design-Document).**
+**For information about the Escaping Earth Game see the [Game Design Document](https://github.com/UQcsse3200/2023-studio-2/wiki/Game-Design-Document-%E2%80%90-Studio-2-Escaping-Earth).**
 
 ## Game Engine Links:
 * Entities and Components
