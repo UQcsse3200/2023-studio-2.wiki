@@ -13,6 +13,7 @@ Accessible services are:
 * **Resource Service**: Provides a way to load and access assets from anywhere, while ensuring that the same asset is not loaded more than once.
 * **Input Service**: Provides access to user input.
 * **Time Source**: The recommended way to get the current time or calculate how much time has passed. The time source can be mocked for unit tests to prevent tests being time-dependant.
+* **Game State Service**: A service for managing the global game state, read more [here](https://github.com/UQcsse3200/2023-studio-2/wiki/Managing-Game-State).
 
 ## Adding new Services
 **Read this before you make changes to the service locator!** 
