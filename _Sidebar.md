@@ -2,6 +2,8 @@
 [Home](./)
 
 ## Game Features
+[Game Design Document](https://github.com/UQcsse3200/2023-studio-2/wiki/Game-Design-Document-%E2%80%90-Studio-2-Escaping-Earth)
+
 [Powerups](Powerups)
 
 ## Game Engine
