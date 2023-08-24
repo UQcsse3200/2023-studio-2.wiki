@@ -1,5 +1,5 @@
 ## Overview
-Powerups are a feature that creates a more fun and engaging experience with the game by implementing enhanced abilities to the player.
+[Powerups](https://github.com/UQcsse3200/2023-studio-2/issues/20) are a feature that creates a more fun and engaging experience with the game by implementing enhanced abilities to the player.
 Each powerup has a unique duration and effect. When the duration or effect ends, the player may revert to their standard capabilities until another powerup is engaged.
 
 ## Health Powerup
