@@ -1,6 +1,9 @@
 # Table of Contents
 [Home](./)
 
+## Game Features
+[Powerups](Powerups)
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
