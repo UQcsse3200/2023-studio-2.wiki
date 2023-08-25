@@ -1,1 +1,13 @@
 ## Overview
+[Player Movement](#25) is updated and extended to both normalise diagonal movement and implement a dodge button.
+
+## Diagonal Movement
+Diagonal movement is implemented when the player presses two keys simultaneously (KeyboardPlayerInputComponent). The player will move at the same speed as the four-directional walking (Vector2Utils).
+
+## Dodge Button
+The dodge button (assigned to the space bar) allows the player to move faster and further than regular walking (Vector2Utils). It has a three-second cool-down. The player can dodge up, down, left and right, which is based on the previous direction the player is moving (KeyboardPlayerInputComponent). After dodging, the player is given one second of immunity, however, they are also unable to attack during this time period (PlayerActions). 
+
+## Key Components
+* `diagonal`: 
+* `triggerDodgeEvent`: Implements movement of the player in the direction specified for 200 ms, and applies temporary immunity.
+* `dodge`: Implements three-second cool-down using java.util.TimerTask and java.util.Timer classes
