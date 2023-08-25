@@ -16,7 +16,7 @@ KeyboardPlayerInputComponent class:
 
 Vector2Utils class:
 
-* `DODGE_UP`/`DODGE_LEFT`/`DODGE_DOWN`/`DODGE_RIGHT`: Vector which changes speed from 1 to 5, therefore allowing the player to 'dodge'.
+* `DODGE_UP`/`DODGE_LEFT`/`DODGE_DOWN`/`DODGE_RIGHT`: Vectors which change speed from 1 to 5, therefore allowing the player to 'dodge'.
 
 
 PlayerActions class:
