@@ -8,7 +8,7 @@
 [Powerups](Powerups)
 
 ## Game Designs
-[Main Character Design]
+[Main Character Design](https://github.com/UQcsse3200/2023-studio-2/wiki/Main-Character)
 
 
 ## Game Engine
