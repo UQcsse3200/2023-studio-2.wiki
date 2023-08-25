@@ -6,6 +6,7 @@
 ## Game Features
 
 [Powerups](Powerups)
+[Player Movement](Player Movement)
 
 ## Game Designs
 [Main Character Design]
