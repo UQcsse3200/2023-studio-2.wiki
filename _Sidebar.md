@@ -6,6 +6,7 @@
 ## Game Features
 
 [Powerups](Powerups)
+[Player Movement](Player Movement)
 
 ## Game Designs
 [Main Character Design](https://github.com/UQcsse3200/2023-studio-2/wiki/Main-Character)
