@@ -7,6 +7,10 @@
 
 [Powerups](Powerups)
 
+## Game Designs
+[Main Character Design]
+
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
