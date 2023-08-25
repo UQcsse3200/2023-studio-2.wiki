@@ -1,9 +1,9 @@
-The GameState service is a Java class that represents the current state of a game and facilitates state transitions while ensuring thread safety. It also provides a mechanism for registering and notifying listeners when the state changes.
+The updated `GameState` service represents the current state of a game and facilitates state transitions in a thread-safe way. It also provides a mechanism for registering and notifying listeners when the state changes.
 
 ## Usage
 
 ### 1. Import the GameState 
-Make sure to import the GameState class into your Java project using:
+Import the `GameState` class into your Java project:
 
 ```java
 import com.csse3200.game.services.GameState;
@@ -11,74 +11,62 @@ import com.csse3200.game.services.GameState;
 
 ### 2. Initializing through the ServiceLocator:
 
-The recommended way to initialize and access the GameState service is through the `ServiceLocator` class. The `ServiceLocator` acts as a global registry for core game services, if you are unfamiliar with the `ServiceLocator` please [read more here](https://github.com/UQcsse3200/2023-studio-2/wiki/Service-Locator)
+Initialize and access the GameState service through the `ServiceLocator` class:
 
 **Initialization:**
-After creating an instance of GameState, register it with the 
+To create an instance of `GameState`, register it with the service locator:
+
 ```java
 GameState gameState = new GameState();
 ServiceLocator.registerGameStateService(gameState);
 ```
 
 **Accessing:**
-When you need to access the GameState service, retrieve it from the ServiceLocator:
+Retrieve `GameState` when you need to access the service:
+
 ```java
 GameState gameState = ServiceLocator.getGameStateService();
 ```
-### 3. Setting State Data:
 
-You can set the state data using the setStateData method. Provide a map containing the new state data to be set. This method triggers state change callbacks to notify registered listeners.
+### 3. Updating State Data:
 
-```java
-Map<String, Object> newStateData = new HashMap<>();
-newStateData.put("score", 100);
-newStateData.put("planet", "Mars");
-gameState.setStateData(newStateData);
-```
-
-### 4. Getting State Data:
-To retrieve an immutable copy of the current state data, use the getStateData method.
-```java
-Map<String, Object> currentState = gameState.getStateData();
-```
-Note: The returned map is immutable to ensure thread safety.
-
-### 5. Updating the Existing State:
-To update the existing state in the GameState service, you should follow a sequence of steps that involve getting the current state, making a copy of it, applying updates to the copy, and then setting the modified state back into the GameState. Here's how to do it:
+You can directly set the state data using the `put` method:
 
 ```java
-// 1. get the current state
-Map<String, Object> currentState = gameState.getStateData();
+gameState.put("score", 100);
+gameState.put("planet", "Mars");
+```
+Every put operation to the game state triggers a state change callback, notifying registered listeners.
 
-// 2. make a copy of the state
-Map<String, Object> newState = new HashMap<>(currentState);
+### 4. Retrieving State Data:
 
-// 3. Apply Updates to the Copy:
-int currentScore = (int) newState.get("score");
-int updatedScore = currentScore + 10;
-newState.put("score", updatedScore);
+To retrieve the current state data, use the `get` method.
 
-// 4. Set the updated state
-gameState.setStateData(newState);
+```java
+Object score = gameState.get("score");
 ```
 
-### 6. Registering State Change Listeners:
-You can register listeners that will be notified when the state changes. Implement the StateChangeListener interface and override the onStateChange method with the desired behavior.
+### 5. Registering State Change Listeners:
+
+To be notified when the state changes, register listeners by implementing the `StateChangeListener` interface and overriding the `onStateChange` method:
 
 ```java
 GameState.StateChangeListener listener = newStateData -> {
     // Perform actions based on the new state data
     int newScore = (int) newStateData.get("score");
-    int newLevel = (int) newStateData.get("level");
+    String planet = (String) newStateData.get("planet");
     // ...
 };
 
 gameState.registerStateChangeListener(listener);
 ```
 
-### 7. Unregistering State Change Listeners:
-If you no longer need to listen to state changes, you can unregister a listener using the unregisterStateChangeListener method.
+### 6. Unregistering State Change Listeners:
+
+Unregister a listener if you no longer need to listen to state changes:
 
 ```java
 gameState.unregisterStateChangeListener(listener);
 ```
+
+With these steps, you can use `GameState` to keep track of the current state of your game and react to state changes with the registered listeners.
