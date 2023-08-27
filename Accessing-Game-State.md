@@ -9,7 +9,7 @@ The two key components of the Observer are determining modification behaviour, a
 
 ## 1. State Modification Helper
 The first step is to write a `GameStateInteraction` helper method to outline how and what needs to be modified in the game state.  
-The two primary ways are simply storing the value and overwriting existing data, or modifying the existing data.  
+The two primary ways are simply storing the value and overwriting existing data, or modifying the existing data.   
 Additional helpers must be written in the `GameStateInteraction.java` class file and be public methods of type `void` with up to three input parameters.  
 Some existing helpers already exist and can be used if appropriate and this step can be skipped.  
 
