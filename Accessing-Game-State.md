@@ -51,7 +51,7 @@ private void generateStateListeners() {
 Once the modification behaviour is defined and the listener configured the game state can be freely accessed through the `GameStateObserver` using the `Service Locator`.
 
 ## 1. Accessing Through Service Locator
-#### i.
+#### i. Importing
 Import the `ServiceLocator` and `GameStateObserver` classes into the project.
 ```
 import com.csse3200.game.services.ServiceLocator;
@@ -59,7 +59,6 @@ import com.csse3200.game.services.GameStateObserver;
 ```
 
 #### ii. Accessing ServiceLocator
-
 **Initialising in ServiceLocator** An instance of the `GameStateObserver` needs to be initialised and registered with the `ServiceLocator`
 ```
 GameStateObserver stateObserver = new GameStateObserver();
