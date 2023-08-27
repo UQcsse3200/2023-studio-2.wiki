@@ -13,6 +13,7 @@ The first step is to write a `GameStateInteraction` helper method to outline how
 The two primary ways are simply storing the value and overwriting existing data, or modifying the existing data.  
  
 Additional helpers must be written in the `GameStateInteraction.java` class file and be public methods of type `void` with up to three input parameters.  
+
 Some existing helpers already exist and can be used if appropriate and this step can be skipped.  
 
 #### i. Overwriting Data
@@ -37,6 +38,7 @@ to give a standard beginning header for all similar types and ensure that the na
 
 ## 2. Registering Listener
 Once the method has been created to change to the game state the listener must be configured for the modification call to occur.   
+
 In the `GameStateObserver.java` file there is the `generateStateListeners` method. A listener must be added with the desired name and the created helper method.
 ```
 private void generateStateListeners() {
