@@ -14,7 +14,8 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Events](Event-System)
 * [Service Locator](Service-Locator)
 * [Loading Resources](Loading-Resources): Batch loading game resources through the Resource Service.
-* [Managing Game State](Managing-Game-State): Manage the global state of the game.
+* [Accessing Game State](Accessing-Game-State): Modifying the global state of the game.
+  * [Managing Game State](Managing-Game-State): Manage the global state of the game.
 * [Logging](Logging): 
 * [Unit Testing](Unit-Testing)
 * [Debug Terminal](Debug-Terminal)
