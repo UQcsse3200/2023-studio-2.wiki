@@ -22,6 +22,7 @@
   * [Entity Component System (ECS)](Entity-Component-System-(ECS))
   * [Entities](Entities)
   * [Components](Components)
+  * [Proximity Activation Component](Proximity-Activation-Component)
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
 </details>
