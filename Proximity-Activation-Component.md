@@ -1,6 +1,6 @@
 First see [Components](./Components).
 
-The ```ProximityActivationComponent``` is a custom component used to call an entry method when a tracked entity enters a defined radius around the entity it is applied to and an exit method when a tracked entity exits a defined radius around the entity it is applied to.
+The ```ProximityActivationComponent``` is a custom component used to call an entry method when a tracked entity enters a defined radius and an exit method when a tracked entity exits a defined radius.
 
 An entity will only call the entry method once for the period of time it is within the defined radius. Similarly, an entity outside of the defined radius will only call the exit method once (immediately after exiting the radius).
 
