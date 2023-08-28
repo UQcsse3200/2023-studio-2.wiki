@@ -1,4 +1,4 @@
-The updated `GameState` service represents the current state of a game and facilitates state transitions in a thread-safe way. It also provides a mechanism for registering and notifying listeners when the state changes.
+The `GameState` service represents the current state of a game and facilitates state transitions in a thread-safe way. It also provides a mechanism for registering and notifying listeners when the state changes.
 
 ## Usage
 
@@ -9,23 +9,15 @@ Import the `GameState` class into your Java project:
 import com.csse3200.game.services.GameState;
 ```
 
-### 2. Initializing through the ServiceLocator:
+### 2. Initialising the GameState:
 
-Initialize and access the GameState service through the `ServiceLocator` class:
+Initialise and access the GameState service:
 
-**Initialization:**
-To create an instance of `GameState`, register it with the service locator:
+**Initialisation:**
+Create an instance of `GameState`r:
 
 ```java
 GameState gameState = new GameState();
-ServiceLocator.registerGameStateService(gameState);
-```
-
-**Accessing:**
-Retrieve `GameState` when you need to access the service:
-
-```java
-GameState gameState = ServiceLocator.getGameStateService();
 ```
 
 ### 3. Updating State Data:
