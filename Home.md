@@ -14,7 +14,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Events](Event-System)
 * [Service Locator](Service-Locator)
 * [Loading Resources](Loading-Resources): Batch loading game resources through the Resource Service.
-* [Accessing Game State](Accessing-Game-State): Modifying the global state of the game.
+* [Managing Game State](Managing-Game-State): Modifying and managing the global state of the game.
   * [Storing Game State](Storing-Game-State): Store the global state of the game.
 * [Inter-Planetary Travel](https://github.com/UQcsse3200/2023-studio-2/wiki/Inter%E2%80%90Planetary-Travel)
 
