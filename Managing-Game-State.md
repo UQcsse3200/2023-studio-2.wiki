@@ -2,7 +2,7 @@ The access and update of the global game state `GameState` is facilitated throug
 
 Modification is obtained through `Event` triggers with the `GameStateObserver` acting as a Service Event Listener.  
 
-The two key components of the Observer are determining modification behaviour, and accessing state data including updating and getting.
+The two key components of the Observer are determining modification behaviour, and managing state data including updating and getting.
 
 
 # Modification Behaviour
