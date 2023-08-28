@@ -13,9 +13,6 @@ import com.csse3200.game.services.GameState;
 
 Initialise and access the GameState service:
 
-**Initialisation:**
-Create an instance of `GameState`r:
-
 ```java
 GameState gameState = new GameState();
 ```
