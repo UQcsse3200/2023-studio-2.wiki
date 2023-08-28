@@ -21,7 +21,7 @@ Some existing helpers already exist and can be used if appropriate and this step
 public void replaceResource(String resourceKey, int resourceAmount) {
     this.put(resourceKey, resourceAmount);
 }
-```java
+```
 
 #### ii. Modifying Existing Data
 ```java
