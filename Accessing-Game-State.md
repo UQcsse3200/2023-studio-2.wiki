@@ -17,14 +17,14 @@ Additional helpers must be written in the `GameStateInteraction.java` class file
 Some existing helpers already exist and can be used if appropriate and this step can be skipped.  
 
 #### i. Overwriting Data
-```
+```java
 public void replaceResource(String resourceKey, int resourceAmount) {
     this.put(resourceKey, resourceAmount);
 }
-```
+```java
 
 #### ii. Modifying Existing Data
-```
+```java
 public void modifyResource(String resourceKey, int changeAmount) {
     Object value = gameState.get(resourceKey);
     int amount = value == null ? 0 : (int) value;
@@ -40,7 +40,7 @@ to give a standard beginning header for all similar types and ensure that the na
 Once the method has been created to change to the game state the listener must be configured for the modification call to occur.   
 
 In the `GameStateObserver.java` file there is the `generateStateListeners` method. A listener must be added with the desired name and the created helper method.
-```
+```java
 private void generateStateListeners() {
     this.addListener("resourceAdd", stateInteraction::updateResource);
 }
@@ -53,33 +53,33 @@ Once the modification behaviour is defined and the listener configured the game 
 ## 1. Accessing Through Service Locator
 #### i. Importing
 Import the `ServiceLocator` and `GameStateObserver` classes into the project.
-```
+```java
 import com.csse3200.game.services.ServiceLocator;
 import com.csse3200.game.services.GameStateObserver;
 ```
 
 #### ii. Accessing ServiceLocator
 **Initialising in ServiceLocator** An instance of the `GameStateObserver` needs to be initialised and registered with the `ServiceLocator`
-```
+```java
 GameStateObserver stateObserver = new GameStateObserver();
 ServiceLocator.registerGameStateObserverService(stateObserver);
 ```
 
 **Accessing the ServiceLocator** Once initialised the `GameStateObserver` can then be accessed anytime when needed.
-```
+```java
 GameStateObserver stateObserver = ServiceLocator.getGameStateObserverService();
 ```
 
 ## 2. Updating Data (Calling Triggers)
 Once accessed triggers can then be called to modify state data. This is done by triggering the specific event name outlined when registering the listener with appropriate parameters.
-```
+```java
 GameStateObserver stateObserver = ServiceLocator.getGameStateObserverService()
 stateObserver.trigger("resourceAdd", "Unobtanium", 100);
 ```
 
 ## 3. Reading Data 
 Data can also be directly accessed straight from the game state through its key by calling `getStateData`.
-```
+```java
 GameStateObserver stateObserver = ServiceLocator.getGameStateObserverService()
 stateObserver.getStateData("Unobtanium");
 ```
