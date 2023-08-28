@@ -1,5 +1,5 @@
 ## Ship: Central Hub for Survival
-The ship isn't just a vessel to carry you through space — it's your lifeline and central hub for survival. Onboard, you'll find critical resources, upgrade stations, and an interface to manage and monitor the Extractors that ensure your journey's success.
+The ship isn't just a vessel to carry you through space — it's your lifeline and central hub for survival. It is your anchor to escape from a collapsing planet.
 
 ## Extractors: Gathering Resources for Survival
 
@@ -12,19 +12,17 @@ Extractors have been designed to collect essential resources from various source
 
 2. **Autonomous Operation:** Extractors function autonomously, allowing players to focus on other activities while resources are collected in the background.
 
-3. **Ship Maintenance:** Extractors allocate resources to automatically repair and maintain the spaceship's systems, ensuring its functionality despite damage sustained during encounters with enemies or unforeseen challenges.
-
-4. **Resource Management:** Players must strategically manage the allocation of collected resources, deciding between ship repairs, upgrades, and contributions to the development of the virus cure.
+3. **Resource Management:** Players must strategically manage the allocation of collected resources, deciding between ship repairs, upgrades, and contributions to the development of the virus cure.
 
 **Gameplay Interaction:**
 
 - Players can monitor the efficiency and status of extractors.
-- Resource allocation decisions affect ship maintenance, upgrades, and progression.
+- Resource allocation decisions affect ship refueling, upgrades, and progression.
 - Extractor challenges and emergent events keep players engaged with this essential game feature.
 
 ## Extractor Models
 
-Extractors come in various models, each with its own specifications, efficiency rates, and resource collection capabilities. As players progress through the game, they might unlock and upgrade different extractor models, enhancing resource collection and ship maintenance efficiency.
+Extractors come in various models, each with its specifications, efficiency rates, and resource collection capabilities. As players progress through the game, they might unlock and upgrade different extractor models, enhancing resource collection and ship maintenance efficiency.
 
 ## Extractor Upgrades
 
