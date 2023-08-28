@@ -1,4 +1,4 @@
-First see [Components](./components) and [AtlasRenderComponent](./atlas-render-component)
+First see [Components](./components) and [Atlas Render Component](./atlas-render-component)
 
 The `JoinableComponent` is a custom render component used to selectively change an entities texture and collision shape depending on its' neighboring entities.
 
