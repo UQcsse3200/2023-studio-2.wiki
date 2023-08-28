@@ -47,7 +47,7 @@ private void generateStateListeners() {
 ```
 
 
-# Accessing State Data
+# Managing State Data
 Once the modification behaviour is defined and the listener configured the game state can be freely accessed through the `GameStateObserver` using the `Service Locator`.
 
 ## 1. Accessing Through Service Locator
