@@ -4,8 +4,8 @@
 import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 ```
-####The "Space" button is introduced as part of the main menu. When clicked, it triggers a specific event.
-__```
+#### The "Space" button is introduced as part of the main menu. When clicked, it triggers a specific event.
+```
 TextButton SpaceBtn = new TextButton("Space", skin);__
 SpaceBtn.addListener(__
     new ChangeListener() {__
@@ -16,10 +16,11 @@ SpaceBtn.addListener(__
         }
     });```
 
-#####  Alignment and Staging
+####  Alignment and Staging
 
-```table.add(SpaceBtn).padTop(15f);
-                table.add(title);
-ˇ stage.addActor(title);
-                stage.addActor(table);```
+```
+table.add(SpaceBtn).padTop(15f);
+table.add(title);
+stage.addActor(title);
+stage.addActor(table);```
 
