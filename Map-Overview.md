@@ -8,8 +8,7 @@ The map was created using a software known as Tiled Map Editor. This allows us t
 ![buch-outdoor](https://github.com/UQcsse3200/2023-studio-2/assets/140146232/83002a0d-090d-4af7-bccb-b442d911e6d3)
 
 
-The above was tile set that was selected for use for the Earth Game Areas, as it was felt that is best represented visually what the story was trying to present.
-
+The above was tile set that was selected for use for the Earth Game Areas, as it was felt that is best represented visually what the story was trying to present (this tile set was provided with the download of the Tiled Map Editor software).
 
 <img width="1512" alt="Screenshot 2023-08-30 at 11 35 24 am" src="https://github.com/UQcsse3200/2023-studio-2/assets/140146232/d87ff993-baab-4d60-957d-2db1401e3af0">
 
