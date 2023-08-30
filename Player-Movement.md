@@ -11,7 +11,7 @@ The dodge button (assigned to the space bar) allows the player to move faster an
 KeyboardPlayerInputComponent class:
 
 * `diagonal`: Implements diagonal movement of the player.
-* `triggerDodgeEvent`: Implements movement of the player in the direction specified for 200 ms, and applies temporary immunity.
+* `triggerDodgeEvent`: Implements movement of the player in the direction specified for 200 ms (using java.util.TimerTask and java.util.Timer classes) and applies temporary immunity.
 * `dodge`: Implements three-second cool-down using java.util.TimerTask and java.util.Timer classes.
 
 Vector2Utils class:
