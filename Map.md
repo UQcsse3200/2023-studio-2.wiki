@@ -23,8 +23,8 @@ As seen in the screenshot above, the map was manually created. An important aspe
 The layers will be very important when implementing the code for the adding collisions to the environmental obstacles. We created a specific layer that the obstacles were placed on, and this specific layer was later retrieved when coding and used to add collisions to.
 
 
-- Add use of Obstacles in envrionment
-
-- Add camera that follows player.
+- Add use of Obstacles in environment
 
 The camera tracking was added as a component of the main game screen itself. It gets a player entity from the currently loaded game area, and sets the camera to track this player. Our method can easily be extended to follow different entities, or dynamically assigned and manipulated as needed.
+- Talk about zoom, camera bounds
+
