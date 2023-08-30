@@ -14,11 +14,10 @@ SpaceBtn.addListener(__
             logger.debug("Space button clicked");__
             entity.getEvents().trigger("space");
         }
-    });
+    });   
 ```
 
 ####  Alignment and Staging
-
 ```
 table.add(SpaceBtn).padTop(15f);
 table.add(title);
