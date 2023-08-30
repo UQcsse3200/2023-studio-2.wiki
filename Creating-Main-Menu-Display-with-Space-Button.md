@@ -25,10 +25,8 @@ SpaceBtn.addListener(__
 
 ### Alignment and Spacing
 
-```
-table.add(SpaceBtn).padTop(15f);
+```table.add(SpaceBtn).padTop(15f);
 table.add(title);
 stage.addActor(title);
-stage.addActor(table);
-```
+stage.addActor(table);```
 
