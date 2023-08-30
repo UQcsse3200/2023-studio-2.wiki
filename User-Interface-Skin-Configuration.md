@@ -17,7 +17,7 @@ The KenVector Future Plus UI skin is a comprehensive graphical user interface (U
 
 ## Styles
 
-- Bitmap Fonts
+## Bitmap Fonts
 
 thick_black: A bitmap font with a bold appearance. It is suitable for headings and other prominent text.
 
@@ -31,7 +31,7 @@ title_black: A distinctive bitmap font with bold characters, suitable for titles
 
 title_white: Similar to title_black but with white characters.
 
-- Colors
+## Colors
 The skin defines several color presets:
 
 black: Hex color code: #000000ff.
@@ -44,7 +44,7 @@ orange: Hex color code: #e86a17ff.
 
 white: Hex color code: #fbffffff.
 
-- Tinted Drawables
+## Tinted Drawables
 
 The skin includes tinted drawables that can be used for various components:
 
@@ -58,7 +58,7 @@ orange_progress_v: Vertical version of orange_progress.
 
 grey_button_hover: A tinted button background with a light gray color, used for button hover effects.
 
-- Button Styles
+## Button Styles
 
 default: A button style with various states:
 
@@ -70,7 +70,7 @@ over: grey_button_hover
 
 orange: Similar to default, but with different colors for various states.
 
-- CheckBox Styles
+## CheckBox Styles
 
 default: A checkbox style with default and selected states:
 
@@ -88,7 +88,7 @@ cross_default: A checkbox style with a cross mark for default and selected state
 
 cross_orange: Similar to cross_default but with an orange cross mark.
 
--ImageTextButton Styles
+## ImageTextButton Styles
 default: A style for buttons that include both an image and text. It uses the thick_black font.
 
 Label Styles
@@ -103,13 +103,13 @@ small: A label style with thin white font, suitable for smaller text.
 
 large: A label style with a thicker black font, suitable for larger text.
 
-- List Styles
+## List Styles
 
 default: A list style with thin white font and customizable colors for selected and unselected items.
 
 orange: Similar to default but with different colors.
 
-- ProgressBar Styles
+## ProgressBar Styles
 
 default-horizontal: A horizontal progress bar style with default background and knob.
 
@@ -119,19 +119,19 @@ orange-horizontal: Similar to default-horizontal but with an orange knob.
 
 orange-vertical: Similar to default-vertical but with an orange knob.
 
-- ScrollPane Styles
+## ScrollPane Styles
 
 default: A scroll pane style with squareBlue scroll knobs.
 
 orange: Similar to default but with squareRed scroll knobs.
 
-- SelectBox Styles
+## SelectBox Styles
 
 default: A select box style with thin white font, suitable for dark backgrounds.
 
 orange: Similar to default but with different colors.
 
-- Slider Styles
+## Slider Styles
 
 default-horizontal: A horizontal slider style with default background and squareBlue knob.
 
@@ -141,27 +141,27 @@ orange-horizontal: Similar to default-horizontal but with a squareRed knob.
 
 orange-vertical: Similar to default-vertical but with a squareRed knob.
 
-- TextButton Styles
+## TextButton Styles
 
 default: A text button style with thin_white font and customizable colors for different states.
 
 orange: Similar to default but with different colors.
 
-- TextField Styles
+## TextField Styles
 
 default: A text field style with thin_white font and customizable background colors for focused and unfocused states.
 
-TextTooltip Styles
+## TextTooltip Styles
 
 default: A tooltip style with a blue_button05 background.
 
 orange: Similar to default but with a red_button05.9 background.
 
-- Tree Styles
+## Tree Styles
 
 default: A tree style with grey_arrowDownGrey for expansion icons and grey_arrowDownWhite for collapse icons.
 
-- Window Styles
+## Window Styles
 
 default: A window style with metalPanel_red background and thick_white title font.
 
