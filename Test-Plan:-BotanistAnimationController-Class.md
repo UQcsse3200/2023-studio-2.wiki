@@ -2,21 +2,21 @@
 This wiki provides documentation for the BotanistAnimationControllerTest class, which is used to test the functionality of the BotanistAnimationController component in the game. This test class ensures that the animation controller correctly triggers animations based on events.
 
 # Table of Contents
-[Introduction](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#introduction)
+[Introduction](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#introduction)
 
-[Test Setup](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#test-setup)
+[Test Setup](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#test-setup)
 
-[Test Cases](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#test-cases)
+[Test Cases](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#test-cases)
 
-[Test Case 1: animateWander](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#test-case-1-animatewander)
+[Test Case 1: animateWander](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Classtest-case-1-animatewander)
 
-[Test Case 2: animateIdle](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#test-case-2-animateidle)
+[Test Case 2: animateIdle](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Classtest-case-2-animateidle)
 
-[Test Case 3: setDirection](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#test-case-3-setdirection)
+[Test Case 3: setDirection](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#test-case-3-setdirection)
 
-[Mock Entity Class](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#mock-entity-class)
+[Mock Entity Class](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#mock-entity-class)
 
-[Conclusion](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#conclusion)
+[Conclusion](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#conclusion)
 
 # Introduction
 The BotanistAnimationController is a component responsible for controlling the animation of a botanist NPC entity. It listens to relevant events and triggers animations accordingly. The purpose of this test class is to verify that the animation controller behaves as expected when handling events.
