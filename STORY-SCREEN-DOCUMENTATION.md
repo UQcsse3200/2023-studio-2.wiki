@@ -44,6 +44,14 @@ Scene 6
 
 The StoryScreen class serves as the primary game screen responsible for displaying the game's storyline and managing game-related services, including rendering, input handling, and asset management.
 
+<img width="710" alt="Screenshot 2023-08-31 at 2 26 26 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/43418125-a8b2-42d8-8703-205a72732ae4">
+
+<img width="710" alt="Screenshot 2023-08-31 at 2 27 22 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/dd2fe8a7-544e-4a20-b664-18539ae7eafe">
+
+<img width="721" alt="Screenshot 2023-08-31 at 2 27 57 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/9da5f989-2165-4e62-ad9d-d552b6b57b25">
+
+
+
 ## Constructor
 
 <img width="354" alt="Screenshot 2023-08-31 at 1 12 54 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/a9987c62-3dc9-43d9-8540-5b552346f01a">
