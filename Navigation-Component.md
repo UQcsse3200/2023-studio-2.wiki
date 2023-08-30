@@ -87,7 +87,7 @@ public class Navigation extends GameArea {
 }
 ```
 
-Level Component
+### Level Component
 ```
 // ... (import statements)
 
