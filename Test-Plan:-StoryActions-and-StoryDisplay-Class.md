@@ -3,19 +3,19 @@
 This wiki page outlines the test plan for the implementation and testing of the StoryDisplayTest and StoryActionsTest classes in the game codebase.
 
 ## Table of contents
-[Story Display ](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#story-display-storydisplaytest)
+[Story Display ](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-StoryActions-and-StoryDisplay-Class#story-display-storydisplaytest)
 
-[Story Actions](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#story-actions-storyactionstest)
+[Story Actions](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-StoryActions-and-StoryDisplay-Class#story-actions-storyactionstest)
 
-[Implementation Details ](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#implementation-details)
+[Implementation Details ](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-StoryActions-and-StoryDisplay-Class#implementation-details)
 
-[Test Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#test-plan)
+[Test Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-StoryActions-and-StoryDisplay-Class#test-plan)
 
-[Test Case 1](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#test-case-1-testing-story-scene-navigation)
+[Test Case 1](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-StoryActions-and-StoryDisplay-Class#test-case-1-testing-story-scene-navigation)
 
-[Test case 2](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#test-case-2-testing-cleanup)
+[Test case 2](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-StoryActions-and-StoryDisplay-Class#test-case-2-testing-cleanup)
 
-[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#contributors)
+[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-StoryActions-and-StoryDisplay-Class#contributors)
 
 ## Story Display (StoryDisplayTest)
 
