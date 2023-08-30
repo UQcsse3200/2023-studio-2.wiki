@@ -4,13 +4,13 @@ The MainMenuDisplay and  class is a UI component responsible for displaying the 
 
 ## Table of Contents
 
-[Adding Images](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#adding-images)
+[Adding Images](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#adding-images)
 
-[Methods](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#methods)
+[Methods](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#methods)
 
-[Dependencies](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#dependencies)
+[Dependencies](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#dependencies)
 
-[Contributors](https://chat.openai.com/#contributors)
+[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#contributors)
 
 ## Adding Images
 
