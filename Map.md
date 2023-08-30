@@ -26,3 +26,5 @@ The layers will be very important when implementing the code for the adding coll
 - Add use of Obstacles in envrionment
 
 - Add camera that follows player.
+
+The camera tracking was added as a component of the main game screen itself. It gets a player entity from the currently loaded game area, and sets the camera to track this player. Our method can easily be extended to follow different entities, or dynamically assigned and manipulated as needed.
