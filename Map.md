@@ -3,11 +3,19 @@ The map is a visual aspect that allows the player to be immersed deeper in the g
 # How the Map was Designed
 
 The map was created using a software known as Tiled Map Editor. This allows us to generate a completely custom map exactly how we envision it to be. It allows us to import a variety of .png files to create custom tiles. 
+
 ![buch-outdoor](https://github.com/UQcsse3200/2023-studio-2/assets/140146232/83002a0d-090d-4af7-bccb-b442d911e6d3)
 
 The above was tile set that was selected for use for the Earth Game Areas, as it was felt that is best represented visually what the story was trying to present.
 
-- Add Map design Descisons
+<img width="1512" alt="Screenshot 2023-08-30 at 11 35 24 am" src="https://github.com/UQcsse3200/2023-studio-2/assets/140146232/d87ff993-baab-4d60-957d-2db1401e3af0">
+
+As seen in the screenshot above, the map was manually created. An important aspect of desiging the map was the use of different layers as seen below.
+
+<img width="334" alt="Screenshot 2023-08-30 at 11 36 49 am" src="https://github.com/UQcsse3200/2023-studio-2/assets/140146232/68677c78-6e34-43b1-a9b0-2223517173e0">
+
+The layers will be very important when implementing the code for the adding collisions to the environmental obstacles.
+
 
 - Add use of Obstacles in envrionment
 
