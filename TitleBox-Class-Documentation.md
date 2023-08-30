@@ -8,17 +8,17 @@ The TitleBox class is a custom dialog box designed for use in the [GdxGame] appl
 
 ## Table of Contents
 
-[Usage](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#usage)
+[Usage](https://github.com/UQcsse3200/2023-studio-2/wiki/TitleBox-Class-Documentation#usage)
 
-[Constructor](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#usage)
+[Constructor](https://github.com/UQcsse3200/2023-studio-2/wiki/TitleBox-Class-Documentation#usage)
 
-[Methods](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#methods)
+[Methods](https://github.com/UQcsse3200/2023-studio-2/wiki/TitleBox-Class-Documentation#methods)
 
-[Event Handling](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#event-handling)
+[Event Handling](https://github.com/UQcsse3200/2023-studio-2/wiki/TitleBox-Class-Documentation#event-handling)
 
-[Example Usage](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#example-usage)
+[Example Usage](https://github.com/UQcsse3200/2023-studio-2/wiki/TitleBox-Class-Documentation#example-usage)
 
-[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#contributors)
+[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/TitleBox-Class-Documentation#contributors)
 
 ## Usage
 The TitleBox class can be used to display a dialog box with a title, a story description, and a start button. It's typically used to introduce the game's storyline to the player and allows them to begin the game when ready.
