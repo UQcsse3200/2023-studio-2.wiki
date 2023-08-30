@@ -1,10 +1,17 @@
 ## Ship: Central Hub for Survival
 The ship isn't just a vessel to carry you through space — it's your lifeline and central hub for survival. It is your anchor to escape from a collapsing planet.
 
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/08abd40d-64ba-49e3-985d-c36fdb3d6aa3)
+
 ## Extractors: Gathering Resources for Survival
 
 **Overview:**
 Extractors have been designed to collect essential resources from various sources encountered in space. These resources are crucial for the ship's operation, repair, upgrades, and even contributing to the development of a cure for the deadly virus.
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/d7d4f221-fcfb-4b5c-8a66-e8e95a8e8928)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/ee73ceaa-1b1e-43f6-99bf-b080f0d9e494)
+
+Normal and Broken Extractor images
 
 **Key Responsibilities:**
 
