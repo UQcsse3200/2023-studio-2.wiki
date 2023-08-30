@@ -25,6 +25,14 @@ The layers will be very important when implementing the code for the adding coll
 
 - Add use of Obstacles in environment
 
+![demo_camera_final](https://github.com/UQcsse3200/2023-studio-2/assets/34469720/2f51e5d8-9c26-44cd-9158-2541a62e0a60)
+
+
 The camera tracking was added as a component of the main game screen itself. It gets a player entity from the currently loaded game area, and sets the camera to track this player. Our method can easily be extended to follow different entities, or dynamically assigned and manipulated as needed.
+
+
+
 - Talk about zoom, camera bounds
+
+
 
