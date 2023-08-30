@@ -2,7 +2,8 @@
 
 The TitleBox class is a custom dialog box designed for use in the [GdxGame] application. It serves as an introductory dialog box that presents a game's story and allows the user to start the game. This class extends the LibGDX Dialog class and provides a structured and visually appealing way to present game-related information.
 
-![Screenshot 2023-08-31 at 12 50 16 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/fcdaa968-d490-4f2a-895a-256fc122d7f7)
+<img width="1212" alt="Screenshot 2023-08-31 at 1 01 22 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/de747785-83a7-4177-a628-142a0fac5bee">
+
 
 
 ## Table of Contents
