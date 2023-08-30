@@ -60,11 +60,12 @@ import com.csse3200.game.services.GameStateObserver;
 
 #### ii. Accessing ServiceLocator
 **Initialising in ServiceLocator:** An instance of the `GameStateObserver` needs to be initialised and registered with the `ServiceLocator`  
-**Note:** Please note that the `GameStateObserver` has already been initialised as part of the `MainGameScreen` and does not need to be redone.
 ```java
 GameStateObserver stateObserver = new GameStateObserver();
 ServiceLocator.registerGameStateObserverService(stateObserver);
 ```
+
+**Note:** Please note that the `GameStateObserver` has already been initialised as part of the `MainGameScreen` and does not need to be redone.
 
 **Accessing the ServiceLocator:** Once initialised the `GameStateObserver` can then be accessed anytime when needed.
 ```java
