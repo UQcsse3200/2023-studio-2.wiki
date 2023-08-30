@@ -11,8 +11,18 @@ The component sends an amount of a specific resource to the gamestate each tick 
 
 If the component is in an entity with a ``CombatStatsComponent``, it will only produce resources when health is above 0.
 
-# Construction
+## Construction
 A production component is constructed with the following args:
 - ``Produces``: The Resource enum variant this component produces.
 - ``Tickrate``: The amount of seconds between ticks.
 - ``Ticksize``: The amount of resources to produce on each tick.
+
+# Resource Display
+The ``ResourceDisplay`` class is useful for quickly creating various resource bars, depending on what resources the user will need in a level. It can be initialized with no arguments, and utilizes the builder pattern to quickly add resources. For example:
+```
+ResourceDisplay resourceDisplayComponent = new ResourceDisplay()
+    .withResource(Resource.Durasteel)
+    .withResource(Resource.Solstite)
+    .withResource(Resource.Nebulite);
+```
+will produce a resource bar in the bottom right corner with the three resources, durasteel, solstite, and nebulite.
