@@ -5,7 +5,7 @@ The MainMenuDisplay class is a UI component that displays the main menu of the g
 # Getting Started
 To integrate the MainMenuDisplay into your game, follow these steps:
 
-### ### 1. Add the necessary imports at the beginning of your class:
+##### 1. Add the necessary imports at the beginning of your class:
 ```
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
@@ -16,7 +16,7 @@ import org.slf4j.LoggerFactory;
 // ... other imports ...
 ```
 
-### ### 2. Create an instance of the MainMenuDisplay class in your game code:
+##### 2. Create an instance of the MainMenuDisplay class in your game code:
 ```
 MainMenuDisplay mainMenu = new MainMenuDisplay();
 mainMenu.create();
