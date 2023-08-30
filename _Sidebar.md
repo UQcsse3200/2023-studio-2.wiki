@@ -14,6 +14,8 @@
 ## Game Designs
 [Main Character Design](https://github.com/UQcsse3200/2023-studio-2/wiki/Main-Character)
 
+[Map Overview](https://github.com/UQcsse3200/2023-studio-2/wiki/Map-Overview)
+
 ## Game Engine Components
 [Damage Texture Component](https://github.com/UQcsse3200/2023-studio-2/wiki/Damage-Texture-Component)
 
