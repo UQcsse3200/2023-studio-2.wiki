@@ -7,17 +7,17 @@ The Botanist NPC is a non-playable character in the game developed by [Your Game
 
 ## Table of Contents
 
-[Description](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#description)
+[Description](https://github.com/UQcsse3200/2023-studio-2/wiki/Botanist-NPC#description)
 
-[Characteristics](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#characteristics)
+[Characteristics](https://github.com/UQcsse3200/2023-studio-2/wiki/Botanist-NPC#characteristics)
 
-[Code Implementation](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#code-implementation)
+[Code Implementation](https://github.com/UQcsse3200/2023-studio-2/wiki/Botanist-NPC#code-implementation)
 
-[In Game Role](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#in-game-role)
+[In Game Role](https://github.com/UQcsse3200/2023-studio-2/wiki/Botanist-NPC#in-game-role)
 
-[Trivia](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#trivia)
+[Trivia](https://github.com/UQcsse3200/2023-studio-2/wiki/Botanist-NPC#trivia)
 
-[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#contributors)
+[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/Botanist-NPC#contributors)
 
 
 
