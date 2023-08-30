@@ -23,7 +23,8 @@ SpaceBtn.addListener(__
         }
     });   
 
-###  Alignment and Staging
+### Alignment and Spacing
+
 ```
 table.add(SpaceBtn).padTop(15f);
 table.add(title);
