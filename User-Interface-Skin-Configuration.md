@@ -8,11 +8,11 @@ The KenVector Future Plus UI skin is a comprehensive graphical user interface (U
 
 ## Table of Contents
 
-[Overview](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#overview)
+[Overview](https://github.com/UQcsse3200/2023-studio-2/wiki/User-Interface-Skin-Configuration#overview)
 
-[Styles](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#styles)
+[Styles](https://github.com/UQcsse3200/2023-studio-2/wiki/User-Interface-Skin-Configuration#styles)
 
-[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#contributors)
+[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/User-Interface-Skin-Configuration#contributors)
 
 
 ## Styles
