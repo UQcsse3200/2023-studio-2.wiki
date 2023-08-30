@@ -14,6 +14,7 @@
 
 ## Game Engine Components
 [Damage Texture Component](https://github.com/UQcsse3200/2023-studio-2/wiki/Damage-Texture-Component)
+[Interaction Controller and Interactable Components](https://github.com/UQcsse3200/2023-studio-2/wiki/Entity-Interactions)
 
 ## Game Engine
 [Getting Started](Getting-Started)
