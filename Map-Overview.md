@@ -30,8 +30,12 @@ The layers will be very important when implementing the code for the adding coll
 The camera tracking was added as a component of the main game screen itself. It gets a player entity from the currently loaded game area, and sets the camera to track this player. Our method can easily be extended to follow different entities, or dynamically assigned and manipulated as needed.
 
 
+The camera limiting code ensures that the camera doesn't move beyond specific boundaries, keeping the player's view within the playable area.
+To limit the camera's movement, we calculate the maximum x and y coordinates based on the map dimensions and the camera's viewport width and height.
 
-- Talk about zoom, camera bounds
+The game also features a zoom functionality that allows players to adjust the camera's field of view. Zooming in and out enhances the player's perspective and helps in exploring the game environment in different scales.
+
+The CameraComponent class includes keyboard controls for zooming. The "+" and "-" keys are used to zoom in and out, respectively. The zoom level is adjusted by modifying the camera's viewport width and height.
 
 
 
