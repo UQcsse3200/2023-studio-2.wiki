@@ -10,12 +10,12 @@ The obstacle minigame feature is implemented in the game as an immersive experie
 
 ***
 # Player Guide
-The player can do basic movements with the ship using the arrow keys as follows:
+The player can do basic movements with the ship using the arrow keys as follows: <br>
 
-→ Move Right
-← Move Left
-↑ Move Up
-↓ Move Down
+→ Move Right<br>
+← Move Left<br>
+↑ Move Up<br>
+↓ Move Down<br>
 
 ***
 # Code Documentation
