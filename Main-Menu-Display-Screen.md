@@ -51,3 +51,7 @@ mainMenu.getEntity().getEvents().on("space", () -> {
 # Conclusion
 The MainMenuDisplay class provides an organized way to display the main menu of your game. By following the steps outlined in this document, you can integrate and customize the main menu according to your game's requirements.
 
+# Contributor
+@24msingh24
+
+
