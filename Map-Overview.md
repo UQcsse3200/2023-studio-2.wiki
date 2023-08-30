@@ -24,6 +24,8 @@ The layers will be very important when implementing the code for the adding coll
 
 - Add use of Obstacles in environment
 
+# Camera Implementation
+
 ![demo_camera_final](https://github.com/UQcsse3200/2023-studio-2/assets/34469720/2f51e5d8-9c26-44cd-9158-2541a62e0a60)
 
 
