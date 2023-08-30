@@ -5,17 +5,17 @@ The StoryScreen class is a critical component of the GdxGame application. This c
 
 ## Table of Contents
 
-[Story Scene ](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#story-scene)
+[Story Scene ](https://github.com/UQcsse3200/2023-studio-2/wiki/STORY-SCREEN-DOCUMENTATION#story-scene)
 
-[Usage](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#usage)
+[Usage](https://github.com/UQcsse3200/2023-studio-2/wiki/STORY-SCREEN-DOCUMENTATION#usage)
 
-[Constructor](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#constructor)
+[Constructor](https://github.com/UQcsse3200/2023-studio-2/wiki/STORY-SCREEN-DOCUMENTATION#constructor)
 
-[Methods](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#methods)
+[Methods](https://github.com/UQcsse3200/2023-studio-2/wiki/STORY-SCREEN-DOCUMENTATION#methods)
 
-[Dependencies](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#dependencies)
+[Dependencies](https://github.com/UQcsse3200/2023-studio-2/wiki/STORY-SCREEN-DOCUMENTATION#dependencies)
 
-[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/_new#contributors)
+[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/STORY-SCREEN-DOCUMENTATION#contributors)
 
 
 # Story Scene
