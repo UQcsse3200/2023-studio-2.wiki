@@ -24,11 +24,40 @@ The layers will be very important when implementing the code for adding collisio
 
 # Adding Collisions to Environmental Obstacles
 
-When designing the map in the Tiled Map Editor, a collision box can be defined for a particular tile texture. This information will be stored in the .tsx file by using getObjects() on a tile. The particular information we use is the relative X and Y coordinates of the box from the top left corner of the tile and the width and height of the collision box.
+When designing the map in the Tiled Map Editor, a collision box can be defined for a particular tile texture. This information will be stored in the .tsx file by using `getObjects()` on a tile. The particular information we use is the relative X and Y coordinates of the box from the top left corner of the tile and the width and height of the collision box.
 
-Once the values of the collision box have been retrieved, the ObstacleFactory creates an Entity on the OBSTACLE PhysicsLayer and then modifies the default collision box using the retrieved values. As the default tile size in LibGDX is 32x32, the width and height of the collision box defined in the .tsx file are divided by 32 so that a full tile collision box (16x16) will have a scale of 0.5 and take up the correct space. The relative X and Y coordinates are also modified to account for the engine using the centre of the box as the reference point while Tiled uses the top left corner.
+Once the values of the collision box have been retrieved, the `ObstacleFactory` creates an Entity on the OBSTACLE PhysicsLayer and then modifies the default collision box using the retrieved values. As the default tile size in LibGDX is 32x32, the width and height of the collision box defined in the .tsx file are divided by 32 so that a full tile collision box (16x16) will have a scale of 0.5 and take up the correct space. The relative X and Y coordinates are also modified to account for the engine using the centre of the box as the reference point while Tiled uses the top left corner.
 
 Once the collision box has been defined and modified, the entity is then spawned at the correct position.
+
+```java
+private void spawnEnvironment() {
+    TiledMapTileLayer collisionLayer = (TiledMapTileLayer) terrain.getMap().getLayers().get("Tree Base");
+    Entity environment;
+    for (int y = 0; y < collisionLayer.getHeight(); y++) {
+        for (int x = 0; x < collisionLayer.getWidth(); x++) {
+            TiledMapTileLayer.Cell cell = collisionLayer.getCell(x, collisionLayer.getHeight() - 1 - y);
+            if (cell != null) {
+                MapObjects objects = cell.getTile().getObjects();
+                GridPoint2 tilePosition = new GridPoint2(x, collisionLayer.getHeight() - 1 - y);
+                if (objects.getCount() >= 1) {
+                    RectangleMapObject object = (RectangleMapObject) objects.get(0);
+                    Rectangle collisionBox = object.getRectangle();
+                    float collisionX = 0.5f-collisionBox.x / 16;
+                    float collisionY = 0.5f-collisionBox.y / 16;
+                    float collisionWidth = collisionBox.width / 32;
+                    float collisionHeight = collisionBox.height / 32;
+                    environment = ObstacleFactory.createEnvironment(collisionWidth, collisionHeight, collisionX, collisionY);
+                }
+                else {
+                    environment = ObstacleFactory.createEnvironment();
+                }
+                spawnEntityAt(environment, tilePosition, false, false);
+            }
+        }
+    }
+}
+```
 
 # Camera Implementation
 
