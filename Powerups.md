@@ -43,6 +43,10 @@ private void spawnPowerups() {
   }
 ```
 
+# Iteration
+Initially, powerups were applied on collision with the player, however, to allow for a more engaging experience with other teams' future implementations such as mini-games or enemy death drops, an `InteratableComponent` was created in collarboration with Team 5 to allow a powerup ```applyEffect()``` to be run as the player presses a key (F).
+
+This integration is important as in the future, it will provide the player more visual feedback on successfully completing a mini-game or killing an enemy - as previously the powerup would be instantly picked up and likely unnoticed by the player.
+
 # Testing plan
 Powerups have been tested in accordance with the [Powerups Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Powerups-Testing-Plan)
-
