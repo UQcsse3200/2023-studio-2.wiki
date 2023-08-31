@@ -66,10 +66,11 @@ private void spawnEnvironment() {
 
 The camera tracking was added as a component of the main game screen itself. It gets a player entity from the currently loaded game area and sets the camera to track this player. 
 
-`player = earthGameArea.getPlayer();`
+player = earthGameArea.getPlayer();`
+
 `private void followPlayer() {
     renderer.getCamera().getEntity().setPosition(player.getPosition());
-  }
+ }
 `
 
 Our method can easily be extended to follow different entities, or dynamically assigned and manipulated as needed. All we need is an entity that reports its position.
