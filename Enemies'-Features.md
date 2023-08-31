@@ -73,11 +73,16 @@ Bullets:
 ![Enemy Bullets](https://github.com/UQcsse3200/2023-studio-2/assets/113686544/b64be75f-d3ec-4b7d-a654-f6e993ed5066)
 
 ## Future Development
+- Story focus, changing design and theme
+- Communicating with story team
+- Ranged boss
+- Animation for interactions
+- Enemy that debuffs player ( weaken player)
+- More robust, harder to predict attacking pattern
+- Special unique ability for enemies. 
+- Enemy hitting animation aims at their target
+
 
 ## Enemy Behaviours
 
 ## Enemy Models
-
-## Extractor Upgrades
-
-## Future Development
