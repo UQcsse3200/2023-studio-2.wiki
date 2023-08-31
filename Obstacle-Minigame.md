@@ -39,7 +39,7 @@ We collaborated with Team 5 for the design of this ship and agreed on the ship d
 
 ### Design of Enemy
 
-![(https://github.com/UQcsse3200/2023-studio-2/blob/main/source/core/assets/images/obstacle-enemy.png)]
+![Obstacle-Enemy](https://github.com/UQcsse3200/2023-studio-2/blob/main/source/core/assets/images/obstacle-enemy.png)
 
 ***
 ## UML Diagram
