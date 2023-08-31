@@ -29,3 +29,6 @@ entity.addComponent(new HealthBarComponent(true, entity.getScale().y + 0.2f, 0.9
 ```
 
 The `EntityHealthComponent` will automatically update the entity's health when it changes.
+
+# Testing
+Testing was implemented using Mockito and JUnit to test each function for its expected functionality. Due to the fact that our understanding of Mockito isn't fully developed, we were unable to determine a way to test the draw function in time for the end of the sprint. This is something which we will come back to in Sprint 2 once we have a more solid understanding of Mockito.
