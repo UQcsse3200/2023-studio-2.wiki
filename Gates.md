@@ -16,6 +16,10 @@ The `Gate` class is a component of the game's entities. It is responsible for cr
 - JoinableComponent - this allows the gate to join with other walls and gates.
 - ProximityActivationComponent - this allows the gate to open and close when a player enters and exits its' radius.
  
+# High level UML
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/e56b571e-0e8c-4b14-ad08-83da7ff34c8c)
+
+
 ## **Importing Gate Class:**
 ```java
 com.csse3200.game.entities.buildables.Gate
