@@ -1,9 +1,14 @@
 # Overview
 [Powerups](https://github.com/UQcsse3200/2023-studio-2/issues/20) create a more fun and engaging experience by granting the user enhanced abilities, each with a unique duration and effect. Powerups are commonly found in random locations within the map and can be picked up with the 'F' key.
 
+
+# Design
+Powerup assets were sourced from a [free asset pack](https://merchant-shade.itch.io/16x16-mixed-rpg-icons), and were selected as they are aesthetic and it is simple and easy to create more. Additionally, the 16x16 pixel layout fits the overall [Game Design](https://github.com/UQcsse3200/2023-studio-2/wiki/Game-Design-Document-%E2%80%90-Studio-2-Escaping-Earth) objective.
+
 ![tile011_scaled_9x_pngcrushed](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/df3b4c00-ebd7-4b37-845b-debcbfc363b5)
 ![tile018_scaled_9x_pngcrushed](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/e7767dd0-d949-42d8-bc2a-1b8fcd3ef168)
 
+# Gameplay
 
 <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/383e0305-de28-451d-8bfa-11e8bd93118a" width=2.5% height=2.5%>`Health Powerup:`  Restores the player to full health.
 
