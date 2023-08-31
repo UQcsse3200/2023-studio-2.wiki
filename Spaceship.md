@@ -1,5 +1,5 @@
 # Design of Spaceship 
-WE collaborated with the Team 3(SPACE) for the design of this ship and agreed on the ship design given below
+WE collaborated with the Team 5 for the design of this ship and agreed on the ship design given below
 
 ![mainship03-2](https://github.com/UQcsse3200/2023-studio-2/assets/72340265/bf09103b-d88c-42c6-8101-a457ef2973e7)
 
