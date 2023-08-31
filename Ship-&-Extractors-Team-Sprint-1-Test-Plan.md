@@ -1,11 +1,18 @@
 # Extractors
-# Resource Enum
+The extractor sprite and collision will need user testing. This is fairly simple, verifying the extractor appears on the screen in the expected position.
+
+## Resource Enum
 This is a very simple enum, does not need testing directly however its use will be tested in the production component indirectly.
 
-# Production Component
+## Production Component
 The production component is going to need unit testing. We need to verify that it produces the correct amount of its appropriate resource, and sends them to the global state. As such the tests will need to have control over time (likely using mockito) and ensure various rates of time passage (inconsistent, long term, etc) produce the correct amounts of resource.
 
 # Ship
+The ship will require user testing, as it is difficult to verify user input changes the game state appropriately with UI interactions. The user will need to verify the ship appears in the correct location, and can be interacted with the F key. They will need to verify the finish mission button only works if the linked resource is at 100%.
 
 # UI
-This is something that doesnt have a ton of mechanical 
+## Resource Bars
+These dont produce any meaningful data or functionality that effects the game world. They are primarily user facing, and as such user testing will be needed to verify their effectiveness. There are several main concerns that need to be verified:
+- The correct bars appear on the screen (depending which resources a level has)
+- The bars start empty and fill to 100% without overflowing
+- The bars utilize the correct texture for their resource
