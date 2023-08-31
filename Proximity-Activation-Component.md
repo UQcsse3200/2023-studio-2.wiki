@@ -63,3 +63,6 @@ Finally add the component to an entity.
 ``` java
 Entity entity = new Entity().addComponent(pac);
 ```
+
+# Testing
+Testing was implemented using JUnit and Mockito. There is at least one test for each function within the proximity component. The main points of focus for testing in this component was checking that the enter and exit functions were called at the appropriate time. This was done by mocking enter and exit functions and verifying whether they were called when expected.
