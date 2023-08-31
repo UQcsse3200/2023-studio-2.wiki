@@ -10,7 +10,7 @@ The dodge button (assigned to the space bar) allows the player to move faster an
 ## Key Components
 KeyboardPlayerInputComponent class:
 
-* `diagonal`: Implements the diagonal movement of the player by evaluating which keys the player is pressing and determining which direction the player is wanting to go. This is then scaled to the relevant vector (eg. `UP`).
+* `diagonal`: Implements the diagonal movement of the player by evaluating which keys the player is pressing and determining which direction the player wants to go. This is then scaled to the relevant vector (eg. `UP`).
 * `triggerDodgeEvent`: Implements movement of the player in the direction specified for 200 ms (using java.util.TimerTask and java.util.Timer classes) and applies temporary immunity.
 * `dodge`: Implements three-second cool-down using java.util.TimerTask and java.util.Timer classes.
 
@@ -28,5 +28,8 @@ PlayerActions class:
 
 * During dodge, prohibit player from being able to attack during its time period (0.15 seconds)
 
+## Testing plan
+Player Movement has been tested in accordance with the [Player Movement Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Movement-Testing-Plan)
 
-Here is the UMl Diagram for [Player Movement](https://github.com/UQcsse3200/2023-studio-2/wiki/UML-Class-Diagram-Player-Movement) component.
+## UML Diagram
+Here is the [UML Diagram](https://github.com/UQcsse3200/2023-studio-2/wiki/UML-Class-Diagram-Player-Movement) for the Player Movement component.
