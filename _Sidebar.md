@@ -9,6 +9,8 @@
 
 [Player Movement](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Movement)
 
+[Player Weapons](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Weapons)
+
 [Ship and Extractor](https://github.com/UQcsse3200/2023-studio-2/wiki/Ship-and-Extractors)
 
 ## Game Designs
