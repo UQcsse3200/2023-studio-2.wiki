@@ -1,4 +1,4 @@
-#Introduction:
+# Introduction:
 This class is responsible for moving and updating the state between planets, spawning the specified minigame for each round. So this class need to be ensured to update the correct planet, and spawn the correct minigames without any corruption. 
 
 # Test Plan:
