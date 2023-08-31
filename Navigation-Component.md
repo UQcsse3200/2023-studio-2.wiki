@@ -67,7 +67,7 @@ To use the Navigation component and its associated classes in your game, follow 
 # Code Examples
 Here are code snippets for the key classes in the Navigation component:
 Navigation Class
-```
+```java
 // ... (import statements)
 
 public class Navigation extends GameArea {
@@ -88,7 +88,7 @@ public class Navigation extends GameArea {
 ```
 
 ### Level Component
-```
+```java
 // ... (import statements)
 
 public class level3 extends UIComponent {
