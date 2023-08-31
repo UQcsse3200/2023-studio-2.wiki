@@ -51,6 +51,12 @@ The TitleBox class uses event handling to respond to button clicks. When the "OK
 
 To handle the "ok" event, you can add a listener to an instance of the Entity class. In the provided example, the onOK() method is called when the "OK" button is clicked, and it changes the game's screen to GAME_STORY.
 
+## UML Use Case Diagram
+
+<img width="402" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/fc32e71e-f94c-4124-862f-6cc32f478c8d">
+
+
+
 ## Example Usage
 
 <img width="551" alt="Screenshot 2023-08-31 at 12 39 59 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/450184ed-571f-45a9-9c9d-1a7ef07a4377">
