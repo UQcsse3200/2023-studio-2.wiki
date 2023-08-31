@@ -14,11 +14,11 @@ Left Mouse click to control,just click to choose tool and then click on right en
  
 # **Code Documentations**
 - [javadoc]（source/core/src/main/com/csse3200/game/areas/ExtractorMiniGameArea.java）
--[ExtractorMiniGameScreen.java]（source/core/src/main/com/csse3200/game/screens/ExtractorMiniGameScreen.java）
--[StructureFactory.java]（source/core/src/main/com/csse3200/game/entities/factories/StructureFactory.java）
--[TerrainFactory.java]（source/core/src/main/com/csse3200/game/areas/terrain/TerrainFactory.java）
--[ExtractorRepairPartComponent.java]（source/core/src/main/com/csse3200/game/components/ExtractorRepairPartComponent.java）
--[ExtractorHolePartComponent.java]（source/core/src/main/com/csse3200/game/components/ExtractorHolePartComponent.java）
+-[javadoc]（source/core/src/main/com/csse3200/game/screens/ExtractorMiniGameScreen.java）
+-[javadoc]（source/core/src/main/com/csse3200/game/entities/factories/StructureFactory.java）
+-[javadoc]（source/core/src/main/com/csse3200/game/areas/terrain/TerrainFactory.java）
+-[javadoc]（source/core/src/main/com/csse3200/game/components/ExtractorRepairPartComponent.java）
+-[javadoc]（source/core/src/main/com/csse3200/game/components/ExtractorHolePartComponent.java）
  
 **Assets/Design Decisions:** 
 
