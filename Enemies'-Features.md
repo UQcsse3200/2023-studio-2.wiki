@@ -72,6 +72,11 @@ Complex and interactive animation with surrounding objects
 Bullets: 
 ![Enemy Bullets](https://github.com/UQcsse3200/2023-studio-2/assets/113686544/b64be75f-d3ec-4b7d-a654-f6e993ed5066)
 
+
+## Enemy Behaviours
+
+## Enemy Models
+
 ## Future Development
 - Story focus, changing design and theme
 - Communicating with story team
@@ -81,8 +86,3 @@ Bullets:
 - More robust, harder to predict attacking pattern
 - Special unique ability for enemies. 
 - Enemy hitting animation aims at their target
-
-
-## Enemy Behaviours
-
-## Enemy Models
