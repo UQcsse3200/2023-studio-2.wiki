@@ -7,12 +7,24 @@
 
 # Usage
 
+## Initialisation:
+1. Initialise a new `PowerupComponent`
+2. Specify the type of powerup and PhysicsLayer.
+3. Apply the powerup to the entity.
+
+Example:
+```java
+PowerupComponent powerup = new PowerupComponent(PowerupType._POWERUP_TYPE_, PhysicsLayer._PHYSICS_LAYER_);
+Entity entity = new Entity();  // typically the player entity
+powerup.applyEffect(entity);
+```
+
 Powerups can be treated as regular [Entities](https://github.com/UQcsse3200/2023-studio-2/wiki/Entities) and therefore have **Components** as well as a **scale** and **position** within the game world ([See Entities](https://github.com/UQcsse3200/2023-studio-2/wiki/Entities) for more details). All created Powerups are automatically registered with the `EntityService` and can be found in an array with the following call:
 ```java 
 ServiceLocator.getEntityService().getEntitiesByComponent(PowerupComponent.class);
 ```
 
-### **Example - Spawning Powerups**
+## **Example - Spawning Powerups**
 ```java
 private void spawnPowerups() {
     // Choose two random locations within the game map
