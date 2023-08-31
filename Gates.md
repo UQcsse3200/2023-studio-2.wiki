@@ -37,3 +37,8 @@ where `openGate` opens the gate, and `closeGate` closes the gate.
 
 ## **Gate Open**
 Gate opens using the `ProximityActivationComponent` which opens the gate when player is near and closes it when the player moves away.
+
+# Testing
+The gate was tested by placing it in the map and placing walls next to it to ensure that it was connecting properly. It was also tested by having the player walk close to the gate to see if it opened and leave the radius to ensure it closes. An enemy was also lured near the gate to see if they could travel through when the gate was open and couldn't if the gate was closed.
+
+JUnit testing is planned to be implemented next sprint once we have a more solid understanding of using Mockito for testing.
