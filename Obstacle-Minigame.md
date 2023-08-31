@@ -13,10 +13,10 @@ The obstacle minigame feature is implemented in the game as an immersive experie
 ## Player Guide
 The player can do basic movements with the ship using the arrow keys as follows: <br>
 
-→ Move Right <br>
-← Move Left <br>
-↑ Move Up <br>
-↓ Move Down <br>
+D and → -- Move Right <br>
+A and ← -- Move Left <br>
+W and ↑ -- Move Up <br>
+A and ↓ -- Move Down <br>
 
 ***
 ## Code Documentation
@@ -26,7 +26,10 @@ The player can do basic movements with the ship using the arrow keys as follows:
 ***
 
 ## Assets/Design Decisions
+### Design of Spaceship 
+We collaborated with Team 5 for the design of this ship and agreed on the ship design given below:
 
+![mainship03-2](https://github.com/UQcsse3200/2023-studio-2/assets/72340265/bf09103b-d88c-42c6-8101-a457ef2973e7)
 
 ***
 ## UML Diagram
