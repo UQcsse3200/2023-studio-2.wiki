@@ -46,3 +46,11 @@ where placeOrUpgrade places the wall and upgrades it.
 ## **Wall Type**
 Wall type is returned using `GetWallType()`.
 
+# Testing
+The wall was tested by placing and creating a grid of walls to check every possible connection pattern is working correctly. We also tested the collision by having the player walk around the perimeter of each connection variety to ensure the shape was correctly defined.
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/0467a06f-ae3b-4ba9-b448-7f0095e36081)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/97d14d94-83fe-4156-b714-2d3851d4fad1)
+
+
+JUnit testing is planned to be implemented next sprint once we have a more solid understanding of using Mockito for testing.
