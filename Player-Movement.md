@@ -5,7 +5,7 @@
 Diagonal movement is implemented when the player presses two keys simultaneously (KeyboardPlayerInputComponent). The player will move at the same speed as the four-directional walking (Vector2Utils).
 
 ## Dodge Button
-The dodge button (assigned to the space bar) allows the player to move faster and further than regular walking (Vector2Utils). It has a three-second cool-down. The player can dodge up, down, left and right, which is based on the previous direction the player is moving (KeyboardPlayerInputComponent). After dodging, the player is given one second of immunity, however, they are also unable to attack during this time period (PlayerActions). 
+The dodge button (assigned to the space bar) allows the player to move faster and further than regular walking (Vector2Utils). It has a three-second cool-down. The player can dodge up, down, left and right, which is based on the previous direction the player is moving (KeyboardPlayerInputComponent). After dodging, the player is given 0.15 seconds of immunity (PlayerActions). 
 
 ## Key Components
 KeyboardPlayerInputComponent class:
@@ -21,3 +21,9 @@ Vector2Utils class:
 
 PlayerActions class:
 * `dodged`: Changes immunity status of the player, implemented in `triggerDodgeEvent`.
+
+## Future Directions
+
+* Implement animation of player whilst dodging (such as rolling animation)
+
+* During dodge, prohibit player from being able to attack during its time period (0.15 seconds)
