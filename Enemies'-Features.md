@@ -73,6 +73,7 @@ Bullets:
 <p align="center">
   <img width="600" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/b64be75f-d3ec-4b7d-a654-f6e993ed5066">
 </p>
+
 ## Future Development
 - Story focus, changing design and theme
 - Communicating with story team
