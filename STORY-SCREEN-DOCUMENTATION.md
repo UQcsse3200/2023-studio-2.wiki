@@ -83,6 +83,11 @@ Inside this method, the StoryActions and StoryDisplay component is added to an e
 
 <img width="693" alt="Screenshot 2023-08-31 at 1 22 58 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/d96ebf09-aab7-47c3-a96f-4f562b2d1d34">
 
+## UML Use Case Diagram
+
+<img width="508" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/2db61cf7-949b-4ea3-b3c9-7bc18dcecda8">
+
+
 
 ## Dependencies
 
