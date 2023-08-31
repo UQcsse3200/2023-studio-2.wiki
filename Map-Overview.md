@@ -75,12 +75,66 @@ The camera tracking was added as a component of the main game screen itself. It 
 
 Our method can easily be extended to follow different entities, or dynamically assigned and manipulated as needed. All we need is an entity that reports its position.
 
-The camera limiting code ensures that the camera doesn't move beyond specific boundaries, keeping the player's view within the playable area.
-To limit the camera's movement, we calculate the maximum x and y coordinates based on the map dimensions and the camera's viewport width and height.
+The camera limiting code  in the ensures that the camera doesn't move beyond specific boundaries, keeping the player's view within the playable area.
+```Java
+// Get the player's position
+float playerX = player.getPosition().x;
+float playerY = player.getPosition().y;
+// Calculate half of the camera's viewport dimensions
+float halfViewportWidth = renderer.getCamera().getCamera().viewportWidth * 0.5f;
+float halfViewportHeight = renderer.getCamera().getCamera().viewportHeight * 0.5f;
+// Define camera position limits based on map boundaries (assuming a square map of 60 units)
+float minX = halfViewportWidth;
+float maxX = 60 * 0.5f - halfViewportWidth;
+float minY = halfViewportHeight;
+float maxY = 60 * 0.5f - halfViewportHeight;
+// Calculate new camera position within limits
+float cameraX = Math.min(maxX, Math.max(minX, playerX));
+float cameraY = Math.min(maxY, Math.max(minY, playerY));
+```
+In the above code snippet, we ensure that the camera's position remains within the boundaries of the game map. The steps are as follows:
+Get Player Position: Obtain the player's current X and Y coordinates in the game world.
+Calculate Half Viewport Dimensions: Determine half of the camera's viewport dimensions for positioning calculations.
+Define Camera Limits: Set boundaries for the camera's position based on the map dimensions (assuming a 60-unit square map).
+Limit Camera Position: Use Math.min and Math.max to constrain the calculated camera position within the defined limits.
 
-The game also features a zoom functionality that allows players to adjust the camera's field of view. Zooming in and out enhances the player's perspective and helps in exploring the game environment in different scales.
 
-The CameraComponent class includes keyboard controls for zooming. The "+" and "-" keys are used to zoom in and out, respectively. The zoom level is adjusted by modifying the camera's viewport width and height.
+
+```Java
+if (Gdx.input.isKeyPressed(Input.Keys.PLUS) || Gdx.input.isKeyPressed(Input.Keys.EQUALS)) {
+      // Zoom in when "+" key is pressed
+      fixZoom(-zoomSpeed);
+    }
+    if (Gdx.input.isKeyPressed(Input.Keys.MINUS)) {
+      // Zoom out when "-" key is pressed
+      fixZoom(zoomSpeed);
+    }
+```
+Camera Component Enhancement: We extended the existing CameraComponent.update function to include zoom functionality.
+
+
+
+
+```Java
+private void fixZoom(float x) {
+    float currentZoom = camera.viewportWidth + x;
+    // Ensure zoom stays within a valid range
+    if (currentZoom < minimumZoom) {
+      currentZoom = minimumZoom;
+    }
+    if (currentZoom > maximumZoom) {
+      currentZoom = maximumZoom;
+    }
+    //maintaining the screen ratio post zooming
+    float screenratio = (float) Gdx.graphics.getHeight() / Gdx.graphics.getWidth();
+    camera.viewportWidth = currentZoom;
+    camera.viewportHeight = currentZoom * screenratio;
+    camera.update();
+  }
+```
+Zoom Adjustment: We added a method fixZoom(float x) to the CameraComponent class. This method takes a zoomAmount parameter that determines how much to zoom in or out. Positive values zoom out, while negative values zoom in.
+Zoom Limiting: We ensured that the zoom level doesn't go beyond certain bounds. The zoom factor is limited to prevent extreme zooming, which could lead to unwanted behavior.
+User Input: We integrated user input handling to trigger the zoom adjustment. For example, we mapped the "+" and "-" keys to zoom in and out respectively.
 
 
 # Map Feature UML Diagram
