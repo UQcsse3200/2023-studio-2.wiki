@@ -1,9 +1,22 @@
 # **Gates (Game Entity)**
+Gates are used to allow the player to travel through walls. It has a collision box by default so no other entity can pass through. When a player is near the gate, it will automatically open and disable its' collision, thus allowing the player to walk through. Once the player leaves a radius around the gate, it will once again close and the collision will be re-enabled.
 
-The `Gate` class is a component of the game's entities. It is responsible for creating and managing gate entities which can be placed/opened/removed in the game environment.
+## Placing
+A gate can be placed by holding left-control and left-clicking simultaneously.
 
+## Remove
+A gate can be removed by pressing right-click on its' position.
+
+# Implementation
+The `Gate` class is a component of the game's entities. It is responsible for creating and managing gate entities which can be placed/opened/removed in the game environment. The gate uses the following components.
+- PhysicsComponent - this is a requirement for collision.
+- CollidorComponent - this allows for entities to collide with the gate.
+- HealthBarComponent - this allows the player to see the health of the gate when nearby.
+- CombatStatsComponent - this allows the gate to have a health.
+- JoinableComponent - this allows the gate to join with other walls and gates.
+- ProximityActivationComponent - this allows the gate to open and close when a player enters and exits its' radius.
+ 
 ## **Importing Gate Class:**
-
 ```java
 com.csse3200.game.entities.buildables.Gate
 ```
@@ -14,7 +27,7 @@ Gate are objects that occupy a single tile on the map and connect to walls when 
 The gate has different health based on level ie. 'gate_closed'-200, 'gate_open'-0
 
 **Health**
-The health and gate type can be changed in 'configs/gate.json'.
+The health and gate textures can be changed in 'configs/gate.json'.
 
 ## **Usage**
 ```java 
@@ -23,4 +36,4 @@ addComponent(new ProximityActivationComponent(1.5f, player, this::openGate, this
 where `openGate` opens the gate, and `closeGate` closes the gate.
 
 ## **Gate Open**
-Gate opens using the `ProximityActivationComponent` which opens the gate when player is near and closes it when the player moves away
+Gate opens using the `ProximityActivationComponent` which opens the gate when player is near and closes it when the player moves away.
