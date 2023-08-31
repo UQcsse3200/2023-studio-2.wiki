@@ -79,6 +79,8 @@
 
 [Settings](Settings)
 
+[Companion](Companion)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
