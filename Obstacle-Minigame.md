@@ -21,8 +21,50 @@ The player can do basic movements with the ship using the arrow keys as follows:
 ***
 ## Code Documentation
 
+Method for creating asteroids
 
+```Java
+private void spawnAsteroids() {
+//Extra Spicy Asteroids
+GridPoint2 posAs = new GridPoint2(22, 10);
+spawnEntityAt(ObstacleFactory.createAsteroid(ASTEROID_SIZE,ASTEROID_SIZE), posAs, false, false);
+}
+```
+Method for spawning asteroids to the right recursively
 
+```Java
+private void spawnStaticAsteroidsRight(int n, GridPoint2 pos){
+        if (n <= 0) {
+            return;
+        }
+
+        spawnEntityAt(
+                ObstacleFactory.createStaticAsteroid(STATIC_ASTEROID_SIZE, STATIC_ASTEROID_SIZE), pos, false, false);
+
+        // Increment the position for the next asteroid
+        pos.x += 1;
+        pos.y += 0;
+        spawnStaticAsteroidsRight(n - 1, pos); // Recursive call
+}
+```
+Method for spawning exit point
+
+```Java
+private void spawnGoal(){
+        GridPoint2 position = new GridPoint2(24,10);
+        spawnEntityAt(
+        ObstacleFactory.createObstacleGameGoal(WORMHOLE_SIZE,WORMHOLE_SIZE), position,false,false);
+}
+```
+Method for spawning ship
+
+```Java
+private void spawnShip(){
+        Entity newShip = ShipFactory.createShip();
+        spawnEntityAt(newShip, SHIP_SPAWN, true, true);
+        targetables.add(newShip);
+}
+```
 ***
 
 ## Assets/Design Decisions
