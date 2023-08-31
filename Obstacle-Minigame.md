@@ -91,7 +91,9 @@ We collaborated with Team 5 for the design of this ship and agreed on the ship d
 
 ### Camera Movement
 <img width="824" alt="CameraBasic" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/d5eb2198-241f-4339-a373-67e47e0b0bb1">
+
 * Uses setPosition() function of the Entity Class in render()
+
 ***
 ## UML Diagram
 
