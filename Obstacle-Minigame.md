@@ -81,7 +81,7 @@ We collaborated with Team 5 for the design of this ship and agreed on the ship d
 
 <img src="https://github.com/UQcsse3200/2023-studio-2/blob/main/source/core/assets/images/wormhole.jpg" alt="Wormhole" width="200"/>
 
-### Design of Map
+### Design of Map tile
 
 <img src="https://github.com/UQcsse3200/2023-studio-2/blob/main/source/core/assets/images/SpaceMiniGameBackground.png" alt="Map" width="200"/>
 
