@@ -31,6 +31,14 @@ We collaborated with Team 5 for the design of this ship and agreed on the ship d
 
 ![mainship03-2](https://github.com/UQcsse3200/2023-studio-2/assets/72340265/bf09103b-d88c-42c6-8101-a457ef2973e7)
 
+### Design of Asteroids
+
+### Design of Wormhole
+
+### Design of Map
+
+### Design of Enemy
+
 ***
 ## UML Diagram
 
