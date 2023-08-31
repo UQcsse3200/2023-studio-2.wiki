@@ -66,3 +66,5 @@ AnimationRenderComponent animator =
     animator.addAnimation("DOWN_RIGHT", 1f);
     animator.addAnimation("DOWN_LEFT", 1f);
 ```
+
+Here is the link of Player Asset
