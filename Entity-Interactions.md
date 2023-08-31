@@ -1,5 +1,7 @@
 The `InteractionControllerComponent` - `InteractableComponent` system has been designed to allow any entity to interact with another, based on their specific use cases. The `InteractionControllerComponent` is attached to entities that are needing to be able to interact with other entities, while the `InteractableComponent` is attached to entities that can be interacted with in some way.
 
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/9abc2e65-8d23-4612-9b12-3f83ae7b9386)
+
 # InteractionControllerComponent
 To initialise a `InteractionControllerComponent` a new component simply needs to be added to an entity. The single parameter `effectAll` determines if interactions will effect all entities within reach of the entity, or if only the closest will be interacted with.
 ```java
