@@ -1,7 +1,7 @@
 **Overview:**
 Responsible for enemy movement, skins, spawning and damaging other entities (such as player, extractors, ship). Enemies may have attack methods that change between planets and spawning speeds may be variable (linear difficulty, exponential difficulty, etc.)
 
-## Enemy Types
+# Enemy Types
 Enemies are constructed by four different types:
 <p align="center">
   <img width="600" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/d410aa9e-437c-4d6c-9d70-9940d808d34a">
@@ -19,7 +19,7 @@ Config: Enemy type: Melee  Behaviour: DTE
   <img width="600" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/a9973efc-6693-4dde-9580-c2fbdb1f8663">
 </p>
 
-## Enemy Behaviours
+# Enemy Behaviours
 <p>
 Two targeting systems are destructible targeting (DTE) and player targeting (PTE). These were made in by modifying the original chase task  in combination with collision physics and the new touch to attack components of the enemies. 
 </p>
@@ -34,7 +34,7 @@ Enemies can also have multiple targeting types, and priority factor,view distanc
   <img width="600" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/afe91075-86dc-445e-9d85-509720dbf147">
 </p>
 
-## Enemy Animations
+# Enemy Animations
 Each specific enemy animation was retrieved online with free copyright access and usages.  
 The followings are some examples on animation sequence for base melee enemy: 
 <p align="center">
@@ -42,7 +42,7 @@ The followings are some examples on animation sequence for base melee enemy:
 </p>
 To achieve a moving image, the animator components were set to loop through this sequence at 0.05 - 0.3f/second. 
 
-### Animation Implementation
+## Animation Implementation
 Different types of animation can be added to an animator which is then attached to an enemy entity object 
 <p align="center">
   <img width="600" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/ecb289a6-8c46-40a1-8617-d9da59fc0bc9">
@@ -74,7 +74,36 @@ Bullets:
   <img width="600" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/b64be75f-d3ec-4b7d-a654-f6e993ed5066">
 </p>
 
-## Future Development
+# Tasks
+
+## ShootTask
+<p>
+The shoot task  launches a projectile from the owner entity towards a designated target entity. The task's constructor accepts the target enemy as its sole parameter. Once initiated, it uses the target location vector to generate a projectile within the projectile factory. The spawn point of the projectile is then calculated using the owner entity location. If the target entity is above the owner it will be fired up 1 grid point on the y axis from the owner entity's location, otherwise it will be spawned at the owner location. The spawn point is then used to spawn the projectile into the game area.
+</p>
+<p>
+Example use:
+<p align="left">
+<img width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/38565bc0-6782-4bc0-8a64-39be778dc860">
+</p>
+</p>
+
+## AimTask
+<p>
+Aim task causes the enemy to wait and shoot after designated time intervals when added to an enemies aiTaskComponent. It takes in a wait time, target and range parameter. Once this task is started it creates a shoot task utilizing the target entity and wait task utilizing the wait time parameter. The task then continuously cycles through the wait task and shoot task when active.
+</p>
+<p>
+Example creation and adding to aiComponent:
+<p align="left">
+<img width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/2931d39a-19c4-45ea-9bbb-08324da5c1aa">
+</p>
+</p>
+
+## ChaseTask
+<p>
+The chase task was adjusted so it has a shootDistance parameter. This is the distance from where ranged enemies will stop to shoot at the target. This was implemented by setting the base shootDistance to 0 so that this addition will not affect the instances where the original chase task was already used. A new constructor was made which takes in a shootDistance variable and will adjust the base distance accordingly.
+</p>
+
+# Future Development
 - Story focus, changing design and theme
 - Communicating with story team
 - Ranged boss
