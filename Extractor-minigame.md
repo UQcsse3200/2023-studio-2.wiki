@@ -13,20 +13,22 @@ Junxian Huang(@JunxianHuang)
 Left Mouse click to control,just click to choose tool and then click on right entity to repair.
  
 # **Code Documentations**
--[Javadoc]（source/core/src/main/com/csse3200/game/areas/ExtractorMiniGameArea.java）
--[Javadoc]（source/core/src/main/com/csse3200/game/screens/ExtractorMiniGameScreen.java）
--[Javadoc]（source/core/src/main/com/csse3200/game/entities/factories/StructureFactory.java）
--[Javadoc]（source/core/src/main/com/csse3200/game/areas/terrain/TerrainFactory.java）
--[Javadoc]（source/core/src/main/com/csse3200/game/components/ExtractorRepairPartComponent.java）
--[Javadoc]（source/core/src/main/com/csse3200/game/components/ExtractorHolePartComponent.java）
-- [Main description of feature](../wiki/Game-Screens)
-- [JavaDoc](JavaDoc/Location/Package/Class)
+
+
  
 **Assets/Design Decisions:** 
 
-- [ExtractorMiniGameBackground.png]（source/core/assets/images/ExtractorMiniGameBackground.png）
--[fire.png]（source/core/assets/images/fire.png）
--[Hole.png]（source/core/assets/images/Hole.png）
+
+![Hole](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/153fc0b4-2d4d-4bda-8c73-e8719a09ed10)
+![fire](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/1f7a4e51-16da-4c6f-8686-88538ed3c328)
+![ExtractorMiniGameBackground](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/f8ce5c05-dbc6-4380-960a-fba29794c5fa)
  
 # **UML Diagram**
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/d0d53aaf-8cfe-4b91-b113-bbc73e7eaaea)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/ef4bb51e-2ae9-4b22-afa0-383947c48421)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/4718164d-3f32-4f86-a90a-48877db6cf7a)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/92e2cb9b-cfa2-4c40-875b-bc34c1e1a65d)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/87d33015-d8dd-4b53-8de3-d898951f4b76)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/972adc7c-9e9c-4f41-b920-30fb811f525f)
+
 
