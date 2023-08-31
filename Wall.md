@@ -23,6 +23,10 @@ The wall class inherits the Entity class and uses the following components.
 - HealthBarComponent - provides a health bar popup for the wall.
 - JoinableComponent - allows neighbouring walls to alter the texture and collision box of the wall.
 
+## High level UML
+This UML doesn't include any of the functions and properties of the other classes. It is mainly for the purpose of showing the relationship between each Class the Wall uses.
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/d7940f01-dc27-45b1-97cf-f0eb1623ceda)
+
 ## **Importing Wall Class:**
 
 ```java
