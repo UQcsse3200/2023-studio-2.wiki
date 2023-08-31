@@ -2,8 +2,7 @@
 
 The testing done to make sure that the custom tiled map appears on the screen was fairly simple as it was done by making sure that in the EarthGameArea, the spawnEnvironment() method made the map appear on the screen. We needed to test this as it was crucial in making sure that the custom map did indeed appear on the screen for the player, otherwise the entire experience could be ruined.
 
-`    @Test
-    void spawnEnvironmentTest() throws NoSuchMethodException, InvocationTargetException, IllegalAccessException {
+`void spawnEnvironmentTest() throws NoSuchMethodException, InvocationTargetException, IllegalAccessException {
         TerrainFactory terrainFactory = mock(TerrainFactory.class);
         TiledMapTileLayer tileLayer = mock(TiledMapTileLayer.class);
         TiledMap tiledMap = mock(TiledMap.class);
