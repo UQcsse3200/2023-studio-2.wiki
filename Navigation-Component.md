@@ -6,7 +6,7 @@ The Navigation component utilizes LibGDX's scene2d.ui framework to create intera
 
 # Navigation Class
 ## Class Definition
-```
+```java
 package com.csse3200.game.areas;
 
 // ... (import statements)
@@ -32,7 +32,7 @@ The Navigation class is the main component responsible for managing the navigati
 # Level  Component
 ## Class Definition
 
-```
+```java
 package com.csse3200.game.components.navigation;
 
 // ... (import statements)
