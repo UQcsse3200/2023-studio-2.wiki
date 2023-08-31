@@ -64,8 +64,13 @@ private void spawnEnvironment() {
 ![demo_camera_final](https://github.com/UQcsse3200/2023-studio-2/assets/34469720/2f51e5d8-9c26-44cd-9158-2541a62e0a60)
 
 
-The camera tracking was added as a component of the main game screen itself. It gets a player entity from the currently loaded game area and sets the camera to track this player. Our method can easily be extended to follow different entities, or dynamically assigned and manipulated as needed.
+The camera tracking was added as a component of the main game screen itself. It gets a player entity from the currently loaded game area and sets the camera to track this player. 
 
+`private void followPlayer() {
+    renderer.getCamera().getEntity().setPosition(player.getPosition());
+  }`
+
+Our method can easily be extended to follow different entities, or dynamically assigned and manipulated as needed. All we need is an entity that reports its position.
 
 The camera limiting code ensures that the camera doesn't move beyond specific boundaries, keeping the player's view within the playable area.
 To limit the camera's movement, we calculate the maximum x and y coordinates based on the map dimensions and the camera's viewport width and height.
