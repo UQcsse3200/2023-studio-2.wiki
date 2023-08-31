@@ -17,8 +17,18 @@ Example code of creating bullet and spawning in at a certain location:
 <img width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/38565bc0-6782-4bc0-8a64-39be778dc860">
 </p>
 
-## Proectile
+# Task
+## ProjectileMovementTask
+<p>
+This tasks assigns the projectile entity to move in a straight line, it updates movement similar to the chase task without the retargeting.<br> If the projectile misses the target it will eventually dispose itself when it reaches the initial destination.
+</p>
 
 # Components
-
 ## ProjectileAttackComponent
+<p>
+This component acts similar to the TouchAttackComponent except projectile behaviour is added. The differeince in behaviour is a simple dispose() added to after the entity touches the target -> Hits the target (deals damage) -> Disposes(with animation triggers)
+</p>
+
+# Future Implementation
+- lower the redundancy of the Code, since the TouchAttack and ProjectileAttack is very similar, possibly merging the code and adding conditional logic to determine if it's a bullet or not may be required.
+- Sprint 1 only had enemies shooting projectiles which meant task setups to shoot the projectile were coded just for enemies (Check [enemies feature tasks](https://github.com/UQcsse3200/2023-studio-2/wiki/Enemies'-Features)), for other entities like turrets and guns(Player weapons) new tasks may be required to shoot depending on the method of triggering the projectile.
