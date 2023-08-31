@@ -13,12 +13,14 @@ Junxian Huang(@JunxianHuang)
 Left Mouse click to control,just click to choose tool and then click on right entity to repair.
  
 # **Code Documentations**
-- [javadoc]（source/core/src/main/com/csse3200/game/areas/ExtractorMiniGameArea.java）
+-[javadoc]（source/core/src/main/com/csse3200/game/areas/ExtractorMiniGameArea.java）
 -[javadoc]（source/core/src/main/com/csse3200/game/screens/ExtractorMiniGameScreen.java）
 -[javadoc]（source/core/src/main/com/csse3200/game/entities/factories/StructureFactory.java）
 -[javadoc]（source/core/src/main/com/csse3200/game/areas/terrain/TerrainFactory.java）
 -[javadoc]（source/core/src/main/com/csse3200/game/components/ExtractorRepairPartComponent.java）
 -[javadoc]（source/core/src/main/com/csse3200/game/components/ExtractorHolePartComponent.java）
+- [Main description of feature](../wiki/Game-Screens)
+- [JavaDoc](JavaDoc/Location/Package/Class)
  
 **Assets/Design Decisions:** 
 
