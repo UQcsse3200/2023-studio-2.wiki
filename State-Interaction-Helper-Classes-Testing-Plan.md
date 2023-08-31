@@ -16,36 +16,52 @@ The objective is to validate the game state interaction to ensure it modifies th
 
 ### Test Case 1: testPutData 
 
-**Objective:**
+**Objective:** To ensure that when data is added through the helper it gets stored correctly using two different value types (String and Int).
 
 **Steps:**
+* Two key-value pairs are generated.
+* The data is added to through the game state interaction.
+* Using the given key, the data is retrieved directly from the `GameState`.
+* Validate that the retrieved data is identical to the added data.
 
-### Test Case 2: testPutData 
+### Test Case 2: testGetData 
 
-**Objective:**
-
-**Steps:**
-
-### Test Case 3: testPutData 
-
-**Objective:**
+**Objective:** To validate that when getting data it retrieves the correct and up to date version from the game state.
 
 **Steps:**
+* Two sets of testing data were inserted into the `GameState` one with an int value and the other a String.
+* The data was then retrieved using the given key and interaction.
+# Validate that the retrieved data using the key is identical to what was set for the integer value.
+* Validate that the retrieved data for the String value key is identical to what was set.
+# Validate that if the key does not exist it returns null.
 
-### Test Case 4: testPutData 
+### Test Case 3: testGetAllStateData
 
-**Objective:**
+**Objective:** To validate that a copy of the entire game state data can be retrieved.
 
 **Steps:**
+* Testing data is added into the `GameState`.
+* A copy of the game state is retrieved.
+* Validate that the retrieved copy data is identical to what is expected.
+
+### Test Case 4: testUpdateResource
+
+**Objective:** To ensure that updating a resource amount in the game state works correctly.
+
+**Steps:**
+* An initial amount of a resource is stored in the game state.
+* The resource amount is then updated by an amount.
+* The newly saved amount is then retrieved.
+* Validate that the amount is what is expected (Original amount + updated amount)
 
 ## Dependencies:
-
+* The GameStateInteraction class is dependent on the `GameState` being implemented to store all the data
 
 
 # Test Plan for GameStateObserver:
 
 ## Objective:
-The primary objective is to verify the functionality and behavior of the GameStateObserver.
+The primary objective is to verify the functionality and behaviour of the GameStateObserver.
 
 ## Methodology:
 
