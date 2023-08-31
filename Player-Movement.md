@@ -27,3 +27,6 @@ PlayerActions class:
 * Implement animation of player whilst dodging (such as rolling animation)
 
 * During dodge, prohibit player from being able to attack during its time period (0.15 seconds)
+
+
+Here is the UMl Diagram for [Player Movement](https://github.com/UQcsse3200/2023-studio-2/wiki/UML-Class-Diagram-Player-Movement) component.
