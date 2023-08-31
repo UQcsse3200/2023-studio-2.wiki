@@ -58,6 +58,12 @@ The EarthGameArea class represents the planet Earth area within the game develop
 ## In-Game Role
 The Botanist NPC serves as a source of valuable information, quests, and interactions for players interested in exploring the game's botanical aspects. Players can engage with the Botanist to learn about plant species, gather resources, and potentially contribute to the game's narrative progression.
 
+## UML Use Case Diagram
+
+<img width="529" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/3b7c8d00-3b35-4bec-ae25-7043e8c58e2e">
+
+
+
 ## Trivia
 The Botanist NPC's appearance is inspired by an elderly botanist character, with attention to detail in animations and interactions.
 The animations for the Botanist's idle and wandering states provide a dynamic and immersive experience for players.
