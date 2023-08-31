@@ -50,3 +50,7 @@ This integration is important as in the future, it will provide the player more 
 
 # Testing plan
 Powerups have been tested in accordance with the [Powerups Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Powerups-Testing-Plan)
+
+# Class interaction / UML Diagrams
+![uml (1)](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/78c0e8c8-ca8d-4b2d-8c12-904001efaa4b)
+
