@@ -37,3 +37,5 @@ or if you want the entity to be rescaled to match the new region call
 ```java
 entity.getComponent(AtlasRenderComponent.Class).setRegion("region2", true);
 ```
+# Testing
+Testing for the `AtlasRenderComponent` was implemented using JUnit and Mockito. The tests ensure that the correct region is drawn on the screen with the correct position. There are also tests to ensure changing between regions functions as expected and that the scaling of the entity functions as expected.
