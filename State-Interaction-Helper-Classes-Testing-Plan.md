@@ -31,9 +31,9 @@ The objective is to validate the game state interaction to ensure it modifies th
 **Steps:**
 * Two sets of testing data were inserted into the `GameState` one with an int value and the other a String.
 * The data was then retrieved using the given key and interaction.
-# Validate that the retrieved data using the key is identical to what was set for the integer value.
+* Validate that the retrieved data using the key is identical to what was set for the integer value.
 * Validate that the retrieved data for the String value key is identical to what was set.
-# Validate that if the key does not exist it returns null.
+* Validate that if the key does not exist it returns null.
 
 ### Test Case 3: testGetAllStateData
 
