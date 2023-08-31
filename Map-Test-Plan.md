@@ -7,7 +7,7 @@ The testing done to make sure that the custom tiled map appears on the screen wa
         TiledMapTileLayer tileLayer = mock(TiledMapTileLayer.class);
         TiledMap tiledMap = mock(TiledMap.class);
         GdxGame gdxGame = mock(GdxGame.class);
-        MapLayers mapLayers = mock(MapLayers.class); // Mock MapLayers
+        MapLayers mapLayers = mock(MapLayers.class);
 
         EarthGameArea earthGameArea = new EarthGameArea(terrainFactory, gdxGame);
         earthGameArea.terrain = mock(TerrainComponent.class);
