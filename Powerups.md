@@ -1,9 +1,9 @@
 # Overview
 [Powerups](https://github.com/UQcsse3200/2023-studio-2/issues/20) create a more fun and engaging experience by granting the user enhanced abilities, each with a unique duration and effect. Powerups are commonly found in random locations within the map and can be picked up with the 'F' key.
 
-<img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/383e0305-de28-451d-8bfa-11e8bd93118a" width=2% height=2%>`Health Powerup:`  Restores the player to full health.
+<img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/383e0305-de28-451d-8bfa-11e8bd93118a" width=2.5% height=2.5%>`Health Powerup:`  Restores the player to full health.
 
-<img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/88120f1c-6c0a-4e69-a43b-ca95a751b814" width=2% height=2%>`Movement Powerup:` Increases the player's default movement speed by **66%** for **1.5** seconds.
+<img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/88120f1c-6c0a-4e69-a43b-ca95a751b814" width=2.5% height=2.5%>`Movement Powerup:` Increases the player's default movement speed by **66%** for **1.5** seconds.
 
 # Usage
 
