@@ -10,6 +10,8 @@ Powerup assets were sourced from a [free asset pack](https://merchant-shade.itch
 
 # Gameplay
 
+When a player approaches a powerup and presses the `F` key, the following effects will apply:
+
 <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/383e0305-de28-451d-8bfa-11e8bd93118a" width=2.5% height=2.5%>`Health Powerup:`  Restores the player to full health.
 
 <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/88120f1c-6c0a-4e69-a43b-ca95a751b814" width=2.5% height=2.5%>`Movement Powerup:` Increases the player's default movement speed by **66%** for **1.5** seconds.
