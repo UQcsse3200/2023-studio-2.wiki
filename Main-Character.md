@@ -67,4 +67,4 @@ AnimationRenderComponent animator =
     animator.addAnimation("DOWN_LEFT", 1f);
 ```
 
-Here is the link of Player Asset
+Here is the link of [Player Asset](https://github.com/UQcsse3200/2023-studio-2/wiki/Testing-of-Player-Assets) Testing. 
