@@ -1,35 +1,41 @@
-The map is a visual aspect that allows the player to be immersed deeper in the game. It creates an environment which allows the user to link the story of the game with the visuals.
+The map is a visual aspect that allows the player to be immersed deeper in the game. It creates an environment that allows the user to link the story of the game with the visuals.
 
 # How the Map was Designed
 
-The map was created using a software known as Tiled Map Editor. This allows us to generate a completely custom map exactly how we envision it to be. It allows us to import a variety of .png files to create custom tiles. 
+The map was created using a software known as Tiled Map Editor. This allows us to generate a completely custom map exactly how we envision it to be. It enables us to import a variety of .png files to create custom tiles. 
 
 
 ![buch-outdoor](https://github.com/UQcsse3200/2023-studio-2/assets/140146232/83002a0d-090d-4af7-bccb-b442d911e6d3)
 
 
-The above was tile set that was selected for use for the Earth Game Areas, as it was felt that is best represented visually what the story was trying to present (this tile set was provided with the download of the Tiled Map Editor software).
+The above was the tileset that was selected for use for the Earth Game Areas, as it was felt that it best represented visually what the story was trying to present (this tile set was provided with the download of the Tiled Map Editor software).
 
 <img width="1512" alt="Screenshot 2023-08-30 at 11 35 24 am" src="https://github.com/UQcsse3200/2023-studio-2/assets/140146232/d87ff993-baab-4d60-957d-2db1401e3af0">
 
 
-As seen in the screenshot above, the map was manually created. An important aspect of designing the map was the use of different layers as seen below.
+As seen in the screenshot above, the map was manually created. An essential aspect of designing the map was the use of different layers as seen below.
 
 
 <img width="334" alt="Screenshot 2023-08-30 at 11 36 49 am" src="https://github.com/UQcsse3200/2023-studio-2/assets/140146232/68677c78-6e34-43b1-a9b0-2223517173e0">
 
 
-The layers will be very important when implementing the code for the adding collisions to the environmental obstacles. We created a specific layer that the obstacles were placed on, and this specific layer was later retrieved when coding and used to add collisions to.
+The layers will be very important when implementing the code for adding collisions to the environmental obstacles. We created a specific layer that the obstacles were placed on, and this specific layer was later retrieved when coding and used to add collisions.
 
 
 # Adding Collisions to Environmental Obstacles
+
+When designing the map in the Tiled Map Editor, a collision box can be defined for a particular tile texture. This information will be stored in the .tsx file by using getObjects() on a tile. The particular information we use is the relative X and Y coordinates of the box from the top left corner of the tile and the width and height of the collision box.
+
+Once the values of the collision box have been retrieved, the ObstacleFactory creates an Entity on the OBSTACLE PhysicsLayer and then modifies the default collision box using the retrieved values. As the default tile size in LibGDX is 32x32, the width and height of the collision box defined in the .tsx file are divided by 32 so that a full tile collision box (16x16) will have a scale of 0.5 and take up the correct space. The relative X and Y coordinates are also modified to account for the engine using the centre of the box as the reference point while Tiled uses the top left corner.
+
+Once the collision box has been defined and modified, the entity is then spawned at the correct position.
 
 # Camera Implementation
 
 ![demo_camera_final](https://github.com/UQcsse3200/2023-studio-2/assets/34469720/2f51e5d8-9c26-44cd-9158-2541a62e0a60)
 
 
-The camera tracking was added as a component of the main game screen itself. It gets a player entity from the currently loaded game area, and sets the camera to track this player. Our method can easily be extended to follow different entities, or dynamically assigned and manipulated as needed.
+The camera tracking was added as a component of the main game screen itself. It gets a player entity from the currently loaded game area and sets the camera to track this player. Our method can easily be extended to follow different entities, or dynamically assigned and manipulated as needed.
 
 
 The camera limiting code ensures that the camera doesn't move beyond specific boundaries, keeping the player's view within the playable area.
