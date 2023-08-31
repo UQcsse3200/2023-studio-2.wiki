@@ -130,7 +130,8 @@ entity.getComponent(JoinableComponent.class).notifyNeighbours(true);
 // entity removed
 entity.getComponent(JoinableComponent.class).notifyNeighbours(false);
 ```
-
+# Testing
+Testing for the `JoinableComponent` was implemented using JUnit and Mockito. There is at least one test per public function. The tests aim to verify that the correct cardinality is selected and drawn to the screen when the component is created and updated.
 
 
 
