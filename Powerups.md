@@ -31,3 +31,6 @@ private void spawnPowerups() {
   }
 ```
 
+# Testing plan
+Powerups have been tested in accordance with the [Powerups Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Powerups-Testing-Plan)
+
