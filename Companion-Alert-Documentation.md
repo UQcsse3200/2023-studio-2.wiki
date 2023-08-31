@@ -1,5 +1,5 @@
 # Overview
-CompanionStatsDisplay is a Java class that represents a user interface component designed to display a message alert for companion entity. This component is typically used in games that feature companions or allies, and it provides visual feedback to players regarding their health status.We can leverage the CompanionStatsDisplay class to craft a basic UI element that portray an alert when player's health is less than a specified value and can be used to alert various other vital statistics. Through the act of instantiating an instance of this class and  integrating it into the game's user interface framework, players can be seamlessly immersed in a real-time alerts of information concerning their's health. 
+CompanionStatsDisplay is a Java class that represents a user interface component designed to display a message alert for companion entity. This component is typically used in games that feature companions or allies, and it provides visual feedback to players regarding their health status. We can leverage the CompanionStatsDisplay class to craft a basic UI element that portray an alert when player's health is less than a specified value and can be used to alert various other vital statistics. Through the act of instantiating an instance of this class and  integrating it into the game's user interface framework, players can be seamlessly immersed in a real-time alerts of information concerning their's health. 
 
 ![game_area](https://github.com/UQcsse3200/2023-studio-2/assets/62831255/9d6e808c-d1f2-41a4-8ca8-efedd39ffacb)
 
@@ -49,7 +49,9 @@ Updates the message display timer and clears the message when the timer expires.
 
 LibGDX: The core framework for developing cross-platform games.
 
+# Future improvements
 
+We have recognised that after sprint 1, there is commonality between the player alerts and the companion alerts. It would stick to best practice to combine these together and provide an abstraction for the alert class. In sprint 2, we will implement this, and provide a more consistent codebase, and upholding good software design patterns. 
 
 
 
