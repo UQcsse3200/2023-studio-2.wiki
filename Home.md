@@ -38,4 +38,5 @@ You can use the navigation bar on the right to find the page you're looking for.
 
 ## Story Outline
   * [Escape Earth](https://github.com/UQcsse3200/2023-studio-2/wiki/Story-Outline)
+  * [Level 1](https://github.com/UQcsse3200/2023-studio-2/wiki/Level-1-Story-Outline)
 
