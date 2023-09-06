@@ -1,7 +1,7 @@
 # Table of Contents
 [Home](./)
 
-[Game Design Document](https://github.com/UQcsse3200/2023-studio-2/wiki/Game-Design-Document-%E2%80%90-Studio-2-Escaping-Earth)
+[Game Design Document](Game-Design-Document-%E2%80%90-Studio-2-Escaping-Earth)
 
 ## Game Features
 
@@ -9,21 +9,21 @@
 
 [Upgrade Tree](UpgradeTree)
 
-[Player Movement](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Movement)
+[Player Movement](Player-Movement)
 
-[Player Weapons](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Weapons)
+[Player Weapons](Player-Weapons)
 
-[Ship and Extractor](https://github.com/UQcsse3200/2023-studio-2/wiki/Ship-and-Extractors)
+[Ship and Extractor](Ship-and-Extractors)
 
 ## Game Designs
-[Main Character Design](https://github.com/UQcsse3200/2023-studio-2/wiki/Main-Character)
+[Main Character Design](Main-Character)
 
-[Map Overview](https://github.com/UQcsse3200/2023-studio-2/wiki/Map-Overview)
+[Map Overview](Map-Overview)
 
 ## Game Engine Components
-[Damage Texture Component](https://github.com/UQcsse3200/2023-studio-2/wiki/Damage-Texture-Component)
+[Damage Texture Component](Damage-Texture-Component)
 
-[Interaction Controller and Interactable Components](https://github.com/UQcsse3200/2023-studio-2/wiki/Entity-Interactions)
+[Interaction Controller and Interactable Components](Entity-Interactions)
 
 ## Game Engine
 [Getting Started](Getting-Started)
