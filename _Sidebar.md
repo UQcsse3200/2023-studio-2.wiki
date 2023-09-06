@@ -86,3 +86,7 @@
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
+
+## Copyright
+
+[Attributions](Attributions)
