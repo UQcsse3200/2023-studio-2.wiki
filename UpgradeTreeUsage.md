@@ -36,3 +36,11 @@ elecWrench.add(new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH)
 ```
 
 ![Tree](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/d18e2256-4582-4f7e-ba83-0bdb80ec9c9b)
+
+
+## Future Implements
+* Line colour changes between locked and unlocked nodes (e.g. green-green for unlocked, red-red for locked).
+* Dynamic materials display - currently it only updates when an item is purchased, or the window is reopened.
+* Update the window background to be more in line with the Game Design UI goals.
+* Upgrade confirmation (e.g. "Would you like to upgrade... Yes/No confirmation"
+* Add Ship/Extractor placement or upgrades to the building tree.
