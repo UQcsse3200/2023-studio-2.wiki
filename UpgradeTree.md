@@ -4,9 +4,9 @@ This initially extends to upgrade weapons and a building hammer (to place or upg
 Upgrade purchases can be made with extracted ship resource `Nebulite` and the cost increases with the depth of the tree.
 
 ## Design
-Initial design...
+Initial design:
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/f9324579-68d8-4a45-b122-40c2dcb000f6)
 
 
-_Note, code usage can be visited at the [UpgradeTree Usage Wiki page](UpgradeTreeUsage)_
+_Note, code usage can be visited at the_ [UpgradeTree Usage Wiki page](UpgradeTreeUsage)
