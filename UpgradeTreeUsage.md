@@ -1,7 +1,11 @@
 ## Add a node to the Upgrade Tree
 
-Upgrade Tree Nodes can be easily modified, and this will be automatically drawn the Upgrade Window. Below is an example for adding ranged weapons into the ranged weapon tree.
+Upgrade Tree Nodes can be easily modified within the `UpgradeDisplay` class, and will be automatically drawn the Upgrade Window.
 
+The path to modify tree nodes is: ```main -> components -> upgradetree -> UpgradeDisplay```
+
+
+**Example: Adding multiple weapons to a rangedWeapons tree**
 
 _Note: Each frame of code corresponds to the first, second and third images located below_
 
