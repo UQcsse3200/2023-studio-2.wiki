@@ -10,7 +10,7 @@ _Note: Each frame of code corresponds to the first, second and third images loca
 // Create a tree containing ranged weapons
 rangedRoot = new UpgradeNode(slingshotConfig, WeaponType.SLING_SHOT);
         
-// Create and add a child node to the root of the tree (slingshot)
+// Create and add a child node to the root of the tree
 UpgradeNode wrenchNode = new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH);
         rangedRoot.addChild(wrenchNode2);
 
