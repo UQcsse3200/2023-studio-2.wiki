@@ -1,0 +1,34 @@
+## Add a node to the Upgrade Tree
+
+Upgrade Tree Nodes can be easily created, removed, or modified and will be automatically drawn within the Upgrade Window. Below is an example for adding ranged weapons into the ranged weapon tree.
+
+
+_Note: Each frame of code corresponds to the first, second and third images located below_
+
+**FRAME 1**
+```java
+// Create a tree containing ranged weapons
+rangedRoot = new UpgradeNode(slingshotConfig, WeaponType.SLING_SHOT);
+        
+// Create and add a child node to the root of the tree (slingshot)
+UpgradeNode wrenchNode = new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH);
+        rangedRoot.addChild(wrenchNode2);
+
+// Add the ranged weapon tree to the list of trees (currently melee, ranged, and building hammers)        
+trees.add(rangedRoot);
+
+```
+
+**FRAME 2**
+```java
+UpgradeNode elecWrench = new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH);
+rangedRoot.add(elecWrench);
+```
+
+**FRAME 3**
+```
+elecWrench.add(new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH););
+elecWrench.add(new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH););
+```
+
+![Tree](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/d18e2256-4582-4f7e-ba83-0bdb80ec9c9b)
