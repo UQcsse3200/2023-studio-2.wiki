@@ -5,7 +5,7 @@ Upgrade Tree Nodes can be easily modified, and this will be automatically drawn 
 
 _Note: Each frame of code corresponds to the first, second and third images located below_
 
-**FRAME 1**
+**FRAME 1: Create a root and child node**
 ```java
 // Create a tree containing ranged weapons
 rangedRoot = new UpgradeNode(slingshotConfig, WeaponType.SLING_SHOT);
@@ -19,13 +19,13 @@ trees.add(rangedRoot);
 
 ```
 
-**FRAME 2**
+**FRAME 2: Add a child to the root node**
 ```java
 UpgradeNode elecWrench = new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH);
 rangedRoot.add(elecWrench);
 ```
 
-**FRAME 3**
+**FRAME 3: Add two children to the elecWrench node**
 ```
 elecWrench.add(new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH););
 elecWrench.add(new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH););
