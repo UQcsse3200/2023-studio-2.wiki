@@ -16,7 +16,7 @@ rangedRoot = new UpgradeNode(slingshotConfig, WeaponType.SLING_SHOT);
         
 // Create and add a child node to the root of the tree
 UpgradeNode wrenchNode = new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH);
-        rangedRoot.addChild(wrenchNode2);
+        rangedRoot.addChild(wrenchNode);
 
 // Add the ranged weapon tree to the list of trees (currently melee, ranged, and building hammers)        
 trees.add(rangedRoot);
