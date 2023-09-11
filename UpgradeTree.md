@@ -1,5 +1,8 @@
-The Upgrade Tree is a fundamental part of the game that allows players to upgrade to new and improved weapons and hammers. 
-This initially extends to upgrade weapons and a building hammer (to place or upgrade to stronger walls) but could include things like ship upgrades or armour in the future. Upgrade purchases can be made with extracted ship resources and depend on the specific upgrade.
+The Upgrade Tree is a fundamental part of the game that allows players to upgrade to improved weapons and hammers. 
+This initially extends to upgrade weapons and a building hammer (to place or upgrade to stronger walls) but in the future could include things like extractor or powerup upgrades. 
+
+Upgrade purchases can be made with extracted ship resource `Nebulite` and the cost increases with the depth of the tree.
+
 ## Design
 Initial design...
 
