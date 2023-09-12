@@ -25,6 +25,10 @@
 
 [Interaction Controller and Interactable Components](Entity-Interactions)
 
+## Map
+
+[Config Files](Creating-Entities-with-Configuration-Files)
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
