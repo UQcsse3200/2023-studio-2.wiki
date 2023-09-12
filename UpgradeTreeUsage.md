@@ -6,6 +6,8 @@ The path to modify tree nodes is: ```main -> components -> upgradetree -> Upgrad
 
 **Example: Adding multiple weapons to a rangedWeapons tree**
 
+This can be done in the `buildTrees` function in `UpgradeDisplay`
+
 _Note: Each frame of code corresponds to the first, second and third images located below_
 
 **FRAME 1: Create a root and child node**
