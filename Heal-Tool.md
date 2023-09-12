@@ -1,0 +1,1 @@
+Using Heal tool in the game.
