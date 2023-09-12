@@ -1,7 +1,6 @@
 ## Add a node to the Upgrade Tree
 
-Upgrade Tree Nodes can be easily modified within the `UpgradeDisplay` class, and will be automatically drawn the Upgrade Window.
-
+Upgrade Tree Nodes can be modified within the `UpgradeDisplay` class, and will be automatically reflected within the upgrade tree game window.
 The path to modify tree nodes is: ```main -> components -> upgradetree -> UpgradeDisplay```
 
 
