@@ -16,6 +16,10 @@ This cutting-edge technology is deployed by the Horizon Quest upon entering atmo
 
 Normal and Broken Extractor images
 
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/8bd640f2-3fe2-4be6-a099-a1045d04095e)
+
+Extractor in use animation
+
 **Key Responsibilities:**
 
 - **Resource Collection:** Extractors continuously gather resources from celestial objects, debris, and other sources as the ship travels between planets. These resources include minerals, metals, energy sources, and more.
