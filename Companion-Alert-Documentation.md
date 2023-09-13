@@ -53,6 +53,8 @@ LibGDX: The core framework for developing cross-platform games.
 
 We have recognised that after sprint 1, there is commonality between the player alerts and the companion alerts. It would stick to best practice to combine these together and provide an abstraction for the alert class. In sprint 2, we will implement this, and provide a more consistent codebase, and upholding good software design patterns. 
 
+# Sprint 2
+In sprint 2, we are updating the alerts to actively track the companions location, so that all alerts look good and come from the companion. We do this by constantly sampling the companions location, and having a fixed offset to put the alert near the companion.
 
 
 
