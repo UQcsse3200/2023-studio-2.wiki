@@ -30,7 +30,7 @@ The `Turret` class inherits from the `PlaceableEntity` class and utilizes severa
 - `CombatStatsComponent`: Manages the health, damage, and other combat-related properties of the turret.
 - `HealthBarComponent`: Displays a health bar above the turret for visual feedback.
 - `TextureRenderComponent`: Handles the rendering of the turret's visual representation.
-- `FOVComponent`: Defines the turret's field of view, allowing it to detect and target enemy entities within its range.
+- `FOVComponent`: Defines the turret's field of view, allowing it to detect and target enemy entities within its range. Learn more (here)[https://github.com/UQcsse3200/2023-studio-2/wiki/FOV-Component].
 - `StructureDestroyComponent`: Enables the destruction of turrets.
 
 ## High-Level UML
