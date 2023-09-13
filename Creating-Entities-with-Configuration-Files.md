@@ -84,7 +84,7 @@ The `GameAreaConfig` class is used to store all static textures, sounds and map 
 ```
 
 ## The `AreaEntityConfig` class
-The `AreaEntityConfig` class is used to store all enemies that exist in a game area. Each type of entity has a unique list relating to its EntityConfig class. All entities should already have a list dedicated to them in the `AreaEntityConfig` class, but if not see the [[adding a new entity type|Creating-and-adding-a-new-Entity]]
+The `AreaEntityConfig` class is used to store all enemies that exist in a game area. Each type of entity has a unique list relating to its EntityConfig class. All entities should already have a list dedicated to them in the `AreaEntityConfig` class, but if not see the [[adding a new entity type|Creating-Entities-with-Configuration-Files#Creating-and-adding-a-new-Entity]]
 
 ```json
 {
