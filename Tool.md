@@ -56,3 +56,34 @@ public class HealTool extends Tool {
     }
 }
 ```
+# Specialised Abstract Classes
+Currently there exists one specialised abstract class which you can implement instead to provide some additional base functionality. This is the `PlacementTool`.
+## PlacementTool
+`PlacementTool` is an abstract `Tool` class which implements the interact method to place a structure at the interacted position.
+```java
+    @Override
+    public boolean interact(Entity player, GridPoint2 position) {
+        if (!isPositionValid(position)) {
+            return false;
+        }
+
+        if (!hasEnoughResources()) {
+            return false;
+        }
+
+        PlaceableEntity newStructure = createStructure(player);
+        newStructure.addComponent(new CostComponent(cost));
+
+        ServiceLocator.getStructurePlacementService().placeStructureAt(newStructure, position, false, false);
+
+        return true;
+    }
+```
+
+In turn, it instead requires you to implement the abstract method `createEntity(Entity player)` in a base class. This method should return a new instance of the structure to place. See this implementation in the BasicWallTool as an example.
+```java
+    @Override
+    public PlaceableEntity createStructure(Entity player) {
+        return BuildablesFactory.createWall(WallType.basic, player);
+    }
+```
