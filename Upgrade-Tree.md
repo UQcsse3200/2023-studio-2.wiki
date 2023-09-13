@@ -18,6 +18,15 @@ Upgrade purchases can be made with extracted ship resource `Nebulite` and the co
 * The tree contains a melee, ranged, and building hammer tree - all of which provide unique upgrades to the player.
 * Cost increases the deeper into the tree you go, so you must save up your `Nebulite` by using the [ship extractors](https://github.com/UQcsse3200/2023-studio-2/wiki/Ship-and-Extractors).
 
+# Upgrades
+_Note: These are as of 14-09-2023_
+1. Melee: `Stick -> Katana`
+2. Ranged: `Slingshot -> Throwable Wrench`
+3. Building Hammer: `Wooden hammer -> Stone hammer`
+
+* Switching your equipped weapons to others within the tree is simple - just click on the desired node and equip it to a respective melee or ranged weapon by pressing `1` or `2` on your keyboard.
+* Upgrading your building hammer allows you to place additional structures - simply equip your hammer by pressing `3` and then choose a building to place with the `T` key.
+
 # Code Specifics
 Code usage can be visited at the [Upgrade Tree Usage Wiki page](UpgradeTreeUsage)
 
