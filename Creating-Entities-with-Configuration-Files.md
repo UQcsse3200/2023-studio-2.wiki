@@ -84,7 +84,7 @@ The `GameAreaConfig` class is used to store all static textures, sounds and map 
 ```
 
 ## The `AreaEntityConfig` class
-The `AreaEntityConfig` class is used to store all enemies that exist in a game area. Each type of entity has a unique list relating to its EntityConfig class. All entities should already have a list dedicated to them in the `AreaEntityConfig` class, but if not see the [[adding a new entity type|Creating-Entities-with-Configuration-Files#Creating-and-adding-a-new-Entity]]
+The `AreaEntityConfig` class is used to store all enemies that exist in a game area. Each type of entity has a unique list relating to its EntityConfig class. All entities should already have a list dedicated to them in the `AreaEntityConfig` class, but if not, got to [[Creating and adding a new entity |Creating-Entities-with-Configuration-Files#Creating-and-adding-a-new-Entity]].
 
 ```json
 {
@@ -130,7 +130,7 @@ The `AreaEntityConfig` class is used to store all enemies that exist in a game a
         "y": 30
       }
     }
-  ],
+  ],****
   "upgradeBench": {
     "position" : {
       "x": 20,
@@ -140,9 +140,24 @@ The `AreaEntityConfig` class is used to store all enemies that exist in a game a
 }
 ```
 
-## Creating and adding a new Entity
+# Creating and adding a new Entity
+To create a new entity follow these steps:
 
-# Using the factories
-Currently the factories all should have legacy code - this is able to be used for the rest of sprint 2. As of sprint 3 this will all be deleted in favour of using Config files fully.
+## 1. Decide on your `EntityConfig` class
+When constructing a new entity type, you have two options:
+a. Use the `BaseEntityConfig`
+This can be used when the new entity does not have any unique properties to the `BaseEntityConfig` class.
+b. Create a new `EntityConfig` class [Recommended]
+This will usually be the best course of action as it allows for easy extension in future without large refactoring. This is needed for any entities that have additional properties that need to be saved, such as health, type, damage, etc.
 
-The rest of this page is a WIP
+## 2. Add your new entity type to the `AreaEntityConfig` class
+If you created a new `EntityConfig` class, you will have to add a new list (or singleton) variable to the `AreaEntityConfig` class. Additionally, you must add it to the `getAllConfigs()` method. This is so that when all entities have to be gathered, this will include entities with the new `EntityConfig` type.
+
+## 3. Implement into the `MapGameArea`
+The `MapGameArea` is the place where a `GameAreaConfig` json file gets loaded and used. So after you have setup your new `EntityConfig` type, you can add additional methods to the `MapGameArea` to use them via `mapConfig.areaEntityConfig.variableInAreaEntityConfig`. Please note that both `mapConfig.areaEntityConfig` and `mapConfig.areaEntityConfig.variableInAreaEntityConfig` can be **NULL**. If they are not defined in the json file (or defined invalidly), it will not change the value from `null`. This can cause a `NullPointerException` if you are not careful, so check in any method you call these variables in.
+
+### Using the factories
+***
+Currently the factories all should have legacy code which does not use config files and instead load a default entity config for that type - this is able to be used for the rest of sprint 2. As of sprint 3 this will all be deleted in favour of using Config files fully.
+***
+All `Entity` factories should be being constructed with _only_ a config file (except in special situations where other parameters are needed). This allows entities to be saved to json files and reloaded using the factories. If you are creating a new `Entity` for the game, please also create a factory that is able to be called from a config file.
