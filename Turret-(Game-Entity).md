@@ -1,0 +1,73 @@
+## Overview
+
+The `Turret` class is a placeable entity within the game responsible for creating and managing turret entities. Turrets are structures that can automatically target and fire at enemy entities within their range, providing a defensive mechanism for players. This class encompasses the behavior, properties, and interactions of turrets, including ammunition management.
+
+## Usage
+
+### Placing
+
+Players can place a turret by selecting an appropriate location within the game map and initiating the placement action. Placing a turret consumes resources based on its maximum ammunition capacity.
+
+### Firing
+
+Turrets automatically target and fire at nearby enemy entities within their line of sight. The firing rate is rate-limited to prevent excessive damage.
+
+### Ammunition Refill
+
+Players can interact with turrets to refill their ammunition using player resources. This action deducts the required resources from the player's inventory and replenishes the turret's ammunition.
+
+### Upgrading
+
+Turrets can be upgraded to different variants by interacting with them. The upgrades may include changes to damage, range, or other attributes.
+
+### Destroying
+
+Players can destroy a turret by initiating the destruction action, which immediately removes the turret from the game world.
+
+## Class
+
+The `Turret` class inherits from the `PlaceableEntity` class and utilizes several key components to define its behavior:
+
+- `PhysicsComponent`: Provides the necessary physics properties to handle collision and placement.
+- `ColliderComponent`: Defines the collision layer for turrets, ensuring they interact correctly with other game entities.
+- `HitboxComponent`: Specifies the hitbox layer, ensuring precise collision detection.
+- `CombatStatsComponent`: Manages the health, damage, and other combat-related properties of the turret.
+- `HealthBarComponent`: Displays a health bar above the turret for visual feedback.
+- `TextureRenderComponent`: Handles the rendering of the turret's visual representation.
+- `FOVComponent`: Defines the turret's field of view, allowing it to detect and target enemy entities within its range.
+- `StructureDestroyComponent`: Enables the destruction of turrets.
+
+## High-Level UML
+
+The following UML diagram illustrates the relationships between the `Turret` class and the components it utilizes:
+
+TO BE ATTACHED
+
+## Importing Turret Class
+
+```java
+com.csse3200.game.entities.buildables.Turret
+```
+
+## Purpose
+
+The `Turret` class serves the purpose of creating and managing individual turret entities within the game world. Turrets are essential for defending against enemy entities and provide a strategic element to the game.
+
+## Usage
+
+```java
+entity.getEvents().addListener("place", this::placeTurret);
+```
+
+Where `placeTurret` handles the placement and initialization of turrets.
+
+## Turret Type
+
+The turret type can be retrieved using the `GetTurretType()` method.
+
+## Testing
+
+Testing of the `Turret` class involves verifying its functionality and interaction with other game entities. This includes placing turrets, ensuring they target and fire at enemies correctly, and testing their collision behavior.
+
+TO BE DONE
+
