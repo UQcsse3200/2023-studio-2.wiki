@@ -95,3 +95,17 @@ To validate the correct behavior of the `UpgradeTree` class ensuring:
 ## **Dependencies:**
 - The `UpgradeTreeTest` class relies on the game's state observer to function correctly. 
 - Mockito is required to mock game state resources.
+
+# Test Plan for UpgradeDisplay
+
+## **Objective:**
+To validate the displaying of the Upgrade Tree window is correct, including:
+* Weapons not apart of the default unlocked weapons are locked.
+* All locked nodes are greyed out, have a lock overlay, and have a purchase button.
+* The tree draws and spaces the nodes appropriately, ensuring they do not overlap.
+* Lines and node backgrounds are drawn in correct order such that lines do not overlay weapon and background sprites.
+
+## **Methodology:**
+As the test class heavily depends on visuals, it is difficult to ensure from unit tests alone - therefore various visual tests were conducted.
+
+### **Visual Testing**
