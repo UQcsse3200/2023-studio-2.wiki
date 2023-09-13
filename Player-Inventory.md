@@ -30,4 +30,4 @@ PlayerActions class:
 
 
 ## Testing plan
-Player Inventory has been tested in accordance with the [Player Movement Inventory Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Inventory-Testing-Plan)
+Player Inventory has been tested in accordance with the [Player Inventory Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Inventory-Testing-Plan)
