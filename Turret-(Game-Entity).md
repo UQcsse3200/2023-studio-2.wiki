@@ -6,7 +6,7 @@ The `Turret` class is a placeable entity within the game responsible for creatin
 
 ### Placing
 
-Players can place a turret by selecting an appropriate location within the game map and initiating the placement action. Placing a turret consumes resources based on its maximum ammunition capacity.
+Players can place a turret by selecting it via the `StructureToolPicker` (press 3 to select the hammer, press T to open the ToolPicker menu) and clicking at an available location on the map. Placing a turret via the `StructureToolPicker` consumes resources based on the defined cost in the `structure_tools.json` config file.
 
 ### Firing
 
@@ -22,7 +22,7 @@ Turrets can be upgraded to different variants by interacting with them. The upgr
 
 ### Destroying
 
-Players can destroy a turret by initiating the destruction action, which immediately removes the turret from the game world.
+Players can destroy a turret by right clicking on it whilst the hammer is selected (press 3 to select the hammer), which immediately removes the turret from the game world.
 
 ## Class
 
