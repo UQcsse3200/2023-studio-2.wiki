@@ -31,6 +31,8 @@
 
 [Config Files](Creating-Entities-with-Configuration-Files)
 
+[Terrain Properties](Terrain-Properties)
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
