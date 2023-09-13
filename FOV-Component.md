@@ -25,14 +25,24 @@ FOVComponent fovComponent = new FOVComponent(radius, this::onEnterFOV, this::onE
 ```
 
 2. Attach the FOV component to the turret entity.
-```
+```java
 turretEntity.addComponent(fovComponent);
 ```
+3. Set TargetableEntity for enemies
+``` java
+// Create a TurretTargetableComponent 
+TurretTargetableComponent turretTargetableComponent = new TargetableEntityComponent();
 
+// Create entity to target
+Entity targetingEntity = new Entity();
+
+// Add component to entity
+targetingEntity.addComponent(turretTargetableComponent);
+```
 ### Updating the FOV Component
 ```java
 fovComponent.update();
-```### ## 
+```
 ## Example
 ```java
 // Create an FOV component with a radius of 5 units
@@ -46,15 +56,4 @@ while (gameIsRunning) {
     fovComponent.update();
     // Other game logic here
 }
-```
-### Set TargetableEntity
-``` java
-// Create a TurretTargetableComponent 
-TurretTargetableComponent turretTargetableComponent = new TargetableEntityComponent();
-
-// Create entity to target
-Entity targetingEntity = new Entity();
-
-// Add component to entity
-targetingEntity.addComponent(turretTargetableComponent);
 ```
