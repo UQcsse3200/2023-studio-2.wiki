@@ -8,7 +8,7 @@ You are a lone survivor in a world overcome by zombies, and your only hope for s
 * Cool Weapons and game modes as reward for challenges 
 ## Core Mechanics
 * Resource collectors on each planet - need to be defended by mobs
-* Can move between planets
+* Can move between planets (Refer to [Travel between planets](https://github.com/UQcsse3200/2023-studio-2/wiki/Travelling-between-planets) for details)
 * Multiple planets to fly between to advance towards a final goal
 * Top down action with player customization
 * Strategic gameplay for challenging sections - Defensive structure placement, weapon, and vehicle choice for each stage
