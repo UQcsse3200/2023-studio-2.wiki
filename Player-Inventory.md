@@ -1,0 +1,33 @@
+## Overview
+[Player Inventory](#159) is used to switch between weapons and get details on the equipped weapon.
+
+## Switch Weapons
+Weapons can be switched by either cycling through them using "TAB" or using number keys to directly switch to a weapon.
+
+## Update Weapons
+Active weapons can be updated through weapon upgrades in the skill tree.
+
+## Key Components
+InventoryComponent class:
+
+* `cycleEquipped`: Cycles through inventory when called.
+* `getEquippedType`: Returns the details of the equipped weapon.
+* `changeEquipped`: Updates active weapon.
+* `setEquipped`: Actives a specific inventory slot
+
+KeyboardPlayerInputComponent class:
+
+* `triggerInventoryEvent`: Updates player inventory based on user input; can cycle between weapons or equip a specific weapon.
+
+
+PlayerActions class:
+
+* `updateInventory`: Updates Inventory.
+
+## Future Directions
+
+* Implementation of HUD for inventory.
+
+
+## Testing plan
+Player Inventory has been tested in accordance with the [Player Movement Inventory Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Inventory-Testing-Plan)
