@@ -31,6 +31,8 @@ _ServiceLocator:_ Manages game resources and services.
 The Individual Movement with Rotational Component feature introduces a more advanced movement system for the companion entity. The walk() method allows the companion to move in a given direction, providing a greater degree of control over its movement. The stopMoving() method halts the companion's movement, ensuring smooth and controlled navigation.
 
 The movement/keyboard input is monitored because the companion is automatically drawn to the player whenever it is not being manually moved. So, there is an additional component - FollowEntity - which is being called every update and listening to if the companion is moving or not.
+https://github.com/UQcsse3200/2023-studio-2/wiki/FollowEntity
+
 
 By implementing these features, the Individual Movement with Rotational Component feature enhances the companion's interaction with the player, offering dynamic movement options and engaging gameplay.
 
