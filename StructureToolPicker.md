@@ -1,4 +1,4 @@
-First see [Components](./Components)
+See also [Components](./Components), [Tool](./Tool)
 
 The structure tool picker is a UI component which can be used to select a structure tool. When a structure tool is selected, it can perform an interaction at a given grid position within the map. Available tools are defined within the `structure_tools.json` config file and must have a corresponding class inheriting from `Tool`.
 
