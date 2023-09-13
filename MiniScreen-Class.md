@@ -8,8 +8,7 @@ The MiniScreen class is a fundamental component of the game's user interface, re
  * @param game The GdxGame instance that manages the game.
  */
 public MiniScreen(GdxGame game) {
-    // Constructor implementation
-}
+    this.game = game;
 ```
 ### Methods
 **render(float delta)**
@@ -21,7 +20,8 @@ public MiniScreen(GdxGame game) {
 Usage: Call this method to render the content of the mini-screen.
 ```@Override
 public void render(float delta) {
-    // Render implementation
+    ServiceLocator.getEntityService().update();
+        renderer.render();
 }
 ```
 
@@ -36,18 +36,7 @@ height: The new height of the game window.
 ```
 @Override
 public void resize(int width, int height) {
-    // Resize implementation
-}
-```
-**resize(int width, int height)**
-* Description: Resizes the mini-screen when the game window size changes.
-* Parameters:
-width: The new width of the game window.
-height: The new height of the game window.
-* Usage: Call this method to adjust the mini-screen's size when the game window is resized.
-```@Override
-public void resize(int width, int height) {
-    // Resize implementation
+    renderer.resize(width, height);
 }
 ```
 
@@ -57,7 +46,12 @@ public void resize(int width, int height) {
 ```
 @Override
 public void dispose() {
-    // Dispose implementation
+     renderer.dispose();
+        ServiceLocator.getRenderService().dispose();
+        ServiceLocator.getEntityService().dispose();
+
+        unloadAssets();
+        ServiceLocator.clear();
 }
 ```
 ### Private Methods
@@ -66,23 +60,21 @@ public void dispose() {
 * Usage: Called during initialization to load necessary assets.
 ```
 private void loadAssets() {
-    // Asset loading implementation
+   logger.debug("Loading assets");
+        ResourceService resourceService = ServiceLocator.getResourceService();
+        resourceService.loadTextures(introScreenAssets);
+        ServiceLocator.getResourceService().loadAll();
 }
 ```
-
-**private void loadAssets() {
-    // Asset loading implementation
-}
-
-**private void loadAssets() {
-    // Asset loading implementation
 }
 
 **unloadAssets()**
 * Description: Unloads game assets that are no longer needed.
 * Usage: Called when the mini-screen is disposed to free up memory.
 ```private void unloadAssets() {
-    // Asset unloading implementation
+     logger.debug("Unloading assets");
+        ResourceService resourceService = ServiceLocator.getResourceService();
+        resourceService.unloadAssets(introScreenAssets);
 }
 ```
 
@@ -91,51 +83,14 @@ private void loadAssets() {
 * Usage: Called during initialization to set up the mini-screen's UI.
 ```
 private void createUI() {
-    // UI creation implementation
+    logger.debug("Creating UI");
+        Stage stage = ServiceLocator.getRenderService().getStage();
+        Entity ui = new Entity();
+        ui.addComponent(new MiniScreenDisplay(game))
+                .addComponent(new InputDecorator(stage, 12));
+        ServiceLocator.getEntityService().register(ui);
 }
 ```
 
-+-----------------------------------+
-|             GdxGame              |
-+-----------------------------------+
-| - screen: ScreenType             |
-+-----------------------------------+
-| + setScreen(ScreenType): void    |
-+-----------------------------------+
-            |
-            |
-            v
-+-----------------------------------+
-|           MiniScreen             |
-+-----------------------------------+
-| - game: GdxGame                  |
-| - renderer: Renderer             |
-| - introScreenAssets: String[]    |
-+-----------------------------------+
-| + MiniScreen(GdxGame)            |
-| + render(float): void            |
-| + resize(int, int): void         |
-| + dispose(): void                |
-| - loadAssets(): void             |
-| - unloadAssets(): void           |
-| - createUI(): void               |
-+-----------------------------------+
-            |
-            |
-            v
-+-----------------------------------+
-|       MiniScreenDisplay          |
-+-----------------------------------+
-| - game: GdxGame                  |
-| - background: Image              |
-| - rootTable: Table               |
-+-----------------------------------+
-| + MiniScreenDisplay(GdxGame)     |
-| + create(): void                 |
-| - addUIElements(): void          |
-| - startGame(): void              |
-| + draw(SpriteBatch): void        |
-| + update(): void                 |
-| + dispose(): void                |
-| + setSkin(Skin): void            |
-+-----------------------------------+
+### Flow
+``![](uml.jpg)``
