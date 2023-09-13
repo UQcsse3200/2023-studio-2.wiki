@@ -1,42 +1,33 @@
-## Add a node to the Upgrade Tree
+## Code specifics
+### Related Classes
+`UpgradeNode` : Contains the data which is specific to a single node. This includes its image path, weapon type, children nodes, position on screen, etc.
 
-Upgrade Tree Nodes can be modified within the `UpgradeDisplay` class, and will be automatically reflected within the upgrade tree game window.
-The path to modify tree nodes is: ```main -> components -> upgradetree -> UpgradeDisplay```
+`UpgradeTree` : Contains information relating to the overall tree such as unlocking or getting unlocked weapons and material subtraction from the extractors placed on the map.
 
+`UpgradeDisplay` : Handles everything relating to drawing the upgrade tree window like drawing sprites, spacing nodes, connecting lines, etc.
 
-**Example: Adding multiple weapons to a rangedWeapons tree**
-
-This can be done in the `buildTrees` function in `UpgradeDisplay`
-
-_Note: Each frame of code corresponds to the first, second and third images located below_
-
-**FRAME 1: Create a root and child node**
+## How to add or remove nodes
+Within the `UpgradeDisplay` class is the `buildTrees` function which can be easily modified to change the upgrade tree:
+1. **Define a desired weapon config and root node(s):** _(weapon configs can be found in `config/weapons.json`)_
 ```java
-// Create a tree containing ranged weapons
-rangedRoot = new UpgradeNode(slingshotConfig, WeaponType.SLING_SHOT);
-        
-// Create and add a child node to the root of the tree
-UpgradeNode wrenchNode = new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH);
-        rangedRoot.addChild(wrenchNode);
-
-// Add the ranged weapon tree to the list of trees (currently melee, ranged, and building hammer trees exist)        
-trees.add(rangedRoot);
-
+WeaponConfig katanaConfig = weaponConfigs.GetWeaponConfig(WeaponType.KATANA);
+UpgradeNode root = new UpgradeNode(katanaConfig, WeaponType.KATANA);
 ```
 
-**FRAME 2: Add a child to the root node**
+2. **Add any amount of children to the newly defined root node with the `addChild` function:**
+```java 
+root.addChild(new UpgradeNode(katanaConfig, WeaponType.KATANA));
+root.addChild(new UpgradeNode(katanaConfig, WeaponType.KATANA));
+```
+
+3. **Add the root node to the list of `trees`:**
 ```java
-UpgradeNode elecWrench = new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH);
-rangedRoot.add(elecWrench);
+trees.add(root);
 ```
 
-**FRAME 3: Add two children to the elecWrench node**
-```
-elecWrench.add(new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH););
-elecWrench.add(new UpgradeNode(rangedWrenchConfig, WeaponType.THROW_ELEC_WRENCH););
-```
+4. **Observe the newly created tree in-game:**
 
-![Tree](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/d18e2256-4582-4f7e-ba83-0bdb80ec9c9b)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/a8bb38a1-b5ff-497b-90f3-dccc53e3f90f)
 
 
 ## Future Implements
