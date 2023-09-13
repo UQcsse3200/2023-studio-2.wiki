@@ -73,6 +73,7 @@ Here is an example config file.
       },
       "texture": "images/structure-icons/stone_wall.png"
     }
+  }
 }
 ```
 ## Properties
