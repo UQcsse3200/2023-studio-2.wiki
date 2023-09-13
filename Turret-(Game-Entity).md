@@ -16,10 +16,6 @@ Turrets automatically target and fire at nearby enemy entities within their line
 
 Players can interact with turrets to refill their ammunition using player resources. This action deducts the required resources from the player's inventory and replenishes the turret's ammunition.
 
-### Upgrading
-
-Turrets can be upgraded to different variants by interacting with them. The upgrades may include changes to damage, range, or other attributes.
-
 ### Destroying
 
 Players can destroy a turret by right clicking on it whilst the hammer is selected (press 3 to select the hammer), which immediately removes the turret from the game world.
@@ -56,18 +52,14 @@ The `Turret` class serves the purpose of creating and managing individual turret
 ## Usage
 
 ```java
-entity.getEvents().addListener("place", this::placeTurret);
+var TurretConfigs turretConfigs = FileLoader.readClass(TurretConfigs.class, "configs/turrets.json");
+
+var turret = new Turret(turretConfigs.getTurretConfig(type));
+
+ServiceLocator.getStructurePlacementService().placeStructureAt(turret, new GridPoint2(0,0));
 ```
-
-Where `placeTurret` handles the placement and initialization of turrets.
-
-## Turret Type
-
-The turret type can be retrieved using the `GetTurretType()` method.
 
 ## Testing
 
 Testing of the `Turret` class involves verifying its functionality and interaction with other game entities. This includes placing turrets, ensuring they target and fire at enemies correctly, and testing their collision behavior.
-
-TO BE DONE
 
