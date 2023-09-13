@@ -84,4 +84,4 @@ The key for each entry (e.g. `com.csse3200.game.components.structures.tools.Basi
 - texture - this points to a png file containing the icon to use for this tool.
 
 ## Adding your own
-To add your own tool to the StructureToolPicker, you must first create a `Tool` ([see here](...)). Once a `Tool` is created, you can then add a new entry to the config by creating a new key value entry within `toolConfigs`, where the key is the long name of your new `Tool` class, and the value is an object containing the properties [here](#properties).
+To add your own tool to the StructureToolPicker, you must first create a `Tool` ([see here](./Tool)). Once a `Tool` is created, you can then add a new entry to the config by creating a new key value entry within `toolConfigs`, where the key is the long name of your new `Tool` class, and the value is an object containing the properties [here](#properties).
