@@ -10,7 +10,7 @@ Players can place a turret by selecting it via the `StructureToolPicker` (press 
 
 ### Firing
 
-Turrets automatically target and fire at nearby enemy entities within their line of sight. The firing rate is rate-limited to prevent excessive damage.
+Turrets automatically target and fire at nearby enemy entities within their line of sight. The firing rate is rate-limited to prevent excessive damage. Each time a turret fires, its ammunition is reduced by one. Once its ammunition runs out, it will no longer be able to fire.
 
 ### Ammunition Refill
 
