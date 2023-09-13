@@ -13,6 +13,8 @@
 
 [Player Weapons](Player-Weapons)
 
+[Player Inventory](Player-Inventory)
+
 [Ship and Extractor](Ship-and-Extractors)
 
 ## Game Designs
