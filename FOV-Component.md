@@ -13,7 +13,7 @@ The FOV (Field of View) component is a critical part of the game engine, respons
 
 ## Introduction
 
-The FOV component is used to determine which enemies are within the field of view of a turret. It accomplishes this by checking the distance between the turret and potential enemy entities. When an enemy enters or exits the field of view, callback functions can be triggered to perform specific actions.
+The FOV component is used to determine which enemies are within the field of view of a turret. It accomplishes this by checking the distance between the turret and entities which have a TurretTargetableComponent attached. When an enemy enters or exits the field of view, callback functions can be triggered to perform specific actions.
 
 ## Usage
 
