@@ -6,17 +6,13 @@ The Individual Movement with Rotational Component feature empowers the companion
 `CompanionActions companionActions = new CompanionActions();`
 
 ### Methods
-_void walk(Vector2 direction):_ Moves the companion in a given direction.
+_void move(Vector2 direction):_ Moves the companion in a given direction.
 
-_void stopWalking():_ Stops the companion from walking.
-
-_void setPlayerEntity(Entity playerEntity):_ Sets the player entity reference for the companion.
+_void stopMoving():_ Stops the companion from moving.
 
 _void update():_ Updates the companion's movement and speed based on user input.
 
 _boolean isMovementKeyPressed():_ Checks if any movement keys are pressed.
-
-_void updateFollowPlayer():_ Updates the companion's position to follow the player.
 
 _void updateSpeed():_ Updates the companion's movement speed.
 
@@ -32,8 +28,9 @@ _Vector2:_ Provides vector operations for position calculations.
 _ServiceLocator:_ Manages game resources and services.
 
 ## Implementation Details
-The Individual Movement with Rotational Component feature introduces a more advanced movement system for the companion entity. The walk() method allows the companion to move in a given direction, providing a greater degree of control over its movement. The stopWalking() method halts the companion's movement, ensuring smooth and controlled navigation.
-Additionally, the update() method continuously monitors user input to adjust the companion's speed and behavior. Updatefollowplayer() implements Companion’s own movements along with following the player.
+The Individual Movement with Rotational Component feature introduces a more advanced movement system for the companion entity. The walk() method allows the companion to move in a given direction, providing a greater degree of control over its movement. The stopMoving() method halts the companion's movement, ensuring smooth and controlled navigation.
+
+The movement/keyboard input is monitored because the companion is automatically drawn to the player whenever it is not being manually moved. So, there is an additional component - FollowEntity - which is being called every update and listening to if the companion is moving or not.
 
 By implementing these features, the Individual Movement with Rotational Component feature enhances the companion's interaction with the player, offering dynamic movement options and engaging gameplay.
 
