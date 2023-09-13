@@ -47,3 +47,14 @@ while (gameIsRunning) {
     // Other game logic here
 }
 ```
+### Set TargetableEntity
+```
+// Create a TurretTargetableComponent 
+TurretTargetableComponent turretTargetableComponent = new TargetableEntityComponent();
+
+// Create entity to target
+Entity targetingEntity = new Entity();
+
+// Add component to entity
+targetingEntity.addComponent(turretTargetableComponent);
+```
