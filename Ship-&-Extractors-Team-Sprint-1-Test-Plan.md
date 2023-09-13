@@ -1,5 +1,5 @@
 # Extractors
-The extractor sprite and collision will need user testing. This is fairly simple, verifying the extractor appears on the screen in the expected position.
+The extractor sprite, animation and collision will need user testing. This is fairly simple, this testing process is implicitly executed by verifying that upon entry to the first playable area, the extractor appears broken in the expected position and then once it is repaired, it begins the extraction animation which includes the ore sprite pop-up.
 
 ## Resource Enum
 This is a very simple enum, does not need testing directly however its use will be tested in the production component indirectly.
