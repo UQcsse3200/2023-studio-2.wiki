@@ -13,4 +13,4 @@ _Note, code usage can be visited at the_ [UpgradeTree Usage Wiki page](UpgradeTr
 
 
 ## Testing Plan
-The detailed testing plan is located on the [UpgradeTree testing plan wiki page]()
+The detailed testing plan is located on the [UpgradeTree testing plan wiki page](https://github.com/UQcsse3200/2023-studio-2/wiki/Upgrade-Tree-Testing-Plan)
