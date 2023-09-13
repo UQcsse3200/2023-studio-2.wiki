@@ -1,0 +1,97 @@
+# Test Plan for UpgradeNode
+
+## **Objective:**
+To validate the correct behavior of the `UpgradeNode` class ensuring:
+* Upgrade nodes are successfully created and store the correct weapon information.
+* Child nodes can be added to an upgrade node.
+* The `x` and `y` coordinates, as well as the depth of a node, can be set and retrieved accurately.
+
+## **Methodology:**
+
+### **Setup (BeforeEach):**
+* Mock necessary components and services.
+* Create a sample `WeaponConfig` and `WeaponType` for testing purposes.
+
+### **Test Case 1: testNodeCreation**
+**Objective:** To verify the creation of an upgrade node.
+  
+**Steps:**
+1. Use the `UpgradeNode` constructor to create a new node.
+2. Validate that the node's `imagePath` and `weaponType` matches the respective node data.
+
+### **Test Case 2: testAddChildNode**
+**Objective:** To validate the addition of a child node.
+  
+**Steps:**
+1. Create an upgrade node instance.
+2. Add a child node to the created node using `addChild`.
+3. Validate that the child node has been added successfully.
+
+### **Test Case 3: testSetAndGetCoordinates**
+**Objective:** To verify setting and getting the x and y coordinates of a node.
+  
+**Steps:**
+1. Create an upgrade node instance.
+2. Set the `x` and `y` coordinates using `setX` and `setY`.
+3. Validate that the set coordinates match the retrieved values.
+
+### **Test Case 4: testSetAndGetDepth**
+**Objective:** To validate setting and getting the depth of a node.
+  
+**Steps:**
+1. Create an upgrade node instance.
+2. Set a depth value using `setDepth`.
+3. Validate that the set depth matches the retrieved value.
+
+## **Dependencies:**
+- `WeaponConfig` and `WeaponType` are required to test tree nodes.
+
+---
+
+# Test Plan for UpgradeTree
+
+## **Objective:**
+To validate the correct behavior of the `UpgradeTree` class ensuring:
+* Weapons can be unlocked and checked if they are unlocked.
+* Materials can be retrieved and subtracted accurately (with respect to extractor resources)
+
+## **Methodology:**
+
+### **Setup (BeforeEach):**
+* Mock necessary components and services.
+* Initialize a new `UpgradeTree` instance.
+
+### **Test Case 1: testUnlockWeapon**
+**Objective:** To verify the ability to unlock a weapon.
+  
+**Steps:**
+1. Unlock a weapon using `unlockWeapon`.
+2. Validate that the weapon is added to the list of unlocked weapons (including default weapons).
+
+### **Test Case 2: testIsWeaponUnlocked**
+**Objective:** To verify if a weapon is unlocked or not.
+  
+**Steps:**
+1. Unlock a weapon using `unlockWeapon`.
+2. Use `isWeaponUnlocked` to check if the weapon is unlocked.
+3. Validate that it returns `true`.
+
+### **Test Case 3: testGetMaterials**
+**Objective:** To validate the retrieval of materials.
+  
+**Steps:**
+1. Mock the game's state observer to return a certain amount of materials.
+2. Use `getMaterials` to retrieve the amount.
+3. Validate that the retrieved amount matches the mock value.
+
+### **Test Case 4: testSubtractMaterials**
+**Objective:** To verify the subtraction of materials.
+  
+**Steps:**
+1. Mock the game's state observer to return a certain amount of materials.
+2. Subtract a certain amount using `subtractMaterials`.
+3. Validate that the correct amount has been subtracted.
+
+## **Dependencies:**
+- The `UpgradeTreeTest` class relies on the game's state observer to function correctly. 
+- Mockito is required to mock game state resources.
