@@ -10,9 +10,6 @@ The FOV (Field of View) component is a critical part of the game engine, respons
 - [Usage](#usage)
   - [Creating an FOV Component](#creating-an-fov-component)
   - [Updating the FOV Component](#updating-the-fov-component)
-- [Example](#example)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Introduction
 
