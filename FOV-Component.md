@@ -48,7 +48,7 @@ while (gameIsRunning) {
 }
 ```
 ### Set TargetableEntity
-```
+``` java
 // Create a TurretTargetableComponent 
 TurretTargetableComponent turretTargetableComponent = new TargetableEntityComponent();
 
