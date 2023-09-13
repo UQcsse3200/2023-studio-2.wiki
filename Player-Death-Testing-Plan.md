@@ -1,0 +1,37 @@
+# Introduction:
+Player Death is an integral aspect of the game's function, and the implementation of a death screen was important to communicate to the user that the player has died and give them the option to either respawn or exit to the main menu. To improve the implementation of player death, a death animation was added. Therefore, these implementations must be adequately tested, and so `PlayerDeathScreen` and the player death animation were tested in accordance with the following testing plan:
+
+# Test Plan for PlayerDeathScreen
+
+## Objective:
+
+To validate that the death screen pops up once the player dies, by ensuring the death screen is displayed once the player's health reaches zero, after waiting 750ms (which allows time for the death animation to play).
+
+## Methodology:
+
+### **Test Case 1: DeathBackground**
+
+**Objective:** To validate the death screen showing up once the player's health reaches zero.
+
+**Steps:**
+1. Mock a GdxGame.
+2. Create `Player` entity, and add the `CombatStatsComponent` with the default player stats.
+3. Set player health to zero, to trigger the `PlayerDeathScreen`.
+4. Wait 4 seconds, to allow time for the death animation to play. 
+5. Assert that the screen currently being displayed is the `PlayerDeathScreen`.
+
+# Test Plan for Player Death Animation and Death Screen
+
+## Objective:
+
+To validate that the death animation of the player is shown when the player's health reaches 0. Also validates the death screen showing up 750 ms later. This is to ensure:
+- The death animation is displayed once the player's health reaches zero.
+- The death animation is completed before the death screen pops up.
+- The death of the player shows all 5 frames of the animation.
+- The death screen displays the two options of either respawning or exiting to the main menu.
+
+## Methodology:
+
+Since the death animation is a visual component, the best way to test its function is to provide a video of the animation. This video can also be used to test the display of the death screen. The following video provides this visual test:
+
+
