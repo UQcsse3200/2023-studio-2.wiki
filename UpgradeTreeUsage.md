@@ -26,6 +26,7 @@ trees.add(root);
 ```
 
 4. **Observe the newly created tree in-game:**
+_Note: you must `F` to interact with the upgrade bench near the ship_
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/a8bb38a1-b5ff-497b-90f3-dccc53e3f90f)
 
