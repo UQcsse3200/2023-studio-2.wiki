@@ -22,12 +22,16 @@ https://github.com/UQcsse3200/2023-studio-2/wiki/The-Individual-Movement-with-Ro
 
 *Link 4:*
 
-Basic Player Tracking
+Basic Player Tracking - OUTDATED AND NOT USED ANYMORE
 
 https://github.com/UQcsse3200/2023-studio-2/wiki/Basic-Player-Tracking-Feature
 
-
 *Link 5:*
+New entity tracking - more generalised and extendable
+https://github.com/UQcsse3200/2023-studio-2/wiki/FollowEntity
+
+
+*Link 6:*
 
 Boost effect and keyboard input special effects:
 
