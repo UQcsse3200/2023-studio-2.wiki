@@ -109,3 +109,28 @@ To validate the displaying of the Upgrade Tree window is correct, including:
 As the test class heavily depends on visuals, it is difficult to ensure from unit tests alone - therefore various visual tests were conducted.
 
 ### **Visual Testing**
+
+#### **1: Basic Tests**
+1. Are node sprites, lines, and backgrounds drawn?
+2. Are the default weapons unlocked (stick, slingshot ball, woodhammer)?
+3. Are the materials and exit buttons located appropriately?
+4. Does the exit button remove the window from the stage?
+5. Is there enough space between nodes (horizontally and vertically)?
+6. Is there any overlapping? (locks, lines, backgrounds)
+7. Does clicking the upgrade button with enough resources remove the lock, and lighten the image (indicating unlocked) or vice versa?
+8. Does the upgrade button animate down and up on button presses?
+
+_Example: Base upgrade tree window_
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/b3caadcf-087d-4d4a-926e-2a199247855a)
+
+
+#### **2: Node addition and removal testing**
+1. Does adding a new node space correctly in the tree? 
+2. Does removing a root node resize all trees correctly?
+3. If multiple nodes are added, do they space correctly?
+
+_Example: Melee Root node removed, multiple children added to ranged tree_
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/651ad7eb-5cc0-4676-b185-fe1c64de8ce5)
+
