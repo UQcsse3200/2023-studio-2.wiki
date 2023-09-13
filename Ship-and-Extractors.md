@@ -12,7 +12,7 @@ The Evermore Extractors play an important role in your survival strategy. They a
 
 This cutting-edge technology is deployed by the Horizon Quest upon entering atmospheric entry. The extractors then remain in orbit until you select a mining location. A force field surrounds the extractor while it falls to minimize fall damage. However, once it lands, the force field disengages. If the extractor is exposed to too much damage after landing, it will stop working. If this occurs, it will require reinforcement derived from Durasteel.
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/ba5d3820-4553-4337-868d-ca129abe7745)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/d8190de2-4a3b-4667-87b6-1c4c9e7a7f3b)
 
 Normal and Broken Extractor images
 
