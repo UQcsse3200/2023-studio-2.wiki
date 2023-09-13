@@ -1,44 +1,28 @@
 # ********Design Inspiration - Main Character********
 
-Here is the design Inspiration we have worked on. As the game's theme is Escape Earth thus the Player's skin looks like he is wearing red suit which has covered his whole body and carrying a backpack to gather essential resources for his journey. 
-
+Here is the initial inspiration for the main character's sprite. As the game's theme is Escape Earth, the player's skin was intended to appear like he is wearing a space helmet to ensure his survival. It was also decided that the character sprite would be in a 16-bit pixel art style, to ensure cohesion in game asset design.
 
 <img width="550" alt="Screenshot 2023-08-18 at 2 17 36 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/3f922086-d736-4ac2-8486-0cf8350f49db">
 
 
 ## ****Main Character's Weapon Inspiration****
 
-<img width="314" alt="Screenshot 2023-08-25 at 1 32 17 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/aec1fe6b-8d8c-4156-a60d-982d486c77af">
-
-<img width="285" alt="Screenshot 2023-08-25 at 1 33 47 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/f322665f-3369-4a48-9666-1562b8fc5884">
-
-Weapon is a Baseball bat according to Sprint 1' Task Ticket
-
-## ******Weapon's Movement Inspiration******
-
-![pav-creations-lumberjack-melee-attack-animation](https://github.com/UQcsse3200/2023-studio-2/assets/85483796/dc1a6f69-7a44-40b3-9434-325c936027f8)
-
-<img width="738" alt="Screenshot 2023-08-19 at 3 57 44 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/dd8e00ec-79e1-440f-aac6-3817661e12b6">
+Player weapons consist of a short range attack, long range attack and homing projectile.
 
 ## ****Main Character 8 Directional Designs****
 
-Following are the character's designs. With the support of design committee and Map team, player team come off with a 16x16pixel canvas design. 
+While an initial character design was created by hand, it quickly became clear that without the skill to animate each individual animation frame, the best method would be to find a free, open-source sprite online and edit it to our needs. Accordingly, the following sprite was found, ([avaliable on itch.io](https://gamekrazzy.itch.io/8-direction-top-down-character), created by Gamekrazzy). This sprite came will 8-directional movement animations, and dodge animations.
 
+<img width="485" alt="Screenshot 2023-09-13 at 10 08 15 am" src="https://github.com/UQcsse3200/2023-studio-2/assets/109852290/7e5f575c-2783-434d-be9e-e71525a1a559">
 
-<img width="228" alt="Screenshot 2023-08-25 at 1 46 23 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/ad84c931-6068-48ab-a0ce-b5f83607385e">
-<img width="265" alt="Screenshot 2023-08-25 at 1 46 55 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/bd5d271b-ab69-4ca2-9767-0ff26deffe03">
-<img width="179" alt="Screenshot 2023-08-25 at 1 47 12 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/259248f4-fd00-4910-90eb-599c273c1c77">
-<img width="209" alt="Screenshot 2023-08-25 at 1 47 28 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/9d87dbd5-3a11-464d-b3f3-d9f0323d97f4">
-<img width="228" alt="Screenshot 2023-08-25 at 1 47 41 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/ec5ff9cd-e48e-4924-a48c-a0cd232dad83">
-<img width="210" alt="Screenshot 2023-08-25 at 1 47 56 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/c7034924-5a7a-4d68-a9bb-cd4525f5791d">
-<img width="234" alt="Screenshot 2023-08-25 at 1 48 08 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/5d11b7be-26d4-410c-974f-bdaed2b5c198">
-<img width="275" alt="Screenshot 2023-08-25 at 1 48 19 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/07b2042c-1e5b-4870-a4bd-b39e50bf7cca">
+However, it was clear that this sprite did not match the theme well. Accordingly, each frame was edited such that the sprite had an astronaut helmet on. This can be seen below:
 
-COLOUR PALETTE - 
-1. Front(head) - #ffad60, #ffcd94, #ffdbac, #f1c37d, #787572, #947b62
-2. Front(Above waist) - #613d24, #e00422, #f5234d, #ffad60, #f1c37d, #ed8c2b, #c68642, #8d5524, #613d24, #765339
-3. Front(Waist) - #090300, #391e0b
-4. Front(Below waist) - #e00422, #cc2929, #ed8c2b, #edb663, #f5234d
+<img width="475" alt="Screenshot 2023-09-13 at 10 08 28 am" src="https://github.com/UQcsse3200/2023-studio-2/assets/109852290/00612567-3acf-474e-8136-fcc667cc6baa">
+
+Full sprite sheet: 
+
+![player](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/4ed04239-adc0-4cb3-8c84-b457b643c75b)
+
 
 ## ****Player Weapon (Baseball Bat)****
 
@@ -56,15 +40,25 @@ Animations added to PlayerFactory class are shown below:
 ```java
 AnimationRenderComponent animator =
             new AnimationRenderComponent(
-                    ServiceLocator.getResourceService().getAsset("images/playerSS.atlas", TextureAtlas.class));
-    animator.addAnimation("UP", 1f);
-    animator.addAnimation("DOWN", 1f);
-    animator.addAnimation("LEFT", 1f);
-    animator.addAnimation("RIGHT", 1f);
-    animator.addAnimation("UP_RIGHT", 1f);
-    animator.addAnimation("UP_LEFT", 1f);
-    animator.addAnimation("DOWN_RIGHT", 1f);
-    animator.addAnimation("DOWN_LEFT", 1f);
+                    ServiceLocator.getResourceService().getAsset("images/player.atlas", TextureAtlas.class));
+    animator.addAnimation("Character_StandDown", 0.2f);
+    animator.addAnimation("Character_StandUp", 0.2f);
+    animator.addAnimation("Character_StandLeft", 0.2f);
+    animator.addAnimation("Character_StandRight", 0.2f);
+
+    animator.addAnimation("Character_DownLeft", 0.2f, Animation.PlayMode.LOOP);
+    animator.addAnimation("Character_UpRight", 0.2f, Animation.PlayMode.LOOP);
+    animator.addAnimation("Character_Up", 0.2f, Animation.PlayMode.LOOP);
+    animator.addAnimation("Character_Left", 0.2f, Animation.PlayMode.LOOP);
+    animator.addAnimation("Character_DownRight", 0.2f, Animation.PlayMode.LOOP);
+    animator.addAnimation("Character_Down", 0.2f, Animation.PlayMode.LOOP);
+    animator.addAnimation("Character_UpLeft", 0.2f, Animation.PlayMode.LOOP);
+    animator.addAnimation("Character_Right", 0.2f, Animation.PlayMode.LOOP);
+
+    animator.addAnimation("Character_RollDown", 0.1f, Animation.PlayMode.NORMAL);
+    animator.addAnimation("Character_RollRight", 0.1f, Animation.PlayMode.NORMAL);
+    animator.addAnimation("Character_RollLeft", 0.1f, Animation.PlayMode.NORMAL);
+    animator.addAnimation("Character_RollUp", 0.1f, Animation.PlayMode.NORMAL);
 ```
 
 Here is the link of [Player Asset](https://github.com/UQcsse3200/2023-studio-2/wiki/Testing-of-Player-Assets) Testing. 
