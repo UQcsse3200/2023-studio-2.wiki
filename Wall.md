@@ -4,7 +4,7 @@ The `Wall` class is a placeable entity within the game. It is responsible for cr
 
 # Usage
 ## Placing
-Players can place a dirt wall by left clicking anywhere within the game map. A wall must be placed on an even tile to make it easier to place walls in line with each other. Placing a wall will consume 2 unobtanium.
+Players can place a dirt wall by selecting it via the `StructureToolPicker` and then left clicking anywhere within the game map. A wall must be placed on an even tile to make it easier to place walls in line with each other. Placing a wall will consume 2 unobtanium.
 
 ## Upgrading
 Players can upgrade a wall by left clicking on it. Currently there are two wall variants, dirt and stone. If you left-click on a dirt wall it will be replaced with a stone wall. If you left click on a stone wall, nothing will happen since there is no higher tier. Upgrading a wall will consume 2 unobtanium.
