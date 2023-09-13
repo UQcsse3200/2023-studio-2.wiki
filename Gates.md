@@ -5,7 +5,7 @@ Gates are used to allow the player to travel through walls. It has a collision b
 A gate can be placed by holding left-control and left-clicking simultaneously.
 
 ## Remove
-A gate can be removed by pressing right-click on its' position.
+A gate can be removed by pressing right-click on its position.
 
 # Implementation
 The `Gate` class is a component of the game's entities. It is responsible for creating and managing gate entities which can be placed/opened/removed in the game environment. The gate uses the following components.
