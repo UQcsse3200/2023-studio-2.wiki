@@ -37,3 +37,6 @@ _Note: you must `F` to interact with the upgrade bench near the ship_
 * Update the window background to be more in line with the Game Design UI goals.
 * Upgrade confirmation (e.g. "Would you like to upgrade... Yes/No confirmation"
 * Add Ship/Extractor placement or upgrades to the building tree.
+
+## UML Diagram
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/fe5b1dc4-b901-491d-8372-d51fe429e7b9)
