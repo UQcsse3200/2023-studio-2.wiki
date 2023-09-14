@@ -22,7 +22,8 @@ The player can do basic movements with the ship using the arrow keys as follows:
 
 ## Code Documentation
 
-Method for spaceship movement
+Method for spaceship movement animation transformation, determine current spaceship velocity and change spaceship sprite
+orientation based on velocity.
 
 ```Java
 void playAnimation(Vector2 direction) {
