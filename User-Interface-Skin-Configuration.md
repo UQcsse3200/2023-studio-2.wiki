@@ -1,173 +1,77 @@
-# Overview
+# UI Pack RPG Expansion Wiki
 
-The KenVector Future Plus UI skin is a comprehensive graphical user interface (UI) design framework for applications and software interfaces. This skin features a modern and sleek appearance, with various styles for buttons, labels, sliders, checkboxes, progress bars, and more. The skin is built to offer flexibility and customization, making it suitable for a wide range of applications.
-[KenneyUI](https://www.kenney.nl/assets/ui-pack)
+![uipack_rpg_sheet](https://github.com/UQcsse3200/2023-studio-2/assets/140365701/4449a9c9-a6b6-4a3a-8bd2-1ca54e2c2dbe)
 
-
-
-
-## Table of Contents
-
-[Overview](https://github.com/UQcsse3200/2023-studio-2/wiki/User-Interface-Skin-Configuration#overview)
-
-[Styles](https://github.com/UQcsse3200/2023-studio-2/wiki/User-Interface-Skin-Configuration#styles)
-
-[Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/User-Interface-Skin-Configuration#contributors)
-
-
-## Styles
-
-## Bitmap Fonts
-
-thick_black: A bitmap font with a bold appearance. It is suitable for headings and other prominent text.
-
-thick_white: Similar to thick_black but with a white color, making it ideal for dark backgrounds.
-
-thin_black: A thinner bitmap font for regular text, suitable for paragraphs and descriptions.
-
-thin_white: A white version of thin_black, suitable for dark backgrounds.
-
-title_black: A distinctive bitmap font with bold characters, suitable for titles and headers.
-
-title_white: Similar to title_black but with white characters.
+## Font Family
+- **Jura Font Family**
+  - Thick Black: Used for bold text at a scaled size of 12 with no markup and no flip.
+  - Thick White: Used for bold text at a scaled size of 12 with no markup and no flip.
+  - Thin Black: Used for thin text at a scaled size of 15 with markup enabled and no flip.
+  - Thin White: Used for thin text at a scaled size of 15 with no markup and no flip.
+  - Title Black: Used for titles at a scaled size of 18 with no markup and no flip.
+  - Title White: Used for titles at a scaled size of 18 with no markup and no flip.
 
 ## Colors
-The skin defines several color presets:
-
-black: Hex color code: #000000ff.
-
-blue: Hex color code: #1ea7e1ff.
-
-darkGrey: Hex color code: #444849ff.
-
-orange: Hex color code: #e86a17ff.
-
-white: Hex color code: #fbffffff.
+- **Black**: #000000ff
+- **Blue**: #1ea7e1ff
+- **Brown**: #8B4513
+- **Red**: #bd0015ff
+- **Dark Grey**: #444849ff
+- **White**: #fbffffff
 
 ## Tinted Drawables
-
-The skin includes tinted drawables that can be used for various components:
-
-default_progress: A tinted progress bar background with a blue color.
-
-default_progress_v: A vertical version of default_progress.
-
-orange_progress: Similar to default_progress but with an orange color.
-
-orange_progress_v: Vertical version of orange_progress.
-
-grey_button_hover: A tinted button background with a light gray color, used for button hover effects.
+- **Default Progress**: Grey horizontal progress bar with a red tint.
+- **Default Progress Vertical**: Grey vertical progress bar with a red tint.
+- **Grey Button Hover**: Grey button with a light grey (#e9e9e9ff) tint when hovered.
 
 ## Button Styles
-
-default: A button style with various states:
-
-up: grey_button_high.9
-
-down: blue_button_select.9
-
-over: grey_button_hover
-
-orange: Similar to default, but with different colors for various states.
+- **Default**: Grey button style with different images for up, down, and hover states.
 
 ## CheckBox Styles
+- **Default**: Checkbox with a beige checkmark icon, grey box, thin white font, and white font color.
+- **Cross Default**: Checkbox with a beige cross icon, grey box, and thin white font.
 
-default: A checkbox style with default and selected states:
+## ImageTextButton Style
+- **Default**: Uses the "thick_black" font.
 
-checkboxOn: blue_boxCheckmark
+## Label Styles
+- **Default**: Uses the "thin_white" font.
+- **Title**: Uses the "title_white" font.
+- **Thick**: Uses the "thick_white" font.
+- **Small**: Uses the "thin_white" font.
+- **Large**: Uses the "thick_black" font.
 
-checkboxOff: grey_box
-
-font: thin_white
-
-fontColor: white
-
-orange: Similar to default but with an orange checkmark.
-
-cross_default: A checkbox style with a cross mark for default and selected states.
-
-cross_orange: Similar to cross_default but with an orange cross mark.
-
-## ImageTextButton Styles
-default: A style for buttons that include both an image and text. It uses the thick_black font.
-
-Label Styles
-
-default: A label style with thin white font.
-
-title: A title label style with title_white font.
-
-thick: A label style with a thicker white font.
-
-small: A label style with thin white font, suitable for smaller text.
-
-large: A label style with a thicker black font, suitable for larger text.
-
-## List Styles
-
-default: A list style with thin white font and customizable colors for selected and unselected items.
-
-orange: Similar to default but with different colors.
+## List Style
+- **Default**: Uses a thin white font with white font color for selected items and black font color for unselected items. It has a beige selection background and a grey background.
 
 ## ProgressBar Styles
+- **Default Horizontal**: Grey horizontal progress bar with a red knob before.
+- **Default Vertical**: Grey vertical progress bar with a red knob.
 
-default-horizontal: A horizontal progress bar style with default background and knob.
+## ScrollPane Style
+- **Default**: Beige scroll knobs for horizontal and vertical scrolling.
 
-default-vertical: A vertical progress bar style with default background and knob.
-
-orange-horizontal: Similar to default-horizontal but with an orange knob.
-
-orange-vertical: Similar to default-vertical but with an orange knob.
-
-## ScrollPane Styles
-
-default: A scroll pane style with squareBlue scroll knobs.
-
-orange: Similar to default but with squareRed scroll knobs.
-
-## SelectBox Styles
-
-default: A select box style with thin white font, suitable for dark backgrounds.
-
-orange: Similar to default but with different colors.
+## SelectBox Style
+- **Default**: Uses a thin white font with black font color, white over font color, and beige backgrounds for various states.
 
 ## Slider Styles
+- **Default Horizontal**: Grey horizontal slider with a beige knob.
+- **Default Vertical**: Grey vertical slider with a beige knob.
 
-default-horizontal: A horizontal slider style with default background and squareBlue knob.
+## TextButton Style
+- **Default**: Uses a thick white font with black, red, and dark grey font colors for different button states. It has different images for up, down, and hover states.
 
-default-vertical: A vertical slider style with default background and squareBlue knob.
+## TextField Style
+- **Default**: Uses a thin white font with black font color and grey backgrounds for normal and focused states.
 
-orange-horizontal: Similar to default-horizontal but with a squareRed knob.
+## TextTooltip Style
+- **Default**: Uses a default label and beige background for tooltips.
 
-orange-vertical: Similar to default-vertical but with a squareRed knob.
+## Tree Style
+- **Default**: Blue plus and silver minus icons for tree nodes.
 
-## TextButton Styles
-
-default: A text button style with thin_white font and customizable colors for different states.
-
-orange: Similar to default but with different colors.
-
-## TextField Styles
-
-default: A text field style with thin_white font and customizable background colors for focused and unfocused states.
-
-## TextTooltip Styles
-
-default: A tooltip style with a blue_button05 background.
-
-orange: Similar to default but with a red_button05.9 background.
-
-## Tree Styles
-
-default: A tree style with grey_arrowDownGrey for expansion icons and grey_arrowDownWhite for collapse icons.
-
-## Window Styles
-
-default: A window style with metalPanel_red background and thick_white title font.
-
-orange: Similar to default but with different colors.
-
-The KenVector Future Plus UI skin provides a versatile set of components and styles for creating modern and visually appealing user interfaces. Its flexibility and customization options make it a valuable resource for developers and designers seeking to create cohesive and attractive software interfaces.
-
-## Contributors 
-- Rachit Chaurasia [@rachitchaurasia](https://github.com/rachitchaurasia)
+## Window Style
+- **Default**: Red metal panel background with a thick white title font for windows
+## Contributors
+- GitHub: [rachitchaurasia](https://github.com/rachitchaurasia)
+- Slack: @s4823870
