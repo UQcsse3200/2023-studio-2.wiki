@@ -19,6 +19,8 @@
 
 [Enemies](Enemies'-Features)
 
+[Player Health Display](https://github.com/UQcsse3200/2023-studio-2/wiki/_new)
+
 ## Game Designs
 [Main Character Design](Main-Character)
 
