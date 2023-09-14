@@ -15,8 +15,20 @@ A button on the right corner called "Upgrade Ship" is used to access the private
 ### 3. Upgrade Shop
 Currently, the upgrade shop is only a space where user can choose the items they collected from the previous minigame to upgrade their spaceship. This may be modified to a real shop where players can pay for the items they do not have depending on further implementation or any gameplay modifications.
 
-In this place, the player can move around to take the items they may want to update their spaceship's stats, including speed and attack dmg,... The items can only be the collected items from the previous map; even if the player collected items from the current minigames, they could not use those until they successfully pass the current minigame.
+In this place, the player can move around to take the items they may want to update their spaceship's stats, including possibly speed, fuel and attack dmg,... The items can only be the collected items from the previous map; even if the player collected items from the current minigames, they could not use those until they successfully pass the current minigame.
 
-After the upgrade, the player can see the change in stats in the left corner, which displays the current spaceship statsp. A button on the top right corner is "Back" and can spawn a minigame with two options: "Main Menu" - back to the main menu, "Resume" - stay in the upgrade shop. When the minigames are are implemented completely, there will be an additional button that can get back to the current minigame. 
+After the upgrade, the player can see the change in stats in the left corner, which displays the current spaceship stats. A button on the top right corner is "Back" and can spawn a minigame with two options: "Main Menu" - back to the main menu, "Resume" - stay in the upgrade shop. When the minigames are are implemented completely, there will be an additional button that can get back to the current minigame. 
+
+Currently, the ship can pick up a health upgrade in the form of a ship by using the "F" key to interact with the upgrade. 
+
+<img width="1192" alt="shipUpgradeVer1p1" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/ef7a5a14-0f45-410a-af7b-c40a4fa0ee06">
+
+* After pressing "F" to pick up the upgrade, notice that the health stats changed on top left.
+
+<img width="1223" alt="shipUpgradeVer1p2" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/fb5194d4-50f5-4c01-b408-892a95f3b0c4">
+
+
+
+
 
  
