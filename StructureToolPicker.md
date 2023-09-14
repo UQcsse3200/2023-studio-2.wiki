@@ -3,7 +3,35 @@ See also [Components](./Components), [Tool](./Tool)
 The structure tool picker is a UI component which can be used to select a structure tool. When a structure tool is selected, it can perform an interaction at a given grid position within the map. Available tools are defined within the `structure_tools.json` config file and must have a corresponding class inheriting from `Tool`.
 
 Tools can be given a required level which will prevent it being shown as an option unless the `StructureToolPicker`'s level is greater than or equal to the tools level. This can be defined within the [config file](#config) and allows for progression through the game.
-# Usage
+
+# User Instructions
+To use the Tool Picker in game, you must first select the hammer in the players inventory. You can do this by pressing 3.
+
+Once the hammer is selected, you can then press T to show the picker UI.
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/a3b5a16f-282c-401c-8023-169fc9a9e536)
+Click on one of the buttons to select the tool.
+
+Once a tool has been selected you may click on a map tile to interact with it.
+
+You may upgrade the Tool Pickers level by upgrading the hammer item. This can be done at the upgrade box.
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/c2584478-5638-4bba-8e1f-06ad4cc575fe)
+Click on the upgrade for the hammer item.
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/49e9e5f4-1f16-430a-8d2b-af3bdeb9cd82)
+
+Now you will have an upgraded selection of tools.
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/791f5d95-536c-4694-8f87-f64dad9bb6fe)
+
+The current tools, from left to right, are:
+- Stone Wall Tool which is used to place stone walls.
+- Turret Tool which is used to place turrets.
+- Dirt Wall Tool which is used to place dirt walls.
+- Extractor Tool which is used to place extractors.
+- Gate Tool which is used to place gates
+- Heal Tool which is used to heal damaged structures.
+
+
+
+# Class Usage
 **PREREQUISITE:** you must have created a config file names `structure_tools.json` within the `assets/configs` directory. To learn more about this config file, read [this section](#config).
 
 First, add the following to your import list:
