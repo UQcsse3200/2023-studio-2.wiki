@@ -1,9 +1,10 @@
 # SpaceMiniTransition Class Documentation
 
 ## Introduction
+/**
 
-The `SpaceMiniTransition` class is a fundamental component in LibGDX game development, designed to facilitate seamless screen transitions with visually appealing effects. It empowers game developers to smoothly switch between different game screens, providing a visually engaging experience for players.
-
+* The `SpaceMiniTransition` class is a fundamental component in LibGDX game development, designed to facilitate seamless screen transitions with visually appealing effects. It empowers game developers to smoothly switch between different game screens, providing a visually engaging experience for players.
+*
 ## Table of Contents
 1. [Overview](#overview)
 2. [Constructor](#constructor)
