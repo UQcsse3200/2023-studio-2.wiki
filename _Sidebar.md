@@ -7,7 +7,7 @@
 
 [Powerups](Powerups)
 
-[Upgrade Tree](UpgradeTree)
+[Upgrade Tree](https://github.com/UQcsse3200/2023-studio-2/wiki/Upgrade-Tree)
 
 [Player Movement](Player-Movement)
 
