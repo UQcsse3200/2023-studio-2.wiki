@@ -2,11 +2,7 @@
 The MiniScreenDisplay class is a user interface component used in the initial sequence of a game. It displays a background image and a button to launch the game mission. This WikiDoc provides detailed information about the class's constructor and methods.iniScreenDisplay(GdxGame game): Constructs a MiniScreenDisplay instance, taking a GdxGame instance as a parameter.
 
 ### Constructors
-```/**
- * MiniScreenDisplay(GdxGame game): Constructs a MiniScreenDisplay instance, taking a GdxGame instance as a parameter. The GdxGame instance is used to manage the game.
- *
- * @param game The GdxGame instance that manages the game.
- */
+```
 public MiniScreenDisplay(GdxGame game) {
     this.game = game;
 ```
