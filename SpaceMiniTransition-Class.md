@@ -1,10 +1,8 @@
 # SpaceMiniTransition Class Documentation
 
 ## Introduction
-/**
-
 * The `SpaceMiniTransition` class is a fundamental component in LibGDX game development, designed to facilitate seamless screen transitions with visually appealing effects. It empowers game developers to smoothly switch between different game screens, providing a visually engaging experience for players.
-*
+
 ## Table of Contents
 1. [Overview](#overview)
 2. [Constructor](#constructor)
@@ -36,12 +34,45 @@ Updates the actor's state on each frame.
 
 - `delta`: The time elapsed since the last frame in seconds.
 
+```
+  @Override
+    public void act(float delta) {
+        if (isTransitioning) {
+            // Move the transition image diagonally
+            transitionX += transitionSpeedX * delta;
+            transitionY += transitionSpeedY * delta;
+            if (transitionX >= Gdx.graphics.getWidth() && transitionY >= Gdx.graphics.getHeight()) {
+                // Transition is complete
+                transitionX = Gdx.graphics.getWidth();
+                transitionY = Gdx.graphics.getHeight();
+                isTransitioning = false;
+                // Change the screen after the transition
+                // Replace with your actual screen class
+                if (isExit)
+                    this.callback.run();
+                else
+                    game.setScreen(GdxGame.ScreenType.MAIN_MENU);
+            }
+        }
+    }
+```
+
 ### `draw(Batch batch, float parentAlpha)`
 
 Draws the actor on the screen.
 
 - `batch`: The batch used for rendering.
 - `parentAlpha`: The alpha value from the parent actor (not used in this class).
+```
+   @Override
+    public void draw(Batch batch, float parentAlpha) {
+        if (isTransitioning) {
+            // Draw the transition image at the current X and Y positions
+            batch.draw(transitionSprite, transitionX, transitionY);
+        }
+    }
+
+```
 
 ### `showDialog(Stage stage, Runnable callback)`
 
@@ -50,7 +81,21 @@ Displays the `SpaceMiniTransition` actor on the specified stage and sets a callb
 - `stage`: The Stage where the actor will be displayed.
 - `callback`: The callback to execute after the transition completes.
 
+```
+ public void showDialog(Stage stage, Runnable callback) {
+        this.callback = callback;
+        stage.addActor(this);
+    }
+```
 ### `dispose()`
+
+```
+ public void dispose() {
+        // Dispose of resources when done
+        transitionImage.dispose();
+        spriteBatch.dispose();
+    }
+```
 
 Disposes of resources used by the `SpaceMiniTransition` instance. Call this method when the transition effect is no longer needed.
 
