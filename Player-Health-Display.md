@@ -32,4 +32,4 @@ HealthBar has been testing in accordance with the [HealthBar Test Plan](https://
 
 ## **UML Diagram**
 
-The UML diagram has been designed in accordance with _**PlayerStatsDisplay**_ Class. 
+The UML diagram has been designed in accordance with _**[PlayerStatsDisplay](https://github.com/UQcsse3200/2023-studio-2/wiki/UML-Diagram-for-Player-Stats)**_ Class. 
