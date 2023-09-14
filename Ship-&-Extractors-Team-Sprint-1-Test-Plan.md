@@ -8,7 +8,7 @@ This is a very simple enum, does not need testing directly however its use will 
 The production component is going to need unit testing. We need to verify that it produces the correct amount of its appropriate resource, and sends them to the global state. As such the tests will need to have control over time (likely using mockito) and ensure various rates of time passage (inconsistent, long term, etc) produce the correct amounts of resource.
 
 ## Damage Texture Component
-The 
+The Damage Texture component has been unit tested using mocking. It ensures that various thresholds trigger changes in the visual state as per the expected behaviour.
 
 # Ship
 The ship will require user testing, as it is difficult to verify user input changes the game state appropriately with UI interactions. The user will need to verify the ship appears in the correct location, and can be interacted with the F key. They will need to verify the finish mission button only works if the linked resource is at 100%.
