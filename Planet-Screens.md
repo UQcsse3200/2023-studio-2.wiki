@@ -49,7 +49,7 @@ private void setGameArea() {
     }
 }
 ```
-Below is an example of a new planet of name `"Mars"` that is after `"Earth"` and contains an example `MarsGameArea`
+Below is an example of a new planet with the name `"Mars"` which is after `"Earth"` and contains an example `MarsGameArea`
 ```java 
 private void setGameArea() {
     TerrainFactory terrainFactory = new TerrainFactory(renderer.getCamera());
