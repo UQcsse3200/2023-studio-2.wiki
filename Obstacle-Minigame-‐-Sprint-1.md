@@ -1,5 +1,4 @@
 # Sprint 1
-
 ## Introduction
 The obstacle minigame feature is implemented in the game as an immersive experience for the player to solve problems when exiting one planet to another (i.e. transitioning from one map to another map). The obstacle minigame, at its core, is a short time-based minigame where the player must navigate their spaceship along a maze and figure their way out to the exit point which is represented in the form of a wormhole in the map.
 
@@ -9,7 +8,6 @@ The obstacle minigame feature is implemented in the game as an immersive experie
 > Manpreet Singh (@Manpreetingh) <br>
 > Zhen Feng (@Foref)
 
-***
 ## Player Guide
 The player can do basic movements with the ship using the arrow keys as follows: <br>
 
@@ -18,7 +16,6 @@ The player can do basic movements with the ship using the arrow keys as follows:
 `W` and `↑` -- Move Up <br>
 `A` and `↓`-- Move Down <br>
 
-***
 ## Code Documentation
 
 Method for creating asteroids
@@ -65,7 +62,6 @@ private void spawnShip(){
         targetables.add(newShip);
 }
 ```
-***
 
 ## Assets/Design Decisions
 ### Design of Spaceship 
@@ -90,11 +86,9 @@ We collaborated with Team 5 for the design of this ship and agreed on the ship d
 <img src="https://github.com/UQcsse3200/2023-studio-2/blob/main/source/core/assets/images/obstacle-enemy.png" alt="Obstacle-Enemy" width="200"/>
 
 ### Camera Movement
+Uses setPosition() function of the Entity Class in render()<>
 <img width="824" alt="CameraBasic" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/d5eb2198-241f-4339-a373-67e47e0b0bb1">
 
-* Uses setPosition() function of the Entity Class in render()
-
-***
 ## UML Diagram
 
 
