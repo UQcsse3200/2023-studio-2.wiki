@@ -4,7 +4,7 @@ The MainMenuDisplay and  class is a UI component responsible for displaying the 
 
 ## Table of Contents
 
-[Adding Images](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#adding-images)
+[Added Visual effects](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES/_edit#added-visual-effects)
 
 [Methods](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#methods)
 
@@ -14,7 +14,7 @@ The MainMenuDisplay and  class is a UI component responsible for displaying the 
 
 [Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#contributors)
 
-## Added visual Assets
+## Added visual effects
 
 - In the MainMenuDisplay class, static  images are added which runs as an animation to enhance the visual appeal of the main menu. Here's how it's done:
 
