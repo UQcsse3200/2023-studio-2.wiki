@@ -112,3 +112,115 @@ The chase task was adjusted so it has a shootDistance parameter. This is the dis
 - More robust, harder to predict attacking pattern
 - Special unique ability for enemies. 
 - Enemy hitting animation aims at their target
+
+# Sprint 2
+## New Boss PTE: Knight
+
+
+<table style="width:100%"align="center" >
+  <tr>
+    <th>Attack</th>
+    <th>Running</th>
+    <th>Idle</th>
+    <th>Death</th>
+  </tr>
+  <tr>
+    <td><img width="220" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/9220ff3a-61a7-4b8f-87b3-2afbd6477dc3"></td>
+    <td><img width="220" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/71f3daf9-bd2d-45f1-8977-b34f5f8c21a1"></td>
+    <td><img width="220" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/936ae0b3-6930-44e8-bfca-bbdf6812c31e"></td>
+    <td><img width="220" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/d2cf1cd4-d857-4931-983c-a71e00fd4165"></td>
+
+  </tr>
+</table>
+Animations for all new enemies sprites are rendered the same as the base enemy. 
+
+## Range PTE
+<p align="center">
+<img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/8d2ea541-7445-46e7-91a4-e4a68bfe7a08">
+</p>
+
+## Melee DTE: Bull
+<p align="center">
+<img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/a4b6c301-8bfc-421a-a2f5-63289ec4e688">
+</p>
+
+## Upgraded animation render: 
+<p align="center">
+<img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/add7d1e6-07f0-4a85-a373-e5b38820728d">
+</p>
+Player position dictates the direction that the enemy is facing. This applies for chasing, attacking and standing animation. The new animation controllers loop through different sequences for both left and right motions to give the effect that the enemy is actively tracking the player. 
+
+The enemy direction is calculated using the getDirection() method and the animations are triggered  respectively. 
+Example: HitBoxComponent();
+<p align="left">
+<img align="center" width="400" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/991d2f74-3a93-45c6-bfca-03b7819cc889">
+</p>
+
+## Boss Special Attacking 
+The Boss has one special attack which activates when its health is 50% or below. It will trigger one Bloom of projectiles (Multiple Projectiles expanding outward). The projectiles used are reused entities and assets from the Projectile Entity, refer to Projectile Entities ([Link](https://github.com/UQcsse3200/2023-studio-2/wiki/Projectile-Entities)). Once player or structure comes into contact with projectile, it deals damage and explodes.
+
+Boss Task
+The Boss Task class controls all actions of the Boss, including Movement and Attacking, and Special Attack. Acting like a controller, the Boss Task controls what Task is active for the Boss, and allows for multiple actions to act out when required.
+
+Example: Changing Boss current actions (BossTask)
+<p align="left">
+<img align="center" width="600" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/ae96a4b4-94e7-4dab-861a-0ef17a7772d3">
+</p>
+
+Boss Special Attack
+<p align="left">
+<img align="center" width="1000" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/f34f7987-941c-4948-afbe-2827938e2504">
+</p>
+
+Release one instances of projectiles, where all directionality of projectiles are predetermined through calculations to form a circle.
+
+Example: Calculating direction for all projectiles (SpecialAttackTask)
+
+<p align="left">
+<img align="center" width="600" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/b6e26f95-db0e-441b-b869-24d8dd2bdad4">
+</p>
+
+## Run Task
+The run task takes in a target entity, run distance and priority as parameters. The task then calculates the distance between the owner entity and target entity. If this distance is below the run distance parameter, the priority is set to the given priority. When active, it will change the speed of the entity and then calculate a new vector position for the entity to run to based on the position of the target with respect to the owner entity. Upon stopping, the entity speed is then set back to the previous speed.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
