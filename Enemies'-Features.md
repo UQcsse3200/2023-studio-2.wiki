@@ -183,6 +183,11 @@ Example: Calculating direction for all projectiles (SpecialAttackTask)
 ## Run Task
 The run task takes in a target entity, run distance and priority as parameters. The task then calculates the distance between the owner entity and target entity. If this distance is below the run distance parameter, the priority is set to the given priority. When active, it will change the speed of the entity and then calculate a new vector position for the entity to run to based on the position of the target with respect to the owner entity. Upon stopping, the entity speed is then set back to the previous speed.
 
+## Dropping Mechanic 
+https://github.com/UQcsse3200/2023-studio-2/assets/138426092/8fa3407f-19f5-49aa-a826-eb187dfee554
+
+
+
 
 
 
