@@ -6,7 +6,7 @@ To achieve this each Planet acts as its own screen instance that contains all th
  
 The `PlanetScreen` is based upon the `MainGameScreen` with a few key feature changes and QOL tweaks to make generating the different planet screens and their game areas simple whilst also allowing other screens to easily transition around to planets through the `GameStateObserver`.   
 
-## Creating a planet screen:
+# Creating a planet screen:
 The creation of a planet screen is designed to be as simple as possible with only two parameters being required to give. These are the `GdxGame` and the name of the planet. The names of planets are outlined inside the screen functionality (`setGameArea`, detailed below) but if the given name is invalid the default base planet will be created instead.
 
 *Note:* Please note that the PlanetScreen still needs to be set as the current screen after its creation.
@@ -17,7 +17,7 @@ PlanetScreen planet = new PlanetScreen(game, "Earth");
 game.setScreen(planet); // Display screen
 ```
 
-## Generating the next planet:
+# Generating the next planet:
 A key and important feature of navigating the screens for each planet is determining which screen is the next planet in the sequence. In order to facilitate this the `PlanetScreen` has a method that returns the next planet screen for usage called `getNextPlanet()`.
 
 **Note:** This method does not transition into this new planet screen or begin asset loading when called, the screen must be set when required.
@@ -30,7 +30,7 @@ PlanetScreen nextPlanet = currentPlanet.getNextPlanet();
 game.setScreen(nextPlanet); // Load in assets, and display screen and primary game area.
 ```
 
-## Creating planet data from name:
+# Creating planet data from name:
 Once a planet screen has been created the given planet name is then used to generate additional data surrounding its state including its game areas and next planet. This is done through a private helper method that outlines the given behaviour based on the name.
 
 *Note:* Only two game areas for planets exist at the moment, Earth and a minimal Earthlike config level, as such this method needs to be extended when new areas are added.
@@ -49,6 +49,7 @@ private void setGameArea() {
     }
 }
 ```
+
 Below is an example of a new planet with the name `"Mars"` which is after `"Earth"` and contains an example `MarsGameArea`
 ```java 
 private void setGameArea() {
@@ -68,7 +69,7 @@ private void setGameArea() {
     }
 ```
 
-## Planet Disposal and Preservation
+# Planet Disposal and Preservation
 These planet screens are designed to be stored inside the `GameState` for referral and as such they are not automatically disposed of when a new screen is set and must be manually cleared when they are no longer required so that planets can be transitioned back into without requiring a full recreation of their state.
 
 ```java
@@ -84,4 +85,4 @@ game.setScreen(nextPlanet);
 currentPlanet.clear(); // Trigger disposal of Earth and its assets.
 ```
 
-## Transitioning between planets either using the Space Map, return button, or manually whilst storing their state is outlined [here](Planet-Transition).
+# Transitioning between planets either using the Space Map, return button, or manually whilst storing their state is outlined [here](Planet-Transition).
