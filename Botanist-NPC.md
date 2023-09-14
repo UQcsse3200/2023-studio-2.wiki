@@ -1,8 +1,8 @@
 # Overview 
 
-The Botanist NPC is a non-playable character in the game developed by [Your Game Development Studio Name]. It plays a role in the game's narrative and interactions, adding depth and engagement to the player's experience. This character is created using the provided code from the BotanistConfig, BotanistAnimationController, and NPCFactory classes.
+The Botanist NPC is a non-playable character in the game developed by Story Team. It plays a role in the game's narrative and interactions, adding depth and engagement to the player's experience. This character is created using the provided code from the BotanistConfig, BotanistAnimationController, and NPCFactory classes.
 
-![Screenshot 2023-08-31 at 2 16 17 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/15784985-1809-49e1-ae89-1f7d74627b5e)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140365701/6f1c7387-2d61-4e10-ad43-7d210ffdfe08)
 
 
 ## Table of Contents
@@ -25,10 +25,10 @@ The Botanist NPC is a non-playable character in the game developed by [Your Game
 The Botanist NPC is characterized as an elderly individual with a strong passion for botany and the study of plants. With a kind and knowledgeable demeanor, the Botanist offers valuable information about flora, quests related to gardening, and may play a crucial role in advancing the player's progress through quests or tasks.
 
 ## Characteristics
-Appearance: The Botanist NPC is represented by a sprite with dimensions of 160x16 pixels, as defined in the botanist.atlas texture atlas.
-Animations: The Botanist NPC has various animations, including idle and wandering animations in both left and right directions. These animations are managed by the BotanistAnimationController component.
+Appearance: The Botanist NPC is represented by a sprite with dimensions of 2000x250 pixels, as defined in the botanist.atlas texture atlas.
+Animations: The Botanist NPC has various animations, including Walk Right, Walk up, Walk Down, Walk Left. These animations are managed by the BotanistAnimationController component.
 Behavior: The Botanist NPC is equipped with an AI task component that allows it to perform tasks such as wandering around its designated area or interacting with the player character.
-Interaction: When approached by the player character, the Botanist NPC can initiate dialogues or provide quests related to plant-related topics, resource gathering, or environmental challenges.
+Interaction: When approached by the player character and key F is pressed, the Botanist NPC can initiate dialogues or provide quests related to plant-related topics, resource gathering, or environmental challenges.
 
 ## Code Implementation
 
@@ -39,15 +39,14 @@ The BotanistConfig class defines the properties of the Botanist NPC, including h
 
 
 - BotanistAnimationController Class
-The BotanistAnimationController class manages the animations of the Botanist NPC. It listens to events triggered by the NPC's state and plays corresponding animations. Animations include idle animations and animations for starting to wander.
+The BotanistAnimationController class manages the animations of the Botanist NPC. It listens to events triggered by the NPC's state and plays corresponding animations. Animations include Walking animations and animations for starting to wander.
 
-![idea64_qkbrtSpfqO](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/e8f05c99-de77-4ee1-acdb-ec58d87cd643)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140365701/f6e8c91b-4b50-4a02-9b15-0d079ddc67da)
 
 - NPCFactory Class
 The NPCFactory class is responsible for creating non-playable character entities, including the Botanist NPC. The createBotanist method in this class initializes the Botanist NPC's components, such as the physics component, collider component, and animation controller. The Botanist's appearance is defined by the oldman_down_1.png image. Additionally, the NPC is equipped with an AI task component to enable wandering behaviour.
 
-![idea64_Gz6DQVgCor](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/1a3d4143-99e9-474c-a33b-8adbce497ddd)
-
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140365701/3bdeeb49-f185-4a5f-b7f0-87c7c50fc2de)
 
 - EarthGameArea class
 The EarthGameArea class represents the planet Earth area within the game developed by Studio-2. This class is responsible for creating and managing the gameplay environment for the Earth region, including terrain, entities, obstacles, enemies, power-ups, and more.
