@@ -59,6 +59,13 @@ var turret = new Turret(turretConfigs.getTurretConfig(type));
 ServiceLocator.getStructurePlacementService().placeStructureAt(turret, new GridPoint2(0,0));
 ```
 
+##TurretConfig
+there are two different levels of turrets:
+* levelOne with max health of 200, max ammunition of 50 and damage level 2. 
+* levelTwo with max health of 500, max ammunition of 100 and damage level 5. 
+
+they can be swapped around by calling TurretConfig 
+
 ## Testing
 
 Testing of the `Turret` class involves verifying its functionality and interaction with other game entities. This includes placing turrets, ensuring they target and fire at enemies correctly, and testing their collision behavior.
