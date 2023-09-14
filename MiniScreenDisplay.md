@@ -84,5 +84,3 @@ This method disposes of resources and cleans up when the MiniScreenDisplay is no
     }
 
 
-### Flow
-``![](uml.jpg)``
