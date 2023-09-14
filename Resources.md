@@ -11,6 +11,8 @@ The component sends an amount of a specific resource to the gamestate each tick 
 
 If the component is in an entity with a ``CombatStatsComponent``, it will only produce resources when health is above 0.
 
+Anything with a production component will generate popups for the respective resource each tick. It is required that an icon is associated with each resource, and added to the poup class. Tests exist to enforce this requirement.
+
 ## Construction
 A production component is constructed with the following args:
 - ``Produces``: The Resource enum variant this component produces.
