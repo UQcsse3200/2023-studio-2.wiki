@@ -26,3 +26,5 @@ ResourceDisplay resourceDisplayComponent = new ResourceDisplay()
     .withResource(Resource.Nebulite);
 ```
 will produce a resource bar in the bottom right corner with the three resources, durasteel, solstite, and nebulite.
+
+Each resource bar also has 4 lights atop it. These are tied to the number of functional extractors producing that specific resource at the given time. These can not be configured, besides depending on the resource type of the extractor bar.
