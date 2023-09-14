@@ -18,3 +18,42 @@ public static float getSpeedMult() {
 The function finds the tile the player is currently standing on, and if it has a `speedMult` property in the .tsx file, will return the floating point number listed. If not, the multiplication factor will be assumed to be 1.0.
 
 The `speedMult` value is then retrieved by `updateSpeed()` in `PlayerActions.java`, where the player's `walkDirection` vector is scaled in the x and y direction using the `speedMult` value before it is applied as a linear impulse.
+
+# Portals
+We've defined a class for dynamically placeable portal entities that allow you to teleport the player to arbitrary destinations. To do this we've implemented a portal class that works with proximity activations, and also a portal factory to spawn these portals, and bind properties to them. 
+```java
+public Portal(Entity player) {
+    super();
+    addComponent(new ProximityActivationComponent(0.5f, player, this::teleport, this::teleport));
+}
+
+public void teleport(Entity player) {
+    player.setPosition(x, y);
+}
+
+@Override
+public void setPosition(float x, float y) {
+    this.x = x;
+    this.y = y;
+}
+```
+
+```java
+public static Entity createPortal(float x, float y, Entity player) {
+
+        Entity portal = new Portal(player)
+                .addComponent(new PhysicsComponent())
+                .addComponent(new ColliderComponent().setLayer(PhysicsLayer.OBSTACLE))
+                .addComponent(new TextureRenderComponent("map/portal.png"));
+        portal.getComponent(PhysicsComponent.class).setBodyType(BodyDef.BodyType.StaticBody);
+        portal.setScale(1.0f, 1.0f);
+        portal.setPosition(x, y);
+        return portal;
+    }
+```
+
+Over all, we think this addition will address the increasing complexity of maps we're planning for the future, as well as provide some exciting opportunities for cool features like secret areas and fun shortcuts.
+
+![2023-09-14 09-58-09 (1)](https://github.com/UQcsse3200/2023-studio-2/assets/34469720/a62d4078-73fb-4279-8a8a-a39877657754)
+
+
