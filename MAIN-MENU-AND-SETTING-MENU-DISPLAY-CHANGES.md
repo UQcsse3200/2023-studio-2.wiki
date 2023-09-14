@@ -33,7 +33,8 @@ The MainMenuDisplay and  class is a UI component responsible for displaying the 
 
 - This is the Final output of the Settings Screen Display 
 
-![Screenshot 2023-08-31 at 1 26 16 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/67215b24-31ce-4ca5-a132-94771d0d77d3)
+![Screenshot 2023-09-14 at 12 45 41 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140570495/b9b7d07e-2310-45cd-abe9-a4f039b7e2e5)
+
 
 ## Methods
 
