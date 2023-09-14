@@ -71,7 +71,7 @@ Disposes of resources used by the `SpaceMiniTransition` instance. Call this meth
 
 ```java
 // Create a SpaceMiniTransition instance
-SpaceMiniTransition transition = new SpaceMiniTransition(game, "Exit game", skin, "Exit confirmation");
+SpaceMiniTransition transition = new SpaceMiniTransition(game, "Exit game", skin, "Exit confirmation"); ```
 
 // Show the transition on a stage with a callback
 transition.showDialog(stage, () -> {
@@ -83,7 +83,7 @@ transition.act(delta);
 transition.draw(batch, parentAlpha);
 
 ## Cleanup
-Don't forget to call the dispose() method when you no longer need the SpaceMiniTransition instance to release any allocated resources.
 
-```transition.dispose();
-```
+Call the dispose() method when you no longer need the SpaceMiniTransition instance to release any allocated resources.
+
+```transition.dispose();```
