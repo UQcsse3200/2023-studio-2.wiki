@@ -45,7 +45,7 @@ Below is example code that simply creates a UI entity with these two components 
 ```
 
 # Manual Planet Transition.
-Other than using the pre-existing methods, you can also forcefully cause a planetary transition manually by getting the screens and updating the game state yourself. These steps are outlined below for a full planetary transition. (Further information of the GameState aspect of transitioning is further below or [here](Planet-Transition#Planet State Storage)).
+Other than using the pre-existing methods, you can also forcefully cause a planetary transition manually by getting the screens and updating the game state yourself. These steps are outlined below for a full planetary transition. (Further information of the GameState aspect of transitioning is further below or [here](Planet-Transition#planet-state-storage)).
 
 ## Full planetary transitioning.
 Most accesses of the PlanetScreen will be due to a need to return from the currently displayed screen back to a planet for the player to interact with. As such outlined below are the two key transitions that can be manually triggered to return to the current planet the player was just on or to go to the next planet the player can access.
