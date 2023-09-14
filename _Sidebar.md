@@ -19,7 +19,7 @@
 
 [Enemies](Enemies'-Features)
 
-[Player Health Display](https://github.com/UQcsse3200/2023-studio-2/wiki/_new)
+[Player Health Display](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Health-Display)
 
 ## Game Designs
 [Main Character Design](Main-Character)
