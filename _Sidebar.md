@@ -16,6 +16,7 @@
 [Player Inventory](Player-Inventory)
 
 [Ship and Extractor](Ship-and-Extractors)
+[Enemies](Enemies' Feature)
 
 ## Game Designs
 [Main Character Design](Main-Character)
