@@ -14,3 +14,4 @@ The popup uses timers to ensure that its motion is independant of framerate (it 
 This factory produces new popup entities, rather than removing existing entities from the game. This is designed for use with the resource extractors specifically, as it takes a resource as an argument, however it can be used anywhere.
 
 Simply supply a resource, and you will be given a new popup entity with resource icons, which will fade out and up in 1 second.
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/20262666/f7554cc0-2648-4031-b7ec-7b04316d6dd2)
