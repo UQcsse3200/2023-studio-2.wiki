@@ -95,12 +95,17 @@ classDiagram
     StructurePlacementService --o PlaceableEntity
 ```
 
+This diagram shows how the `PlaceableEntity` interacts with the `StructurePlacementService`, `StructureToolPicker`, and `PlaceableTool` after a player action is invoked.
 ```mermaid
 sequenceDiagram
-    PlayerActions ->>+ BuildInventoryComponent: setSelectedIndex(0)
-    PlayerActions ->>+ BuildInventoryComponent: placeableEntity = createSelectedItem()
-    PlayerActions ->>+ StructurePlacementService: placeStructureAt(placeableEntity, new GridPoint2(0,0))
+    PlayerActions ->>+ StructureToolPicker : interact(position)
+    StructureToolPicker ->>+ PlacementTool: boolean = interact(player, position)
+    PlacementTool ->>+ StructurePlacementService: placeStructureAt(placeableEntity, position)
+    StructurePlacementService ->>+ PlaceableEntity: willPlace()
+    StructurePlacementService ->>+ EntityService: register(placeableEntity)
     StructurePlacementService ->>+ PlaceableEntity: placed()
-    PlayerActions ->>+ StructurePlacementService: removeStructureAt(new GridPoint2(0,0))
+    PlayerActions ->>+ StructurePlacementService: removeStructureAt(position)
+    StructurePlacementService ->>+ PlaceableEntity: willRemove()
+    StructurePlacementService ->>+ EntityService: unregister(placeableEntity)
     StructurePlacementService ->>+ PlaceableEntity: removed()
 ```
