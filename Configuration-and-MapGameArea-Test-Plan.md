@@ -9,3 +9,4 @@ The `MapGameArea` has to be tested by writing tests for each of the methods in t
 
 # Factories
 All `Entity` factories need to be tested to ensure that the config class being passed as a parameter to the factory is appropriately reflected in the Entity that is returned. This testing has been completed in sprint 2.
+[Factory Testing Plan](Config-Factories-Testing-Plan)
