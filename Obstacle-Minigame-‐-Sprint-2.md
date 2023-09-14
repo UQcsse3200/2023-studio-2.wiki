@@ -107,4 +107,13 @@ public void updateDistanceUI(float distance) {
         distanceLabel.setText(text);
 }
 ```
+Method for exiting from the minigame to main screen
 
+```Java
+public void Exitonc(float d)
+    {
+        if(d < 1.0) {
+            game.setScreen(GdxGame.ScreenType.MAIN_MENU);
+        }
+}
+```
