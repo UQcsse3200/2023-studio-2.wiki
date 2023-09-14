@@ -64,7 +64,9 @@ there are two different levels of turrets:
 * levelOne with max health of 200, max ammunition of 50 and damage level 2. 
 * levelTwo with max health of 500, max ammunition of 100 and damage level 5. 
 
-they can be swapped around by calling TurretConfig 
+they can be swapped around by calling TurretConfig.
+
+You can modify these values within `assets/configs/turrets.json`.
 
 ## Testing
 
