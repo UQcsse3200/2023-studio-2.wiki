@@ -1,0 +1,1 @@
+To enable the interaction prompt to show up once the player goes within the interactable range of an entity that is interactable InteractableComponentTest
