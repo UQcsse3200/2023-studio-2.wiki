@@ -28,5 +28,8 @@ The _**dispose**_ function is extended from _**RenderComponent**_ Class. Here th
 
 ## **Testing Plan**
 
-HealthBar has been testing in accordance with the 
+HealthBar has been testing in accordance with the [HealthBar Test Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player's-Health-Testing)
 
+## **UML Diagram**
+
+The UML diagram has been designed in accordance with _**PlayerStatsDisplay**_ Class. 
