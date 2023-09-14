@@ -8,14 +8,19 @@ Tools can be given a required level which will prevent it being shown as an opti
 To use the Tool Picker in game, you must first select the hammer in the players inventory. You can do this by pressing 3.
 
 Once the hammer is selected, you can then press T to show the picker UI.
+
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/a3b5a16f-282c-401c-8023-169fc9a9e536)
+
 Click on one of the buttons to select the tool.
 
 Once a tool has been selected you may click on a map tile to interact with it.
 
 You may upgrade the Tool Pickers level by upgrading the hammer item. This can be done at the upgrade box.
+
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/c2584478-5638-4bba-8e1f-06ad4cc575fe)
+
 Click on the upgrade for the hammer item.
+
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/49e9e5f4-1f16-430a-8d2b-af3bdeb9cd82)
 
 Now you will have an upgraded selection of tools.
