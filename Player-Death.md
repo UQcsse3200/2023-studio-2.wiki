@@ -30,7 +30,7 @@ The death screen image is seen below:
 The death screen has been tested according to the [Player Death Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Death-Testing-Plan).
 
 # Class interaction / UML Diagrams
-![uml (1)](insert diagram)
+![uml_diagram](https://github.com/UQcsse3200/2023-studio-2/assets/140563158/0097f512-5cb8-4855-a19f-b3cd982a47ae)
 _To enlarge: Right click -> Open image in new tab_
 
 # Future Ideas
