@@ -162,4 +162,4 @@ Currently the factories all should have legacy code which does not use config fi
 ***
 All `Entity` factories should be being constructed with _only_ a config file (except in special situations where other parameters are needed). This allows entities to be saved to json files and reloaded using the factories. If you are creating a new `Entity` for the game, please also create a factory that is able to be called from a config file.
 
-![ConfigurationUML](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/2b5f5e1e-578e-4c08-87bf-332b591c5219)
+![ConfigurationUML](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/2b581f1d-6bbd-49f3-b729-768cd56d32ae)
