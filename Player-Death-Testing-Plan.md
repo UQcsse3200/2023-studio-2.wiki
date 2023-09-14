@@ -33,5 +33,5 @@ To validate that the death animation of the player is shown when the player's he
 ## Methodology:
 
 Since the death animation is a visual component, the best way to test its function is to provide a video of the animation. This video can also be used to test the display of the death screen. The following video provides this visual test:
-
+https://youtu.be/_UwFg-BYXFY
 
