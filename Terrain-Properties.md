@@ -56,4 +56,11 @@ Over all, we think this addition will address the increasing complexity of maps 
 
 ![2023-09-14 09-58-09 (1)](https://github.com/UQcsse3200/2023-studio-2/assets/34469720/a62d4078-73fb-4279-8a8a-a39877657754)
 
+# Map Feature UML Diagram - Sprint 2
+
+As you can see in the image below, the UML diagram features different branches showing all the classes which were modified by the team members of the map team. The UML diagram also shows the new functions that were added in their respective classes keeping in mind the visibility status they have. Some of the functions in the classes were also modified a little but did not reflect in the actual code as such. The other branches also feature the cross team collaborations which were done and what functions and classes were added by the members of the map team.
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140547865/66b29ec0-4d78-470a-bd0e-121f9980d4c6)
+
+
 
