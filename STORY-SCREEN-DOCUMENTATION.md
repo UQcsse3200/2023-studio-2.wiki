@@ -21,28 +21,29 @@ The StoryScreen class is a critical component of the GdxGame application. This c
 # Story Scene
 
 Scene 1
-![Screenshot 2023-08-31 at 1 26 29 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/ac2aeb0a-b824-4f4f-9929-57bcb2007f89)
+![Story_1](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/4a1e36e5-b8ba-43cc-8631-5333293cb964)
+
 
 Scene 2
-![Screenshot 2023-08-31 at 1 26 34 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/c33731e4-e32e-4adf-acac-0dc1c022de75)
+![Story_2](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/d3664f8e-71e1-49ce-bfad-66bb0cf74332)
 
 Scene 3
-![Screenshot 2023-08-31 at 1 26 36 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/2f169e7b-ad5b-45f6-bfc9-c7b4071a5067)
+![Story_3](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/086958a7-22ea-463f-a451-12cbf2d312f1)
 
 Scene 4
-![Screenshot 2023-08-31 at 1 26 39 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/71d7d852-2ef0-4881-99ea-19babd6d531e)
+![Story_4](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/48df225e-4c63-4d90-93b2-ddde5c134f00)
 
 Scene 5
-![Screenshot 2023-08-31 at 1 26 42 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/d2daad1f-1623-44ce-b44d-353cd787e6e6)
+![Story_5](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/53462da7-9233-454e-9148-92ea92d648cf)
 
 Scene 6
-![Screenshot 2023-08-31 at 1 26 45 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/ff1b79a7-2996-44ce-8927-854aa9f973ed)
+![Story_6](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/d7e4f278-5e33-4bd2-a14a-8c574ae5d7e2)
 
 
 
 ## Usage
 
-The StoryScreen class serves as the primary game screen responsible for displaying the game's storyline and managing game-related services, including rendering, input handling, and asset management.
+The StoryScreen class serves as the primary game screen responsible for displaying the game's storyline and managing game-related services, including rendering, input handling, and asset management.In the Sprint 2 we have freshly designed the new images as discussed with the art committee and other teams. We collaborated with Neil a member of the ships and extractor team . Post Collaboration our entire team got together and discussed amongst ourselves as well as other teams and came to the conclusion the post these new images as our story screen 
 
 <img width="710" alt="Screenshot 2023-08-31 at 2 26 26 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/43418125-a8b2-42d8-8703-205a72732ae4">
 
