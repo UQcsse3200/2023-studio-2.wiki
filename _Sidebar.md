@@ -17,7 +17,7 @@
 
 [Ship and Extractor](Ship-and-Extractors)
 
-[Enemies](Enemies' Feature)
+[Enemies](Enemies' Features)
 
 ## Game Designs
 [Main Character Design](Main-Character)
