@@ -55,11 +55,17 @@ One of the key features of the `InitialScreenDisplay` class is the text animatio
 
 ### Final Output 
 
-![Screenshot 2023-09-14 at 12 29 43 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/ee49946a-b5a6-4732-a0e7-671b49c416ab)
+![Screenshot 2023-09-14 at 12 51 05 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140570495/748954da-2cbe-4159-bd86-268fa8da5490)
+![Screenshot 2023-09-14 at 12 50 30 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140570495/bb72d393-afe6-4b75-bdf9-88d1bd4318f5)
+
 
 ## Dependencies
 
 - LibGDX: The core framework for developing cross-platform games.
+
+## References
+
+- We drew inspiration from Studio 1 to enhance our storytelling approach, particularly captivated by their captivating text and image animations. Subsequently, we meticulously overhauled our code, adopting the Universal Tween Engine to gain finer control over our animations. This empowered us to introduce elegant fade-in text animations and extend the duration of our image animations, creating a distinct and engaging visual narrative. It's important to note that our inspiration was solely in crafting a vision for our animation's potential aesthetics, and we did not draw any inspiration from the code, libraries, or Gradle libraries used by Studio 1.
 
 ## Contributors
 
