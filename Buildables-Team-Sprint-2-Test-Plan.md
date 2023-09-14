@@ -5,7 +5,7 @@ To test the `PlaceableEntity` class we used mock testing with white box testing.
 - placed
 - willPlace
 - removed
-- willRemoved
+- willRemove
 
 # CostComponent
 The cost component test used mocking to test its' interactions with other classes. We decided to do white box testing for this class since it requires an intricate knowledge of how it interacts with other classes. When creating the testing plan for this class, we thought through the different cases which were possible with this class. The cases we came up with were:
