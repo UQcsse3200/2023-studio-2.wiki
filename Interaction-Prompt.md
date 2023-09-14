@@ -7,4 +7,14 @@ This is usually initialized with the .addComponent method with the entity that y
 ```java
 extractor.addComponent(new DistanceCheckComponent(5f, interactLabel));
 ```
+# ProximityControllerComponent
+The `ProximityControllerComponent`class extends the `Component` class and can be initialized without any arguments. This needs to be added to the `PlayerFactory` via .addComponent for the interaction prompt to show up once the player goes near an interactable entity.
+```java
+player.addComponent(new ProximityControllerComponent());
+```
+The `checkAllEntitiesProximity()` must then be called in the game loop so that the interaction prompt can keep popping up and disappearing in terms of the player's position with respect to the entity. 
+```java
+ProximityControllerComponent proximityController = player.getComponent(ProximityControllerComponent.class);
+proximityController.checkAllEntitiesProximity();
+```
 
