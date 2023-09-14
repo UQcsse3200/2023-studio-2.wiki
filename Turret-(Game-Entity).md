@@ -59,7 +59,7 @@ var turret = new Turret(turretConfigs.getTurretConfig(type));
 ServiceLocator.getStructurePlacementService().placeStructureAt(turret, new GridPoint2(0,0));
 ```
 
-##TurretConfig
+## TurretConfig
 there are two different levels of turrets:
 * levelOne with max health of 200, max ammunition of 50 and damage level 2. 
 * levelTwo with max health of 500, max ammunition of 100 and damage level 5. 
