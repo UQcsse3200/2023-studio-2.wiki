@@ -65,3 +65,42 @@ Here is an example of the placed and removed interface functions being implement
         }
     }
 ```
+
+# Diagrams
+This diagram shows how the `PlaceableEntity` interacts with the `StructurePlacementService` and its components which implement the `Placeable` interface.
+```mermaid
+classDiagram
+    class PlaceableEntity {
+        <<inherits>>
+        - components : Array<Component>
+        + void created()
+        + void willCreate()
+        + void removed()
+        + void willRemove()
+    }
+    class Entity
+
+    class Placeable {
+        <<interface>>
+        + void created()
+        + void willCreate()
+        + void removed()
+        + void willRemove()
+    }
+
+    Entity <|-- PlaceableEntity
+    PlaceableEntity --o Placeable
+    PlaceableEntity --o Component
+    Component --o Placeable
+    StructurePlacementService --o PlaceableEntity
+```
+
+```mermaid
+sequenceDiagram
+    PlayerActions ->>+ BuildInventoryComponent: setSelectedIndex(0)
+    PlayerActions ->>+ BuildInventoryComponent: placeableEntity = createSelectedItem()
+    PlayerActions ->>+ StructurePlacementService: placeStructureAt(placeableEntity, new GridPoint2(0,0))
+    StructurePlacementService ->>+ PlaceableEntity: placed()
+    PlayerActions ->>+ StructurePlacementService: removeStructureAt(new GridPoint2(0,0))
+    StructurePlacementService ->>+ PlaceableEntity: removed()
+```
