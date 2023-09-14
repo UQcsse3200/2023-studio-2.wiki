@@ -24,6 +24,7 @@ Click on the upgrade for the hammer item.
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/49e9e5f4-1f16-430a-8d2b-af3bdeb9cd82)
 
 Now you will have an upgraded selection of tools.
+
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/791f5d95-536c-4694-8f87-f64dad9bb6fe)
 
 The current tools, from left to right, are:
