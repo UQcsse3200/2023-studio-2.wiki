@@ -5,7 +5,7 @@ Due to the implementation of configuration files to load in entity state data, t
 # Test Plan for EnemyFactory:
 
 ## Objective
-The objective is to ensure that when specifically requested config files are utilised to create enemies they are correctly generated with their corresponding health and base attack damage as specified.
+The objective is to ensure that when specifically requested config files are utilised to create enemies they are correctly generated with their corresponding health and base attack damage as expected.
 
 ## Methodology:
 ### setUp (BeforeEach):
