@@ -56,7 +56,7 @@ Over all, we think this addition will address the increasing complexity of maps 
 
 ![2023-09-14 09-58-09 (1)](https://github.com/UQcsse3200/2023-studio-2/assets/34469720/a62d4078-73fb-4279-8a8a-a39877657754)
 
-#Treetop Layering Feature
+# Treetop Layering Feature
 
 The Treetop Layering feature allows for the creation of a visual layer in the game that represents treetops. This layer is rendered on top of the player and other game elements to give the appearance of the player being below the treetops.
 
