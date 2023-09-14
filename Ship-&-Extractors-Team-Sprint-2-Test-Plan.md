@@ -8,4 +8,5 @@ The new changes to the extractor resource bar are very minor. These involve roun
 This shares a lot of similarities to the extractor resource bar, however it does have actual functionality in the engine that can be tested. The visual elements are again difficult to test without heavy white box testing, however:
 - The popup should move at a predictable rate and path, which should be verified.
 - The popup should despawn at a specific time properly and be removed from the entities, which should be verified.
+
 The first point can be checked using rather simple unit tests. Checking for the second point however is not possible due to how the engine is set up in testing, there is no way for a test to check if an entity has been removed. As such, this will need to be left to user testing.
