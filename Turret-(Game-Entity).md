@@ -36,8 +36,55 @@ The `Turret` class inherits from the `PlaceableEntity` class and utilizes severa
 ## High-Level UML
 
 The following UML diagram illustrates the relationships between the `Turret` class and the components it utilizes:
+```mermaid
+classDiagram
+    class Turret {
+        <<extends>>
+        - start : long
+        - turretConfigs : TurretConfigs
+        - type : TurretType
+        + currentAmmo : int
+        - maxAmmo : int
+        - damage : int
+        + Turret() Turret
+        + refillAmmo()
+        + canFire() boolean
+        + refillAmmo(amount : int)
+        + interact(player : Entity)
+        + startDamage(focus : Entity)
+        + stopDamage(focus : Entity)
+        + giveDamage(focus : Entity)
+        + rotateTurret(focus : Entity)
 
-TO BE ATTACHED
+    }
+
+    PlaceableEntity <|-- Turret
+    Turret --o PhysicsComponent
+    Turret --o CollidorComponent
+    CollidorComponent --o PhysicsComponent
+    Turret --o TurretConfigs
+    TurretConfigs --o TurretConfig
+
+    class TurretConfig {
+        <<extends>>
+    }
+
+    TurretConfig --|> BaseEntityConfig
+    Turret --o CombatStatsComponent
+    Turret --o HealthBarComponent
+    HealthBarComponent --o CombatStatsComponent
+
+    class FOVComponent {
+        <<extends>>
+    }
+    Turret --o TurretType
+    Turret --o TextureRendererComponent
+    Turret --o StructureDestroyComponent
+    Turret --o FOVComponent
+
+    FOVComponent --|> ProximityActivationComponent
+    FOVComponent --o TurretTargetableComponent
+```
 
 ## Importing Turret Class
 
