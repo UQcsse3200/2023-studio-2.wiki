@@ -1,6 +1,6 @@
 # Overview
 
-The MainMenuDisplay and  class is a UI component responsible for displaying the main menu of the game. It allows users to navigate and interact with various menu options. This documentation focuses on adding images to the main menu.
+The MainMenuDisplay and  class is a UI component responsible for displaying the main menu of the game. It allows users to navigate and interact with various menu options. This documentation focuses on adding static  images to run an animation the main menu.
 
 ## Table of Contents
 
@@ -8,15 +8,18 @@ The MainMenuDisplay and  class is a UI component responsible for displaying the 
 
 [Methods](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#methods)
 
+[Animation](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES/_edit#animation-code-explanation)
+
 [Dependencies](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#dependencies)
 
 [Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#contributors)
 
-## Adding Images
+## Addede visual Assets
 
-- In the MainMenuDisplay class, images are added to enhance the visual appeal of the main menu. Here's how it's done:
+- In the MainMenuDisplay class, static  images are added which runs as an animation to enhance the visual appeal of the main menu. Here's how it's done:
 
-<img width="732" alt="Screenshot 2023-08-31 at 1 40 05 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/23b22ef5-04fd-4cc5-a924-e0a02d092cb6">
+<img width="1440" alt="Screenshot 2023-09-14 at 12 01 01 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/aae4bc3b-1c49-49b1-bf88-a90180845992">
+
 
 - In the SettingsMenuDisplay class, images are added to enhance the visual appeal of the main menu. Here's how it's done:
 
@@ -25,7 +28,8 @@ The MainMenuDisplay and  class is a UI component responsible for displaying the 
 
 - This is the final output of the Main Menu screen Display
 
-![Screenshot 2023-08-31 at 1 26 08 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/3ae72449-a2e2-4c42-ab13-efe7f62995ad)
+![Screenshot 2023-09-14 at 12 07 11 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/5228b08a-52fa-4093-a971-b3dbf4ca41f0)
+
 
 - This is the Final output of the Settings Screen Display 
 
@@ -36,6 +40,28 @@ The MainMenuDisplay and  class is a UI component responsible for displaying the 
 create()
 The create method is called during component creation and is responsible for setting up the main menu's UI elements, including the title image and menu buttons
 
+## Animation Code Explanation
+
+In the `MainMenuDisplay` class, we have a method called `AmendAnimation()`. This method is responsible for animating the main menu screen. Here's a breakdown of how it works:
+
+- `frame` is a variable that keeps track of the current animation frame.
+- `MainMenuScreen.MountedFrames` is the total number of frames in the animation.
+- `transitionFrames` is an object that represents the animation frame being displayed.
+- `lastFrameTime` stores the time when the last frame was updated.
+
+### `AmendAnimation()`
+
+This method is called to update the animation frame. It does the following:
+
+1. Checks if the current frame is less than the total number of frames.
+2. If yes, it updates `transitionFrames` with the next frame's texture.
+3. Sets the dimensions of `transitionFrames` to match the screen size.
+4. Advances the frame counter and updates `lastFrameTime`.
+5. If all frames have been shown, it resets `frame` to 1.
+
+<img width="1207" alt="Screenshot 2023-09-14 at 12 12 54 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/2edfc508-20ac-44be-8b89-ecb2035918cb">
+
+
 ## Dependencies
 
 - LibGDX: The core framework for developing cross-platform games.
@@ -44,4 +70,4 @@ The create method is called during component creation and is responsible for set
 
 - Yash Mittal [@YashMitttal](https://github.com/YashMitttal)
 
-- Dev Gupta [@DRG31](https://github.com/DRG31)
+- Aniket Gupta [@aniketgupta17](https://github.com/aniketgupta17)
