@@ -13,6 +13,8 @@ This shares a lot of similarities to the extractor resource bar, however it does
 
 The first point can be checked using rather simple unit tests. Checking for the second point however is not possible due to how the engine is set up in testing, there is no way for a test to check if an entity has been removed. As such, this will need to be left to user testing.
 
+Additionally, in order to ensure the popup factory cannot fail if a new resource type is added in future, but not an icon associated, there will be a test case that ensures all resources have an associated icon.
+
 # Extractor Placement Tool
 The extractor placement tool inherits most functionality from its parent class which is well tested. The major distinction is its rejection function depending on the count of extractors. As such, this will need to be tested. This can be done with simple unit tests which verify the rejection functions correct outputs given various fixed state inputs which have known results.
 The maximum values of extractors themselves are stored in the gamestate, and as such tested as part of the gamestate test suite, their initialization is heavily level dependant and experimental (will change regularly, no final plan) so this does not need to be tested yet, if at all.
