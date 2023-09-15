@@ -49,7 +49,7 @@ private void setGameArea() {
     }
 }
 ```
-
+## Adding a new Planet Example
 Below is an example of two new planets with the name `"Mars"` and `"Jupiter"` which are after `"Earth"` and contains an example `MarsGameArea` and `JupiterGameArea`. So the new chain goes `Earth -> Mars -> Jupiter -> Default`.         
 **Note:** `MarsGameArea` and `JupiterGameArea` do not exist and are simply examples of game areas.
 ```java 
