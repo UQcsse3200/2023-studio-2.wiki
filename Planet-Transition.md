@@ -54,7 +54,7 @@ Most accesses of the PlanetScreen will be due to a need to return from the curre
 Most commonly a transition back to the current planet the player was using will occur be it from a cut-away screen or minigame. Below is the procedure to return to this current planet and continue gameplay.
 ```java
 GdxGame game = new GdxGame(); 
-PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserver().getStateData("currentPlanet");
+PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
 game.setScreen(currentPlanet); // Return back to planet
 ```
 
@@ -62,9 +62,9 @@ game.setScreen(currentPlanet); // Return back to planet
 The other primary planetary transition is to advance to the next planet/level in the game.
 ```java
 GdxGame game = new GdxGame();
-PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserver().getStateData("currentPlanet");
+PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
 PlanetScreen nextPlanet = currentPlanet.getNextPlanet(); // Generate next planet in chain
-ServiceLocator.getGameStateObserver().trigger("updatePlanet", "currentPlanet", nextPlanet); // Save new planet in state
+ServiceLocator.getGameStateObserverService().trigger("updatePlanet", "currentPlanet", nextPlanet); // Save new planet in state
 currentPlanet.clear(); // Cause a disposal of old planets data
 game.setScreen(nextPlanet); // Display new planet
 ```
@@ -79,11 +79,11 @@ The current planet the player is to be stored inside the `GameState` to be easil
 ServiceLocator.registerGameStateObserver(new GameStateObserver());
 GdxGame game = new GdxGame();
 PlanetScreen currentPlanet = new PlanetScreen(game, "Earth");
-ServiceLocator.getGameStateObserver().trigger("updatePlanet", "currentPlanet", currentPlanet); //Update current planet in GameState
+ServiceLocator.getGameStateObserverService().trigger("updatePlanet", "currentPlanet", currentPlanet); //Update current planet in GameState
 ```
 
 ## Retrieving the current planet:
 In most instances, the current planet will already be appropriately updated in the `GameState` and it can be accessed whenever required to return back to the planet screen.
 ```java
-PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserver.getStateData("currentPlanet");
+PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
 ```
