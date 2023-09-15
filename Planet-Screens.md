@@ -41,7 +41,7 @@ private void setGameArea() {
 
     if ("Earth".equals(name)) {
         this.gameArea = new EarthGameArea(terrainFactory, game);
-        this.nextPlanetName = "Not Earth"; //TODO: Extend
+        this.nextPlanetName = "Not Earth";
     } else {
         // Default  
         this.gameArea = new MapGameArea("configs/earthLevelConfig.json", terrainFactory, game);
@@ -50,18 +50,23 @@ private void setGameArea() {
 }
 ```
 
-Below is an example of a new planet with the name `"Mars"` which is after `"Earth"` and contains an example `MarsGameArea`
+Below is an example of two new planets with the name `"Mars"` and `"Jupiter"` which are after `"Earth"` and contains an example `MarsGameArea` and `JupiterGameArea`. So the new chain goes `Earth -> Mars -> Jupiter -> Default`.         
+**Note:** `MarsGameArea` and `JupiterGameArea` do not exist and are simply examples of game areas.
 ```java 
 private void setGameArea() {
     TerrainFactory terrainFactory = new TerrainFactory(renderer.getCamera());
 
     if ("Earth".equals(name)) {
         this.gameArea = new EarthGameArea(terrainFactory, game);
-        this.nextPlanetName = "Mars"; //TODO: Extend
+        this.nextPlanetName = "Mars"; // Name of new planet to link to, and where in chain.
    } else if ("Mars".equals(name)) {
-        // New planet after Earth
+        // New planet after Earth (Mars)
         this.gameArea = new MarsGameArea(terrainFactory, game);
-        this.nextPlanetName = "Not Earth";
+        this.nextPlanetName = "Jupiter";
+   } else if ("Jupiter".equals(name)) {
+        // New planet after Mars (Jupiter)
+        this.gameArea = new JupiterGameArea(terrainFactory, game);
+        this.nextPlanetName = "Default"; // Make sure to link back into chain somewhere
     } else {
         // Default  
         this.gameArea = new MapGameArea("configs/earthLevelConfig.json", terrainFactory, game);
