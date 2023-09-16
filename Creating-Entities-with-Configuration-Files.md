@@ -161,9 +161,6 @@ If you created a new `EntityConfig` class, you will have to add a new list (or s
 The `MapGameArea` is the place where a `GameAreaConfig` json file gets loaded and used. So after you have setup your new `EntityConfig` type, you can add additional methods to the `MapGameArea` to use them via `mapConfig.areaEntityConfig.variableInAreaEntityConfig`. Please note that both `mapConfig.areaEntityConfig` and `mapConfig.areaEntityConfig.variableInAreaEntityConfig` can be **NULL**. If they are not defined in the json file (or defined invalidly), it will not change the value from `null`. This can cause a `NullPointerException` if you are not careful, so check in any method you call these variables in.
 
 ### Using the factories
-***
-Currently the factories all should have legacy code which does not use config files and instead load a default entity config for that type - this is able to be used for the rest of sprint 2. As of sprint 3 this will all be deleted in favour of using Config files fully.
-***
-All `Entity` factories should be being constructed with _only_ a config file (except in special situations where other parameters are needed). This allows entities to be saved to json files and reloaded using the factories. If you are creating a new `Entity` for the game, please also create a factory that is able to be called from a config file.
+All `Entity` factories should be being constructed with a config file. This allows entities to be saved to json files and reloaded using the factories. If you are creating a new `Entity` for the game, please also create a factory that is able to be called from a config file.
 
 ![ConfigurationUML](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/e1ae78a2-781a-4d5d-8834-beb2ed5473ed)
