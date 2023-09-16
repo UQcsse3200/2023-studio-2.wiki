@@ -163,4 +163,5 @@ The `MapGameArea` is the place where a `GameAreaConfig` json file gets loaded an
 ### Using the factories
 All `Entity` factories should be being constructed with a config file. This allows entities to be saved to json files and reloaded using the factories. If you are creating a new `Entity` for the game, please also create a factory that is able to be called from a config file.
 
+# UML Representation
 ![ConfigurationUML](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/e1ae78a2-781a-4d5d-8834-beb2ed5473ed)
