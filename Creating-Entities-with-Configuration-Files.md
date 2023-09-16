@@ -153,13 +153,24 @@ This can be used when the new entity does not have any unique properties to the 
 
 b. Create a new `EntityConfig` class [Recommended]
 
-This will usually be the best course of action as it allows for easy extension in future without large refactoring. This is needed for any entities that have additional properties that need to be saved, such as health, type, damage, etc.
+This will usually be the best course of action as it allows for easy extension in future without large refactoring. This is needed for any entities that have additional properties that need to be saved, such as health, type, damage, etc. Make sure that this extends from `BaseEntityConfig`.
+
+### Default values
+If your entity has a default value - such as always using the same sprite, same health, etc - consider adding it to the Config class as a default. You can do this by setting a default value to the property:
+```java
+public String spritePath = "defaultPath.png";
+```
+
+Additionally, if you have used a 
 
 ## 2. Add your new entity type to the `AreaEntityConfig` class
 If you created a new `EntityConfig` class, you will have to add a new list (or singleton) variable to the `AreaEntityConfig` class. Additionally, you must add it to the `getAllConfigs()` method. This is so that when all entities have to be gathered, this will include entities with the new `EntityConfig` type.
 
 ## 3. Implement into the `MapGameArea`
 The `MapGameArea` is the place where a `GameAreaConfig` json file gets loaded and used. So after you have setup your new `EntityConfig` type, you can add additional methods to the `MapGameArea` to use them via `mapConfig.areaEntityConfig.variableInAreaEntityConfig`. Please note that both `mapConfig.areaEntityConfig` and `mapConfig.areaEntityConfig.variableInAreaEntityConfig` can be **NULL**. If they are not defined in the json file (or defined invalidly), it will not change the value from `null`. This can cause a `NullPointerException` if you are not careful, so check in any method you call these variables in.
+
+### Sprite loading
+The entity config will automatically load the sprite (located in the spritePath property within `BaseEntityConfig`), but any extra textures need to be added to the `requiredTextures` list (also located in the `BaseEntityConfig` class. This way the map will automatically load all dependancies at initialisation.
 
 ### Using the factories
 All `Entity` factories should be being constructed with a config file. This allows entities to be saved to json files and reloaded using the factories. If you are creating a new `Entity` for the game, please also create a factory that is able to be called from a config file.
