@@ -145,9 +145,13 @@ To create a new entity follow these steps:
 
 ## 1. Decide on your `EntityConfig` class
 When constructing a new entity type, you have two options:
+
 a. Use the `BaseEntityConfig`
+
 This can be used when the new entity does not have any unique properties to the `BaseEntityConfig` class.
+
 b. Create a new `EntityConfig` class [Recommended]
+
 This will usually be the best course of action as it allows for easy extension in future without large refactoring. This is needed for any entities that have additional properties that need to be saved, such as health, type, damage, etc.
 
 ## 2. Add your new entity type to the `AreaEntityConfig` class
