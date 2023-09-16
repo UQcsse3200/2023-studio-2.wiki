@@ -164,7 +164,7 @@ public String spritePath = "defaultPath.png";
 Additionally, if you have used a new class that overrides `BaseEntityConfig`, you can set defaults for that class in a constructor:
 ```java
 public NewEntityConfig() {
-    spritePath = "defaultPath.png";
+    this.spritePath = "defaultPath.png";
 }
 ```
 
