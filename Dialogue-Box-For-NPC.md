@@ -4,6 +4,11 @@ The DialogBox class is a custom dialog box designed to be used by everyone who w
 
 ![Screenshot 2023-09-14 at 1 24 39 PM 1](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/9dbedd7f-ac41-42db-99ad-89794986f29a)
 
+## UML Diagrams
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140365701/539df7ca-9290-4d7d-90bd-e4c754e1efb2)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140365701/8de9d8a7-e874-4359-877e-1ac4314e1f97)
+
+
 
 
 ## Table of Contents
