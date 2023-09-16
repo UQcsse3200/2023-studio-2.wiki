@@ -161,7 +161,12 @@ If your entity has a default value - such as always using the same sprite, same 
 public String spritePath = "defaultPath.png";
 ```
 
-Additionally, if you have used a 
+Additionally, if you have used a new class that overrides `BaseEntityConfig`, you can set defaults for that class in a constructor:
+```java
+public NewEntityConfig() {
+    spritePath = "defaultPath.png";
+}
+```
 
 ## 2. Add your new entity type to the `AreaEntityConfig` class
 If you created a new `EntityConfig` class, you will have to add a new list (or singleton) variable to the `AreaEntityConfig` class. Additionally, you must add it to the `getAllConfigs()` method. This is so that when all entities have to be gathered, this will include entities with the new `EntityConfig` type.
