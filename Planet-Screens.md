@@ -33,46 +33,83 @@ game.setScreen(nextPlanet); // Load in assets, and display screen and primary ga
 # Creating planet data from name:
 Once a planet screen has been created the given planet name is then used to generate additional data surrounding its state including its game areas and next planet. This is done through a private helper method that outlines the given behaviour based on the name.
 
-*Note:* Only two game areas for planets exist at the moment, Earth and a minimal Earthlike config level, as such this method needs to be extended when new areas are added.
+Each planet screen has support for multiple game areas to make up a planet being the `"primary"` and optional addition ones.
+
+**Note:** Each Planet must have a `primary` game area to act a the first initial screen unless explicitly changed.   
+Multiple helper functions have been created to aid in the process of game area creation to simplify usage.
 
 ```java
-private void setGameArea() {
-    TerrainFactory terrainFactory = new TerrainFactory(renderer.getCamera());
-
+private void generateGameAreas() {
     if ("Earth".equals(name)) {
-        this.gameArea = new EarthGameArea(terrainFactory, game);
-        this.nextPlanetName = "Not Earth";
+        this.nextPlanetName = "Not Earth"; 
+        generateGameArea("primary", "levels/earth/main-area"); // Use helper method to create areas
     } else {
-        // Default  
-        this.gameArea = new MapGameArea("configs/earthLevelConfig.json", terrainFactory, game);
+        // Default
         this.nextPlanetName = "Earth";
+        generateGameArea("primary", "levels/earth/main-area");
     }
 }
 ```
-## Adding a new planet example
-Below is an example of two new planets with the name `"Mars"` and `"Jupiter"` which are after `"Earth"` and contains an example `MarsGameArea` and `JupiterGameArea`. So the new chain goes `Earth -> Mars -> Jupiter -> Default`.         
-**Note:** `MarsGameArea` and `JupiterGameArea` do not exist and are simply examples of game areas.
-```java 
-private void setGameArea() {
-    TerrainFactory terrainFactory = new TerrainFactory(renderer.getCamera());
 
-    if ("Earth".equals(name)) {
-        this.gameArea = new EarthGameArea(terrainFactory, game);
-        this.nextPlanetName = "Mars"; // Name of new planet to link to, and where in chain.
-   } else if ("Mars".equals(name)) {
-        // New planet after Earth (Mars)
-        this.gameArea = new MarsGameArea(terrainFactory, game);
-        this.nextPlanetName = "Jupiter";
-   } else if ("Jupiter".equals(name)) {
-        // New planet after Mars (Jupiter)
-        this.gameArea = new JupiterGameArea(terrainFactory, game);
-        this.nextPlanetName = "Default"; // Make sure to link back into chain somewhere
-    } else {
-        // Default  
-        this.gameArea = new MapGameArea("configs/earthLevelConfig.json", terrainFactory, game);
-        this.nextPlanetName = "Earth";
-    }
+Provided helper method to create a new game area for a planet.
+```java
+private void generateGameArea(String name, String configPath) {
+    TerrainFactory terrainFactory = new TerrainFactory(renderer.getCamera());
+    this.allGameAreas.put(name, new MapGameArea(configPath, terrainFactory, game));
+}
 ```
+
+## Adding a new planet example
+
+The setup of a new planet and its corresponding game areas is quite simple merely requiring the `generateGameAreas()` lookup method to be extended to insert additional planets into the chain using the helper generation method.
+
+Below is an example of two new planets with the name `"Mars"` and `"Jupiter"` which are after `"Earth"` and contain example configuration files and multiple corresponding game areas. So the new chain goes `Earth -> Mars -> Jupiter -> Default`. 
+        
+**Note:** Mars and Jupiter config files do not exist and are simply examples of usage.   
+
+```java 
+private void generateGameAreas() {
+    if ("Earth".equals(name)) {
+        this.nextPlanetName = "Mars"; // Name of new planet to link to, and where in chain.
+        generateGameArea("primary", "levels/earth/main-area"); // Use helper method to create areas
+    } else if ("Mars".equals(name)) {
+        this.nextPlanetName = "Jupiter";
+        generateGameArea("primary", "levels/mars/main-area");
+        generateGameArea("cave", "levels/mars/cave-area");
+    } else if ("Jupiter".equals(name)) {
+        this.nextPlanetName = "Default"; // Make sure to link back into chain somewhere
+        generateGameArea("primary", "levels/jupiter/main-area");
+        generateGameArea("mountain-1", "levels/jupiter/mountain1-area");
+        generateGameArea("mountain-2", "levels/jupiter/mountain2-area");
+    } else {
+        // Default
+        this.nextPlanetName = "Earth";
+        generateGameArea("primary", "levels/earth/main-area");
+    }
+}
+```
+
+## Changing displayed game area
+The switching of the current displayed GameArea is a simple feat simply requiring a method call to the new areas name on the PlanetScreen.     
+
+### Defined Planet
+Below is an example of doing this for a created planet screen that represents to example planet Mars:
+
+```java 
+GdxGame game = new GdxGame(); // Game that is being used (usually passed in as a parameter).
+String planetName = "Mars";
+PlanetScreen currentPlanet = new PlanetScreen(game, planetName);
+currentPlanet.setCurrentArea("cave");
+```
+
+### `GameState` Planet
+Below is an example of doing this for the current planet loaded into the `GameState` that contains a second game area called caves:    
+**Note:** Planet Screens and their game state information is expanded further below and [here](Planet-Transition).
+```java
+PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
+currentPlanet.setCurrentArea("cave");
+```
+
 
 # Planet Disposal and Preservation
 These planet screens are designed to be stored inside the `GameState` for referral and as such they are not automatically disposed of when a new screen is set and must be manually cleared when they are no longer required so that planets can be transitioned back into without requiring a full recreation of their state.
