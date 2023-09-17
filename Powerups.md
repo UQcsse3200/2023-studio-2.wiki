@@ -7,14 +7,18 @@ Powerup assets were sourced from a [free asset pack](https://merchant-shade.itch
 
 ![tile011_scaled_9x_pngcrushed](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/df3b4c00-ebd7-4b37-845b-debcbfc363b5)
 ![tile018_scaled_9x_pngcrushed](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/e7767dd0-d949-42d8-bc2a-1b8fcd3ef168)
+<img width="140" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/140563158/827319a5-fdb4-41c2-a584-61a74d727474">
 
 # Gameplay
 
 When a player approaches a powerup and presses the `F` key, the following effects will apply:
 
-<img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/383e0305-de28-451d-8bfa-11e8bd93118a" width=2.5% height=2.5%>`Health Powerup:`  Restores the player to full health.
+<img src="https://github.com/UQcsse3200/2023-studio-2/assets/140563158/033bc10e-168c-448c-9057-04d46744825f" width=2.5% height=2.5%>`Health Powerup:`  Restores the player to full health.
 
-<img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/88120f1c-6c0a-4e69-a43b-ca95a751b814" width=2.5% height=2.5%>`Movement Powerup:` Increases the player's default movement speed by **66%** for **1.5** seconds.
+<img src="https://github.com/UQcsse3200/2023-studio-2/assets/140563158/948826b4-541a-4b7c-b2a6-5ac6e04954e6" width=2.5% height=2.5%>`Movement Powerup:` Increases the player's default movement speed by **66%** for **1.5** seconds.
+
+<img src="https://github.com/UQcsse3200/2023-studio-2/assets/140563158/a9395c90-a186-4cd4-9c49-665008a94594" width=2.5% height=2.5%>`Extra Life Powerup:` Increases the number of players' lives by 1, unless the number of players lives is already 4 (max amount allowed).
+
 
 # Usage
 
