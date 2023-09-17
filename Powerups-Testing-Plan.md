@@ -4,16 +4,16 @@ Powerups play a large role in the game dynamics and must be tested thoroughly, t
 # Test Plan for PowerupFactory
 
 ## Objective:
-To validate the correct creation and behavior of powerup entities by the PowerupFactory ensuring:
+To validate the correct creation and behaviour of powerup entities by the PowerupFactory ensuring:
 
 * Powerup entities are successfully created and are not null.
-* Powerup entities created have the expected type, whether it's a health boost or speed boost.
+* Powerup entities created have the expected type, whether it's a health boost, speed boost or extra life.
 ## Methodology:
 ### Setup (BeforeEach):
 
 * Initialize necessary services and resources needed for testing using ServiceLocator.
 * Register the EntityService and PhysicsService using the ServiceLocator.
-* Create a new ResourceService instance and load powerup textures (health and speed) from specified paths.
+* Create a new ResourceService instance and load powerup textures (health, speed and extra life) from specified paths.
 
 ### Test Case 1: testCreateHealthPowerup
 **Objective: To verify the creation of a health powerup entity.**
@@ -33,13 +33,55 @@ To validate the correct creation and behavior of powerup entities by the Powerup
 * Check that the created powerup entity is not null.
 * Validate that the powerup entity type is SPEED_BOOST.
 
+### Test Case 3: testCreateExtraLifePowerup
+**Objective: To verify the creation of an extra life powerup entity.**
+
+**Steps:**
+* Use PowerupFactory to create an extra life powerup entity.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is EXTRA_LIFE.
+
+### Test Case 4: createHealthPowerupConfigTest
+**Objective: To verify the creation of a health powerup config.**
+
+**Steps:**
+* Use PowerupConfig to create a health powerup config.
+* Check that the created powerup config is not null.
+* Use PowerupFactory to create a powerup entity based on the heath powerup config.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is HEALTH_BOOST.
+
+### Test Case 5: createSpeedPowerupConfigTest
+**Objective: To verify the creation of a speed powerup config.**
+
+**Steps:**
+* Use PowerupConfig to create a speed powerup config.
+* Check that the created powerup config is not null.
+* Use PowerupFactory to create a powerup entity based on the speed powerup config.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is SPEED_BOOST.
+
+### Test Case 6: createExtraLifePowerupConfigTest
+**Objective: To verify the creation of a health powerup config.**
+
+**Steps:**
+* Use PowerupConfig to create an extra life powerup config.
+* Check that the created powerup config is not null.
+* Use PowerupFactory to create a powerup entity based on the extra life powerup config.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is EXTRA_LIFE.
+
 **Assumptions:**
 * The ServiceLocator class works correctly and has been previously tested.
-* The PowerupComponent class has methods and behavior that are correctly implemented.
-External extensions such as MockitoExtension and GameExtension have the expected behavior.
+* The PowerupComponent class has methods and behaviour that are correctly implemented.
+External extensions such as MockitoExtension and GameExtension have the expected behaviour.
 
 ## Dependencies:
-The test class relies on external resources such as images (images/healthpowerup.png and images/speedpowerup.png).
+The test class relies on external resources such as images (images/healthpowerup.png, images/speedpowerup.png and images/extralifepowerup.png).
 
 
 ***
@@ -49,9 +91,10 @@ The test class relies on external resources such as images (images/healthpowerup
 
 ## Objective:
 
-To validate the correct behavior of various power-up effects in the `PowerupComponent` class ensuring:
+To validate the correct behaviour of various power-up effects in the `PowerupComponent` class ensuring:
 - The health power-up effectively sets an entity's health to full.
 - The speed power-up properly sets an entity's speed.
+- The extra life power-up properly increases the player's lives by 1, unless the player lives is 4.
 - The get and set operations for power-up type and duration are accurate.
 
 ## Methodology:
@@ -76,7 +119,30 @@ To validate the correct behavior of various power-up effects in the `PowerupComp
 3. Apply the speed effect on a mock player entity.
 4. Ensure that the player's speed is set to (5, 5).
 
-### **Test Case 3: testGetType**
+### **Test Case 3: testExtraLife**
+
+**Objective:** To validate the effect of an extra life power-up on an entity's player lives.
+
+**Steps:**
+1. Mock necessary components and services.
+2. Create an extra life power-up component.
+3. Apply the extra life on a player entity, with 1 life, as defined in `CombatStatsComponent`.
+4. Ensure that the number of player's lives is 2.
+5. Apply the extra life on the player entity.
+6. Ensure that the number of player's lives is 3.
+
+
+### **Test Case 4: testExtraLifeMaxReached**
+
+**Objective:** To validate the effect of an extra life power-up on an entity's player lives.
+
+**Steps:**
+1. Mock necessary components and services.
+2. Create an extra life power-up component.
+3. Apply the extra life on a player entity, with 4 lives, as defined in `CombatStatsComponent`.
+4. Ensure that the number of players' lives is still 4 since the max number of player lives has been reached.
+
+### **Test Case 5: testGetType**
 
 **Objective:** To validate the retrieval of the type of power-up component.
 
@@ -84,7 +150,7 @@ To validate the correct behavior of various power-up effects in the `PowerupComp
 1. Create health and speed power-up components.
 2. Validate that the type retrieved from each component is accurate.
 
-### **Test Case 4: testSetType**
+### **Test Case 6: testSetType**
 
 **Objective:** To validate the ability to change the type of a power-up component.
 
@@ -93,7 +159,7 @@ To validate the correct behavior of various power-up effects in the `PowerupComp
 2. Set a new type for each component.
 3. Validate that the newly set type is retrieved accurately.
 
-### **Test Case 5: testSetDuration**
+### **Test Case 7: testSetDuration**
 
 **Objective:** To validate the ability to set the duration of the power-up effect.
 
@@ -102,7 +168,7 @@ To validate the correct behavior of various power-up effects in the `PowerupComp
 2. Set different durations for the power-up effect.
 3. Ensure that the set duration matches the retrieved value.
 
-### **Test Case 6: testGetDuration**
+### **Test Case 8: testGetDuration**
 
 **Objective:** To validate the retrieval of the duration of the power-up effect.
 
