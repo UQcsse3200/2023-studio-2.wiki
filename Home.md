@@ -37,5 +37,5 @@ You can use the navigation bar on the right to find the page you're looking for.
 * [Settings](Settings): The Settings Screen.
 
 ## Story Outline
-  * [Escape Earth](https://github.com/UQcsse3200/2023-studio-2/wiki/Story-Outline)
+  * [Escape Earth](https://github.com/UQcsse3200/2023-studio-2/wiki/Complete-Story)
 
