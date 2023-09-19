@@ -7,7 +7,7 @@ Powerup assets were sourced from a [free asset pack](https://merchant-shade.itch
 
 ![tile011_scaled_9x_pngcrushed](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/df3b4c00-ebd7-4b37-845b-debcbfc363b5)
 ![tile018_scaled_9x_pngcrushed](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/e7767dd0-d949-42d8-bc2a-1b8fcd3ef168)
-<img width="140" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/140563158/827319a5-fdb4-41c2-a584-61a74d727474">
+<img width="130" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/140563158/827319a5-fdb4-41c2-a584-61a74d727474">
 
 # Gameplay
 
