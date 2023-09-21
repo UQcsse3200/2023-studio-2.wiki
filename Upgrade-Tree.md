@@ -4,13 +4,18 @@ This initially extends to upgrade weapons and a building hammer (to place or upg
 Upgrade purchases can be made with extracted ship resource `Nebulite` and the cost increases with the depth of the tree.
 
 # Design
-**Initial concept design:**
+**Sprint 2: Initial concept design:**
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/f9324579-68d8-4a45-b122-40c2dcb000f6)
 
 **Final Sprint 2 Implementation** _(with some example nodes)_:
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/bf7943ae-3aae-4cda-a761-ceb37823c5d5)
+
+**Sprint 3: Initial concept design**
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/a5668551-52b9-4d51-bb37-4eaebcf0af0e)
+
 
 # How to use it
 * The upgrade tree can be visited nearby the ship, and requires an `F` to interact on the upgrade bench.
@@ -21,10 +26,10 @@ Upgrade purchases can be made with extracted ship resource `Nebulite` and the co
 * Upgrading your building hammer allows you to place additional structures - simply equip your hammer by pressing `3` and then choose a building to place with the `T` key.
 
 # Upgrades
-_Note: These are as of 14-09-2023_
-1. Melee: `Stick -> Katana`
-2. Ranged: `Slingshot -> Throwable Wrench`
-3. Building Hammer: `Wooden hammer -> Stone hammer`
+_Note: These are as of 22/09/2023_
+1. Melee: `Katana -> Wrench / Bees`
+2. Ranged: `Boomerang -> Slingshot -> Bazooka`
+3. Building Hammer: `Wooden hammer -> Stone hammer -> Steel hammer`
 
 # Code Specifics
 Code usage can be visited at the [Upgrade Tree Usage Wiki page](UpgradeTreeUsage)
