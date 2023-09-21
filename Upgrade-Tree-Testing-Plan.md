@@ -134,3 +134,12 @@ _Example: Melee Root node removed, multiple children added to ranged tree_
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/651ad7eb-5cc0-4676-b185-fe1c64de8ce5)
 
+## Sprint 3 Testing Plan aim:
+- Create an `UpgradeDisplayTest` class to automate any possible tests.
+### **Visual Testing**
+- Ensure lines are correctly coloured between locked/unlocked nodes.
+- Ensure correct equipped-item numbers and border is displayed correctly.
+- Ensure hovering mouse displays the weapon stats tooltip.
+- Ensure aspect ratio is maintained for windowed and fullscreen modes so that it is consistent with bug fixes in sprint 2.
+- Ensure the materials dynamically updates in accordance with game state resources (Nebulite).
+- Ensure correct implementation of buidables menu upgrades with respect to hammer level.
