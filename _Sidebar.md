@@ -21,6 +21,8 @@
 
 [Player Health Display](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Health-Display)
 
+[Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects)
+
 ## Game Designs
 [Main Character Design](Main-Character)
 
