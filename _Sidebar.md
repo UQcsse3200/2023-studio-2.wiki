@@ -26,6 +26,8 @@
 
 [Map Overview](Map-Overview)
 
+[Enemy Configurations](Enemy-Configurations)
+
 ## Game Engine Components
 [Damage Texture Component](Damage-Texture-Component)
 
