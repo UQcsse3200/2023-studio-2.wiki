@@ -1,41 +1,51 @@
-# My Documentation
+# Game Enemies Documentation
 
-## Table Example
+This documentation outlines the types of enemies present in different map levels of the game along with their attributes. 
 
-| First Column  | Second Column |
-|---------------|---------------|
-| Row 1-1       | Row 2-1       |
-| Row 1-1       | Row 2-2       |
-| Row 1-1       | Row 2-3       |
-| Row 1-1       | Row 2-4       |
-| Row 1-2       | Row 2-5       |
-| Row 1-2       | Row 2-6       |
-| Row 1-2       | Row 2-7       |
-| Row 1-2       | Row 2-8       |
-| Row 1-3       | Row 2-9       |
-| Row 1-3       | Row 2-10      |
-| Row 1-3       | Row 2-11      |
-| Row 1-3       | Row 2-12      |
-| Row 1-4       | Row 2-13      |
-| Row 1-4       | Row 2-14      |
-| Row 1-4       | Row 2-15      |
-| Row 1-4       | Row 2-16      |
-| Row 1-5       | Row 2-17      |
-| Row 1-5       | Row 2-18      |
-| Row 1-5       | Row 2-19      |
-| Row 1-5       | Row 2-20      |
-| Row 1-6       | Row 2-21      |
-| Row 1-6       | Row 2-22      |
-| Row 1-6       | Row 2-23      |
-| Row 1-6       | Row 2-24      |
-| Row 1-7       | Row 2-25      |
-| Row 1-7       | Row 2-26      |
-| Row 1-7       | Row 2-27      |
-| Row 1-7       | Row 2-28      |
-| Row 1-8       | Row 2-29      |
-| Row 1-8       | Row 2-30      |
-| Row 1-8       | Row 2-31      |
-| Row 1-8       | Row 2-32      |
+## Column Descriptions
+- **Name** - Name of the enemy for UX clarity and better labelling for communication.
+- **Type & Behaviour** 
+> - Type Options: Melee, Range, BossMelee, BossRange
+> - Behaviour Options: PTE (Player Targeting Enemy), DTE (Destructible Targeting Enemy, e.g. Extractors, Walls, Turrets)  
+- **Sprite** - Preview of the enemy sprite.
+- **Health** - Enemy health.
+- **Base Attack** - Enemy base attack damage.
+- **Speed** - Speed of the enemy.
+- **Sound** - The sound files used for the enemy.
+- **Special Attack** - Corresponding special attack, a feature only for the map bosses.
 
-## Explanation
+
+## Level 1: Earth
+| Name      | Type & behaviour   | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
+|-----------|--------------------|----------------------------|--------|-------------|-------|-------------|----------------|
+| Robo      | MeleePTE           | <img src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/a0150e8a-1cb4-44cf-b2e6-12e923442d24" width="100" height="100"> | 20  | 5          | 0.8  | TBA     | N/A            |
+| TBA       | MeleeDTE           | <img src="MeleeDTE.png" width="100" height="100"> | 80   | 10          | 1.1   | TBA     | N/A            |
+| TBA       | RangePTE              | <img src="Range.png" width="100" height="100">    | 60   | 20          | 1.0   | TBA     | N/A            
+| TBA       | BossMelee               | <img src="Boss.png" width="100" height="100">     | 500  | 50          | 0.8   | TBA     | Earthquake     |
+
+
+## Level 2: Lush
+| Name      | Enemy Type         | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
+|-----------|--------------------|----------------------------|--------|-------------|-------|-------------|----------------|
+| TBA       | MeleePTE           | <img src="MeleePTE.png" width="100" height="100"> | 100  | 15          | 1.2   | TBA     | N/A            |
+| TBA       | MeleeDTE           | <img src="MeleeDTE.png" width="100" height="100"> | 80   | 10          | 1.1   | TBA     | N/A            |
+| TBA       | RangePTE           | <img src="Range.png" width="100" height="100">    | 60   | 20          | 1.0   | TBA     | N/A            |
+| TBA       | BossRange               | <img src="Boss.png" width="100" height="100">     | 500  | 50          | 0.8   | TBA     | Earthquake     |
+
+## Level 3: Ice
+| Name      | Enemy Type         | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
+|-----------|--------------------|----------------------------|--------|-------------|-------|-------------|----------------|
+| TBA       | MeleePTE           | <img src="MeleePTE.png" width="100" height="100"> | 100  | 15          | 1.2   | TBA     | N/A            |
+| TBA       | MeleeDTE           | <img src="MeleeDTE.png" width="100" height="100"> | 80   | 10          | 1.1   | TBA     | N/A            |
+| TBA       | RangePTE           | <img src="Range.png" width="100" height="100">    | 60   | 20          | 1.0   | TBA     | N/A            |
+| TBA       | BossMelee               | <img src="Boss.png" width="100" height="100">     | 500  | 50          | 0.8   | TBA     | Earthquake     |
+
+## Level 4: Fire
+| Name      | Enemy Type         | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
+|-----------|--------------------|----------------------------|--------|-------------|-------|-------------|----------------|
+| TBA       | MeleePTE           | <img src="MeleePTE.png" width="100" height="100"> | 100  | 15          | 1.2   | TBA     | N/A            |
+| TBA       | MeleeDTE           | <img src="MeleeDTE.png" width="100" height="100"> | 80   | 10          | 1.1   | TBA     | N/A            |
+| TBA       | RangePTE           | <img src="Range.png" width="100" height="100">    | 60   | 20          | 1.0   | TBA     | N/A            |
+| TBA       | BossRange| <img src="Boss.png" width="100" height="100">     | 500  | 50          | 0.8   | TBA     | Earthquake     |
+
 
