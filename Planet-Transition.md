@@ -23,7 +23,14 @@ If you do not want the map to display and instead just go directly into transiti
 ```java
 GdxGame game = new GdxGame();
 PlanetTravel travel = new PlanetTravel(game);
-travel.beginPlanetTransition();
+travel.beginFullTravel();
+```
+
+## Instant Planetary Travelling:
+```java
+GdxGame game = new GdxGame();
+PlanetTravel travel = new PlanetTravel(game);
+travel.beginInstantTravel();
 ```
 
 ## Return Button:
