@@ -30,7 +30,7 @@ This documentation outlines the types of enemies present in different map levels
 | TBA       | MeleePTE           | <img src="MeleePTE.png" width="100" height="100"> | TBA  | TBA          | TBA   | TBA     | N/A            |
 | TBA       | MeleeDTE           | <img src="MeleeDTE.png" width="100" height="100"> | TBA   | TBA          | TBA   | TBA     | N/A            |
 | TBA       | RangePTE           | <img src="Range.png" width="100" height="100">    | TBA   | TBA          | TBA   | TBA     | N/A            |
-| TBA       | BossRange               | <img src="Boss.png" width="100" height="100">     | TBA  | TBA          | TBA   | TBA     | Earthquake     |
+| TBA       | BossRange               | <img src="Boss.png" width="100" height="100">     | TBA  | TBA          | TBA   | TBA     | TBA     |
 
 ## Level 3: Ice
 | Name      | Enemy Type         | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
