@@ -16,6 +16,9 @@ Upgrade purchases can be made with extracted ship resource `Nebulite` and the co
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/a5668551-52b9-4d51-bb37-4eaebcf0af0e)
 
+**Final Sprint 3 Implementation**:
+
+[Background texture source](https://paperhatlizard.itch.io/cryos-mini-gui)
 
 # How to use it
 * The upgrade tree can be visited nearby the ship, and requires an `F` to interact on the upgrade bench.
