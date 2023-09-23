@@ -1,34 +1,39 @@
 # _**Title: Escape Earth: Voyage of Survival**_
 
 
-Introduction: In a world devastated by a relentless virus, Earth has been left barren and desolate. The last glimmers of hope reside among the stars. You, the player, embark on a perilous journey with your companion, Dr. Emily Carter, to secure the cosmic elements - Earth, Fire, Water, Air, and Space - that hold the key to humanity's survival. The cosmos is vast and filled with unknown challenges, and your quest begins as you find yourself on a desolate Earth.
+Introduction: In a world devastated by a relentless virus, Earth has been left barren and desolate. The last glimmers of hope reside among the stars. You, the player, embark on a perilous journey with your companion, Dr. Emily Carter, to secure the future of humanity. The cosmos is vast and filled with unknown challenges, and your quest begins as you find yourself on a desolate Earth guided by the advanced AI of your spaceship.
 
 ## **Level 1: Earth's Redemption**
 
-You and Emily materialize on a bleak Earth and quickly encounter an NPC trapped in a cage, desperately pleading for help. As you approach, the first wave of enemies attacks, but you manage to unlock the cage. The rescued NPC directs you towards a spaceship that holds the key to your salvation, guarded by a formidable boss. After defeating the boss, you and Emily begin the daunting task of repairing the spaceship, with the skilled astronaut NPC lending a hand. Tragically, the astronaut succumbs to an infection from a cut sustained during the battle. However, before his passing, he imparts vital information about the planet you must visit and how to control the spaceship. With heavy hearts, you and Emily continue your cosmic journey.
+You and Emily materialize on a bleak Earth and quickly encounter an NPC trapped in a cage, desperately pleading for help. As you approach, the first wave of enemies attacks, but you manage to unlock the cage. The rescued NPC, an experienced astronaut, imparts vital information to you, providing access codes to the spaceship's advanced AI. Emily, with her scientific expertise, takes control of the spacecraft. The AI is programmed to find a habitable planet, ensuring your survival, but it still needs to be trained.
 
-## **Level 2: Verdant Oasis**
+Tragically, as you and Emily continue your journey, the astronaut succumbs to an infection from a cut sustained during the battle. His sacrifice weighs heavily on your mission to secure a new home for humanity, but you begin your adventure with heavy hearts.
 
-Your spaceship takes flight, guiding you to Verdant Oasis, a planet teeming with vibrant life.
+## **Level 2: Fire Planet - Blaze's Refuge**
 
-Planet 1: Verdant Oasis
+Your spaceship takes flight and lands on Blaze's Refuge, a fiery world filled with danger.
 
-An NPC on this lush world warns you about distinct map features, including hazardous bushes and plants that drain your life. He also tells you about an NPC (head of the planet types). This NPC, however, has been captured by a formidable boss. Your mission is clear: defeat the boss, rescue the NPC, and acquire the Earth Life element. The freed NPC guides a new planet, where the next artefact awaits.
+Planet 1: Blaze's Refuge
 
-## **Level 3: Glacial Desolation**
+While exploring the map, you land on a fiery planet and fight several enemies. At some point, you encounter and rescue an NPC from a boss, who shares valuable data that helps Emily improve the ship's AI to locate better planets. After defeating the boss, this NPC enhances the AI's capabilities, making it more efficient in finding habitable worlds.
 
-The spaceship whisks you away to Glacial Desolation, an icy world where survival is a constant battle against the elements.
+## **Level 3: Ice Planet - Cryoheim**
 
-Planet 2: Glacial Desolation
+Your spaceship arrives in Cryoheim, a freezing world where survival depends on staying near heat sources.
 
-Upon landing, an NPC greets you and shares tales of the planet's unforgiving cold. He equips you with a specialized coat to withstand the extreme temperatures. However, you discover that straying too far from a fire-like component on the map results in your health depleting over time. The head NPC of this planet challenges you to defeat a formidable boss and promises assistance upon your victory. With the boss vanquished, you earn the NPC's support and acquire the Water element, he then guides you towards the next planet.
+Planet 2: Cryoheim
 
-## **Level 4: Infernal Challenge**
+An astronaut NPC (who landed here long ago) greets you and explains the planet's frigid conditions. He warns about the dangers of venturing too far from heat sources. Further into your journey, you fight several enemies and eventually meet another NPC who challenges you to defeat a formidable boss in exchange for critical information to enhance the ship's AI, improving its ability to locate optimal planets.
 
-Your spaceship delivers you to the scorching planet of Solarium Ignis, the most perilous destination yet.
+## **Level 4: Lush Green Paradise - Flora Haven**
 
-Planet 3: Solarium Ignis
+Your spaceship reaches Flora Haven, a lush, vibrant planet teeming with life.
 
-In this harsh environment, you meet a mysterious wizard who recognizes your unwavering determination to save Earth. The wizard guides you on your quest for the Fire element and reveals a path to obtain the final cosmic element. After a grueling final boss battle, you claim the Fire element. The wizard reappears, presenting a choice: either revive Earth or make Solarium Ignis a new home for humanity. As you make your decision, the wizard shows you haunting visuals of Earth's devastation. You choose to begin anew on Solarium Ignis.
+Planet 3: Flora Haven
 
-With your mission complete, you reshape the map to an Earth-like area, free of enemies, with random NPC (humans) spawning everywhere, symbolizing hope for the future of your revitalized Earth or the beginning of a new era on Solarium Ignis.
+Upon landing, you encounter a nearly dying NPC who shares information about the planet's hazardous plants. As you explore the planet to find him a cure, a formidable boss threatens your spaceship. Your mission is to protect the ship and the NPC and defeat the boss to ensure a safe departure from the planet.
+
+
+## **Conclusion: A New Dawn**
+
+After a series of challenging adventures and improvements to your spaceship's AI, you finally locate a pristine and uninhabited planet. There are no enemies in sight, and after thorough exploration, you confirm its safety and habitability. You and Emily have successfully secured humanity's future. The game concludes with the promise of a new beginning on this planet, marking the end of your cosmic journey.
