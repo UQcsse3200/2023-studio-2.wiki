@@ -50,7 +50,7 @@ _Note: you must click on the `Upgrade Tree` UI button to access it_
 
 TLDR:
 * **Dynamic spacing:** Nodes are drawn and spaced automatically.
-* **Flexibility:** Easy to add, remove and modify nodes without affecting other nodes (they will be automatically positioned)
+* **Flexibility:** Easy to add, remove and modify nodes without affecting other nodes.
 * **Scalability:** The tree can be easily expanded to add more weapons/buildables if implemented.
 * **Progression Visualisation:** The user is provided with a clear visual of how progression works for weapon/buildables.
 * **Code readability:** Less clutter (all you need is the buildTrees function).
