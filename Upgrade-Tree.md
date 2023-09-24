@@ -23,8 +23,8 @@ Upgrade purchases can be made with extracted ship resource `Nebulite` and the co
 [Background texture source](https://paperhatlizard.itch.io/cryos-mini-gui)
 
 # How to use it
-* The upgrade tree can be visited nearby the ship, and requires an `F` to interact on the upgrade bench.
-* On interaction, you will be introduced to the upgrade tree which allows you to purchase improved weapons or building utility.
+* The upgrade tree can be accessed at any time through the `Upgrade Tree` UI button on the screen.
+* On access, you will be introduced to the upgrade tree which allows you to purchase improved weapons or building utility.
 * The tree contains a melee, ranged, and building hammer tree - all of which provide unique upgrades to the player.
 * Cost increases the deeper into the tree you go, so you must save up your `Nebulite` by using the [ship extractors](https://github.com/UQcsse3200/2023-studio-2/wiki/Ship-and-Extractors).
 * Switching your equipped weapons to others within the tree is simple - just click on the desired node and equip it to a respective melee or ranged weapon by pressing `1` or `2` on your keyboard.
