@@ -52,7 +52,7 @@ TLDR:
 * **Dynamic spacing:** Nodes are drawn and spaced automatically.
 * **Flexibility:** Easy to add, remove and modify nodes without affecting other nodes
 * **Scalability:** The tree can be easily expanded to add more weapons/buildables if implemented.
-* **rogression Visualisation:** The user is provided with a clear visual of how progression works for weapon/buildables.
+* **Progression Visualisation:** The user is provided with a clear visual of how progression works for weapon/buildables.
 * **Code readability:** Less clutter (all you need is the buildTrees function).
 
 ## Tree Access
