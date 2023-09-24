@@ -47,15 +47,16 @@ _Note: you must click on the `Upgrade Tree` UI button to access it_
 - During the early stages of design, the upgrade tree was created by manually positioning images within a `Group` on the screen, with a fixed window background containing the outline of each node. As it became very tedious to position nodes while creating, modifying, and removing nodes, a new data structure was implemented to automatically draw and space nodes on the upgrade tree window.
 - A tree data structure was chosen as it can be drawn in an aesthetic manner, and progression for upgrades drawn in a tree is popular in existing game solutions.
 - As detailed in [code specifics](UpgradeTreeUsage), three root nodes are defined by default (melee, ranged and buildables) but this can be easily extended by simply adding nodes to the root tree. Each root/node can have any amount of children added to it (within reason to the confines of the game window). Additionally, each node is spaced horizontally and vertically in a recursive function - so no more tedious editing of each and every node position in the tree.
-## Tree Access
-- Initially, the Upgrade Tree was accessed through an Upgrade Bench on the map by interacting with the `F` key. However, to cater to UX design principles such as ease of use, this access was changed to a UI button which allows the player to upgrade weapons/buildables at any time. 
 
 TLDR:
-* Dynamic spacing: Nodes are drawn and spaced automatically.
-* Flexibility: Easy to add, remove and modify nodes without affecting other nodes
-* Scalability: The tree can be easily expanded to add more weapons/buildables if implemented.
-* Progression Visualisation: The user is provided with a clear visual of how progression works for weapon/buildables.
-* Code readability: Less clutter (all you need is the buildTrees function).
+* **Dynamic spacing:** Nodes are drawn and spaced automatically.
+* **Flexibility:** Easy to add, remove and modify nodes without affecting other nodes
+* **Scalability:** The tree can be easily expanded to add more weapons/buildables if implemented.
+* **rogression Visualisation:** The user is provided with a clear visual of how progression works for weapon/buildables.
+* **Code readability:** Less clutter (all you need is the buildTrees function).
+
+## Tree Access
+- Initially, the Upgrade Tree was accessed through an Upgrade Bench on the map by interacting with the `F` key. However, to cater to UX design principles such as ease of use, this access was changed to a UI button which allows the player to upgrade weapons/buildables at any time. 
 
 ## UML Diagram
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/fe5b1dc4-b901-491d-8372-d51fe429e7b9)
