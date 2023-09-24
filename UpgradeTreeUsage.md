@@ -11,13 +11,13 @@ Within the `UpgradeDisplay` class is the `buildTrees` function which can be easi
 1. **Define a desired weapon config and root node(s):** _(weapon configs can be found in `config/weapons.json`)_
 ```java
 WeaponConfig katanaConfig = weaponConfigs.GetWeaponConfig(WeaponType.KATANA);
-UpgradeNode root = new UpgradeNode(katanaConfig, WeaponType.KATANA);
+UpgradeNode root = new UpgradeNode(katanaConfig);
 ```
 
 2. **Add any amount of children to the newly defined root node with the `addChild` function:**
 ```java 
-root.addChild(new UpgradeNode(katanaConfig, WeaponType.KATANA));
-root.addChild(new UpgradeNode(katanaConfig, WeaponType.KATANA));
+root.addChild(new UpgradeNode(katanaConfig));
+root.addChild(new UpgradeNode(katanaConfig));
 ```
 
 3. **Add the root node to the list of `trees`:**
