@@ -8,7 +8,9 @@
 
 ## How to add or remove nodes
 Within the `UpgradeDisplay` class is the `buildTrees` function which can be easily modified to change the upgrade tree:
-1. **Define a desired weapon config and root node(s):** _(weapon configs can be found in `config/weapons.json`)_
+1. **Define a desired weapon config and root node(s):** 
+
+_(weapon configs can be found in `config/weapons.json`)_
 ```java
 WeaponConfig katanaConfig = weaponConfigs.GetWeaponConfig(WeaponType.KATANA);
 UpgradeNode root = new UpgradeNode(katanaConfig);
@@ -26,6 +28,7 @@ trees.add(root);
 ```
 
 4. **Observe the newly created tree in-game:**
+
 
 _Note: you must click on the `Upgrade Tree` UI button to access it_
 
