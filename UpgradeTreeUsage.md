@@ -59,4 +59,5 @@ TLDR:
 - Initially, the Upgrade Tree was accessed through an Upgrade Bench on the map by interacting with the `F` key. However, to cater to UX design principles such as ease of use, this access was changed to a UI button which allows the player to upgrade weapons/buildables at any time. 
 
 ## UML Diagram
+TODO: improve
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/fe5b1dc4-b901-491d-8372-d51fe429e7b9)
