@@ -147,11 +147,11 @@ To create a new entity follow these steps:
 ## 1. Decide on your `EntityConfig` class
 When constructing a new entity type, you have two options:
 
-a. Use the `BaseEntityConfig`
+a. Use the `BaseEntityConfig` [Not Recommended - this doesn't allow you to easily spawn them in mapGameArea]
 
 This can be used when the new entity does not have any unique properties to the `BaseEntityConfig` class.
 
-b. Create a new `EntityConfig` class [Recommended]
+b. Create a new `EntityConfig` class [Recommended - allows the most flexibility for expansion and spawning]
 
 This will usually be the best course of action as it allows for easy extension in future without large refactoring. This is needed for any entities that have additional properties that need to be saved, such as health, type, damage, etc. Make sure that this extends from `BaseEntityConfig`.
 
