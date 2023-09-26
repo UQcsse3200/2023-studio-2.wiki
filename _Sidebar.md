@@ -37,7 +37,9 @@
 
 ## Map
 
-[Config Files](Creating-Entities-with-Configuration-Files)
+[Level and Entity Configuration Files](Creating-Entities-with-Configuration-Files)
+
+[Loading Level Configuration Files](Loading-Configuration-classes-with-json)
 
 [Terrain Properties](Terrain-Properties)
 
