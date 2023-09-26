@@ -14,7 +14,9 @@ public class BaseEntityConfig {
   }
 }
 ```
-Default values for a config file can either be set when you declare to property or in the constructor. Please note that if you are using `FileLoader.readClass` that the constructor is run *before* it loads the new data into the variables.
+To see examples on how to write .json files see [[Loading Configuration classes with json|Loading-Configuration-classes-with-json]].
+
+Default values for a config file can either be set when you declare to property or in the constructor. Please note that if you are using any config loading methods that the constructor is run *before* it loads the new data into the variables.
 
 ```json
 {
@@ -47,7 +49,7 @@ The `LevelConfig` class is used to store all data pertaining to a specific level
 ```
 
 ## The `GameAreaConfig` class
-The `GameAreaConfig` class is used to store all static textures, sounds and map information. Additionally, it stores a reference to a `AreaEntityConfig` which stores all the entities to be created in this game area. Any textures that are required for a gamearea to run needs to be listed in either the `texturePaths` or `textureAtlasPaths` arrays. There is additionally a `winConditions` list which allows definition of a set of conditions (currently only `ResourceCondition`) that are required before the player can leave the game area. If this is ommitted from the `GameAreaConfig` class, there will be no restriction on exiting the area. An example `GameAreaConfig` json file could look like:
+The `GameAreaConfig` class is used to store all static textures, sounds and map information. Additionally, it stores a reference to a `AreaEntityConfig` which stores all the entities to be created in this game area. Any textures that are required for a gamearea to run needs to be listed in either the `texturePaths` or `textureAtlasPaths` arrays. There is additionally a `winConditions` list which allows definition of a set of conditions (currently only `ResourceCondition`) that are required before the player can leave the game area. If this is ommitted from the `GameAreaConfig` class, there will be no restriction on exiting the area. An example `GameAreaConfig` json file could look like 
 
 ```json
 {
@@ -73,10 +75,6 @@ The `GameAreaConfig` class is used to store all static textures, sounds and map 
       "threshold": 100
     }
   ],
-  "playerSpawn": {
-    "x": 10,
-    "y": 10
-  },
   "areaEntityConfig": {
     AREA ENTITY CONFIG JSON
   }
@@ -85,19 +83,22 @@ The `GameAreaConfig` class is used to store all static textures, sounds and map 
 _Note that the if using the `mapConfigLoader.loadMapDirectory` method the `areaEntityConfig` does not have to be in the same file._
 
 ## The `AreaEntityConfig` class
-The `AreaEntityConfig` class is used to store all enemies that exist in a game area. Each type of entity has a unique list relating to its EntityConfig class. All entities should already have a list dedicated to them in the `AreaEntityConfig` class, but if not, got to [[Creating and adding a new entity |Creating-Entities-with-Configuration-Files#Creating-and-adding-a-new-Entity]].
-
+The `AreaEntityConfig` class is used to store all enemies that exist in a game area. This class contains a hashmap from a `String` to a `List<Object>`. The key for this map is the `getSimpleName()` of the objects configuration class - i.e. "PlayerConfig", "ShipConfig", "ExtractorConfig", etc. For more information about creating entities got to [[Creating and adding a new entity |Creating-Entities-with-Configuration-Files#Creating-and-adding-a-new-Entity]]. An example AreaEntityConfig .json file would look like:
 ```json
 {
-  "ship": {
-  "spritePath": "images/LeftShip.png",
-  "position": {
-      "x": 35,
-      "y": 40
-    }
-  },
-  "enemies": [
+  "ShipConfig": [
     {
+      class: com.csse3200.game.entities.configs.ShipConfig,
+      "spritePath": "images/LeftShip.png",
+      "position": {
+        "x": 35,
+        "y": 40
+      }
+    }
+  ],
+  "EnemyConfig": [
+    {
+      class: com.csse3200.game.entities.configs.EnemyConfig,
       "health": 20,
       "baseAttack": 10,
       "speed": 5,
@@ -109,6 +110,7 @@ The `AreaEntityConfig` class is used to store all enemies that exist in a game a
       }
     },
     {
+      class: com.csse3200.game.entities.configs.EnemyConfig,
       "health": 20,
       "baseAttack": 10,
       "speed": 5,
@@ -120,8 +122,9 @@ The `AreaEntityConfig` class is used to store all enemies that exist in a game a
       }
     }
   ],
-  "extractors": [
+  "ExtractorConfig": [
     {
+      class: com.csse3200.game.entities.configs.ExtractorConfig,
       "resource": "Solstite",
       "health": 200,
       "tickRate": 1000,
@@ -131,15 +134,19 @@ The `AreaEntityConfig` class is used to store all enemies that exist in a game a
         "y": 30
       }
     }
-  ],****
-  "upgradeBench": {
-    "position" : {
-      "x": 20,
-      "y": 40
+  ],
+  "UpgradeBenchConfig": [
+    {
+      class: com.csse3200.game.entities.configs.UpgradeBenchConfig,
+      "position" : {
+        "x": 20,
+        "y": 40
+      }
     }
-  }
+  ]
 }
 ```
+Alternatively, instead of writing all the entities in a single file you can use the directory model (Recommended) which is outlined here: [[Loading Configuration classes with json|Loading-Configuration-classes-with-json]].
 
 # Creating and adding a new Entity
 To create a new entity follow these steps:
@@ -153,7 +160,7 @@ This can be used when the new entity does not have any unique properties to the 
 
 b. Create a new `EntityConfig` class [Recommended - allows the most flexibility for expansion and spawning]
 
-This will usually be the best course of action as it allows for easy extension in future without large refactoring. This is needed for any entities that have additional properties that need to be saved, such as health, type, damage, etc. Make sure that this extends from `BaseEntityConfig`.
+This will usually be the best course of action as it allows for easy extension in future without large refactoring. This is needed for any entities that have additional properties that need to be saved, such as health, type, damage, etc. Make sure that this extends from `BaseEntityConfig`. There is also a `HealthEntityConfig` which can be extended for entities that use the `combatStatsComponent`
 
 ### Default values
 If your entity has a default value - such as always using the same sprite, same health, etc - consider adding it to the Config class as a default. You can do this by setting a default value to the property:
@@ -161,18 +168,22 @@ If your entity has a default value - such as always using the same sprite, same 
 public String spritePath = "defaultPath.png";
 ```
 
-Additionally, if you have used a new class that overrides `BaseEntityConfig`, you can set defaults for that class in a constructor:
+Additionally, if you have used a new class that overrides another config, you can set defaults for properties in that class using a constructor:
 ```java
 public NewEntityConfig() {
     this.spritePath = "defaultPath.png";
 }
 ```
 
-## 2. Add your new entity type to the `AreaEntityConfig` class
-If you created a new `EntityConfig` class, you will have to add a new list (or singleton) variable to the `AreaEntityConfig` class. Additionally, you must add it to the `getAllConfigs()` method. This is so that when all entities have to be gathered, this will include entities with the new `EntityConfig` type.
-
-## 3. Implement into the `MapGameArea`
-The `MapGameArea` is the place where a `GameAreaConfig` json file gets loaded and used. So after you have setup your new `EntityConfig` type, you can add additional methods to the `MapGameArea` to use them via `mapConfig.areaEntityConfig.variableInAreaEntityConfig`. Please note that both `mapConfig.areaEntityConfig` and `mapConfig.areaEntityConfig.variableInAreaEntityConfig` can be **NULL**. If they are not defined in the json file (or defined invalidly), it will not change the value from `null`. This can cause a `NullPointerException` if you are not careful, so check in any method you call these variables in.
+## 2. Implement into the `MapGameArea`
+The `MapGameArea` is the place where a `GameAreaConfig` json file gets loaded and used. To access a variable within the `areaEntityConfig`, use the following methods:
+```java
+public <T extends BaseEntityConfig> List<T> getEntities(Class<T> entityType)
+```
+```java
+public <T extends BaseEntityConfig> T getEntity(Class<T> entityType)
+```
+These methods either return a single entity (if only one of that config type should every be used) or the list of entities. As a parameter you should pass it the type of config file related to the entity you want. I.e `playerConfig` for a player entity, etc.
 
 ### Sprite loading
 The entity config will automatically load the sprite (located in the spritePath property within `BaseEntityConfig`), but any extra textures need to be added to the `requiredTextures` list (also located in the `BaseEntityConfig` class. This way the map will automatically load all dependancies at initialisation.
@@ -181,4 +192,4 @@ The entity config will automatically load the sprite (located in the spritePath 
 All `Entity` factories should be being constructed with a config file. This allows entities to be saved to json files and reloaded using the factories. If you are creating a new `Entity` for the game, please also create a factory that is able to be called from a config file.
 
 # UML Representation
-![ConfigurationUML](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/e1ae78a2-781a-4d5d-8834-beb2ed5473ed)
+![ConfigurationUML](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/b6aae6c1-9917-4e64-b3fd-306bfa06b5dd)
