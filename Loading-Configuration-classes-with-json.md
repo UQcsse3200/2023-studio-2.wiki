@@ -54,6 +54,21 @@ In each game area, the `.json` files contained are quite simple. The main.json f
 While each entity's `.json` file is laid out as below:
 ```json
 {
+  "entityType": CONFIG_CLASS_NAME,
+  "entities": [
+    {
+      class: com.csse3200.game.entities.configs.CONFIG_CLASS_NAME,
+      CONFIG_INFO
+    },
+    {
+      MORE ENTITIES OF SAME CONFIG CLASS
+    }
+  ]
+}
+```
+For example:
+```json
+{
   "entityType": "ExtractorConfig",
   "entities": [
     {
