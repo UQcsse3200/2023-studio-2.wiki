@@ -35,7 +35,7 @@
 
 [Interaction Controller and Interactable Components](Entity-Interactions)
 
-## Map
+## Map / Level
 
 [Level and Entity Configuration Files](Creating-Entities-with-Configuration-Files)
 
