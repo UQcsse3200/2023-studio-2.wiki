@@ -7,7 +7,8 @@ Powerup assets were sourced from a [free asset pack](https://merchant-shade.itch
 
 ![tile011_scaled_9x_pngcrushed](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/df3b4c00-ebd7-4b37-845b-debcbfc363b5)
 ![tile018_scaled_9x_pngcrushed](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/e7767dd0-d949-42d8-bc2a-1b8fcd3ef168)
-<img width="130" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/140563158/827319a5-fdb4-41c2-a584-61a74d727474">
+<img width="131" alt="268500888-827319a5-fdb4-41c2-a584-61a74d727474" src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/0bdeea79-17f3-43be-8963-a64c37c55365">
+
 
 # Gameplay
 
@@ -17,7 +18,7 @@ When a player approaches a powerup and presses the `F` key, the following effect
 
 <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/88120f1c-6c0a-4e69-a43b-ca95a751b814" width=2.5% height=2.5%>`Movement Powerup:` Increases the player's default movement speed by **66%** for **1.5** seconds.
 
-<img src="https://github.com/UQcsse3200/2023-studio-2/assets/140563158/a9395c90-a186-4cd4-9c49-665008a94594" width=2.5% height=2.5%>`Extra Life Powerup:` Increases the number of players' lives by 1, unless the number of players lives is already 4 (max amount allowed).
+<img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/0bdeea79-17f3-43be-8963-a64c37c55365" width=2.5% height=2.5%>`Extra Life Powerup:` Increases the number of players' lives by 1, unless the number of players lives is already 4 (max amount allowed).
 
 
 # Usage
