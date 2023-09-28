@@ -18,7 +18,7 @@ This documentation outlines the types of enemies present in different map levels
 ## Level 1: Earth
 | Name      | Type & behaviour   | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
 |-----------|--------------------|----------------------------|--------|-------------|-------|-------------|----------------|
-| Robo      | MeleePTE           | <img src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/a0150e8a-1cb4-44cf-b2e6-12e923442d24" width="100" height="100"> | 20  | 5          | 0.8  | TBA     | N/A            |
+| RoboMan   | MeleePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/55ed9fbc-2ed4-4693-b8b8-1294b5e865c7)  | 20  | 5          | 0.8  | TBA     | N/A            |
 | TBA       | MeleeDTE           | <img src="MeleeDTE.png" width="100" height="100"> | TBA   | TBA          | TBA   | TBA     | N/A            |
 | TBA       | RangePTE              | <img src="Range.png" width="100" height="100">    | TBA   | TBA          | TBA   | TBA     | N/A            
 | TBA       | BossMelee               | <img src="Boss.png" width="100" height="100">     | TBA  | TBA          | TBA   | TBA     | TBA     |
