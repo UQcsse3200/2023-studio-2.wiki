@@ -18,7 +18,7 @@ To validate the correct behaviour of the inventory after pressing down number ke
 1. Create an InventroyComponent named inventory.
 2. Ensure that correct information is passed when asked for an active weapon slot
 
-### **Test Case 2: testSetEquiped**
+### **Test Case 2: testSetEquipped**
 
 **Objective:** To validate activation of specific weapon slots.
 
@@ -27,7 +27,7 @@ To validate the correct behaviour of the inventory after pressing down number ke
 2. Simulate activation of different weapon slots using `setEquipped`.
 3. Ensure that the correct slot has been activated.
 
-### **Test Case 3: testCycleEquiped**
+### **Test Case 3: testCycleEquipped**
 
 **Objective:** To validate cycling through weapon slots.
 
