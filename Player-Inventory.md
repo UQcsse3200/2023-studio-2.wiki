@@ -28,6 +28,13 @@ PlayerActions class:
 
 * Implementation of HUD for inventory.
 
+## Inventory Display UI
+### Initial design inspiration
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/bb905051-7524-417b-a03c-e31c5c244f8f)
+
+### Final Sprint 3 Design
+- todo
 
 ## Testing plan
 Player Inventory has been tested in accordance with the [Player Inventory Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Inventory-Testing-Plan)
