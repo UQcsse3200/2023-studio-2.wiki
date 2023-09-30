@@ -15,7 +15,8 @@ Equipped weapons can be switched or upgraded the upgrade tree, which can be acce
 * `changeEquipped: Updates active weapon.
 * setEquipped: Actives a specific inventory slot
 
-`InventoryDisplayComponent`
+`InventoryDisplayComponent` class:
+
 Displays a UI hotbar interface on the current equipped melee, ranged and building hammer.
 * makeTable : Creates a table with three buttons, each button including a label and image specific to the currently equipped item in that slot.
 * updateButtonTableColour : Changes each buttons colour based on whether it is equipped or not - greyed-out for unequipped, else normal.
