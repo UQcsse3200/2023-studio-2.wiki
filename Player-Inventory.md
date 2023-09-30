@@ -1,5 +1,5 @@
 ## Overview
-[Player Inventory](#159) is used to switch between weapons and get details on the equipped weapon.
+[Player Inventory](#159) is used to switch between weapons and get details on the equipped weapon. The Player Inventory adds further levels of depth to the game by allowing the player to hold melee, ranged, and buildables in an easily accessible manner - with keyboard buttons `1`, `2`, and `3` to equip each respectively. Building from Sprint 2, an `UpgradeDisplayComponent` was created to cater to UX design principles such as ease of use. 
 
 ## Switch Weapons
 Weapons can be switched by either cycling through them using "TAB" or using number keys to directly switch to a weapon.
