@@ -1,5 +1,5 @@
 # Introduction:
-Player inventory was implemented to make it easier for the player to use different weapons. Moreover, it also makes updating the player's weapon details easier when the player uses the skill tree to upgrade weapons. The `InventroyComponent` was tested in accordance with the following testing plan:
+The Player Inventory adds further levels of depth to the game by allowing the player to hold melee, ranged, and buildables in an easily accessible manner - with keyboard buttons `1`, `2`, and `3` to equip each respectively. Building from Sprint 2, an `UpgradeDisplayComponent` was created to cater to UX design principles such as ease of use and emphasis on available elements on the screen. The `InventoryComponent`and `InventoryDisplayComponent` was tested in accordance with the following testing plans:
 
 # Test Plan for InventoryComponent
 
