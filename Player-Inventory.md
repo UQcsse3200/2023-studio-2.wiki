@@ -31,6 +31,8 @@ PlayerActions class:
 ## Inventory Display UI
 ### Initial design inspiration
 
+_Game: Counter Strike: Global Offensive_
+
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/bb905051-7524-417b-a03c-e31c5c244f8f)
 
 ### Final Sprint 3 Design
