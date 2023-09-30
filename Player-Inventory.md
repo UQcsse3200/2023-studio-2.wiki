@@ -10,25 +10,25 @@ Equipped weapons can be switched or upgraded the upgrade tree, which can be acce
 ## Key Components
 `InventoryComponent` class:
 
-* `cycleEquipped`: Cycles through inventory when called.
-* `getEquippedType`: Returns the details of the equipped weapon.
-* `changeEquipped`: Updates active weapon.
-* `setEquipped`: Actives a specific inventory slot
+* cycleEquipped`: Cycles through inventory when called.
+* getEquippedType: Returns the details of the equipped weapon.
+* `changeEquipped: Updates active weapon.
+* setEquipped: Actives a specific inventory slot
 
 `InventoryDisplayComponent`
-* Displays a UI hotbar interface on the current equipped melee, ranged and building hammer.
-* `makeTable` : Creates a table with three buttons, each button including a label and image specific to the currently equipped item in that slot.
-* `updateButtonTableColour` : Changes each buttons colour based on whether it is equipped or not - greyed-out for unequipped, else normal.
-* `equipEvent` : Is a listener function which updates the table if it detects an item change in any slot.
+Displays a UI hotbar interface on the current equipped melee, ranged and building hammer.
+* makeTable : Creates a table with three buttons, each button including a label and image specific to the currently equipped item in that slot.
+* updateButtonTableColour : Changes each buttons colour based on whether it is equipped or not - greyed-out for unequipped, else normal.
+* equipEvent : Is a listener function which updates the table if it detects an item change in any slot.
 
 `KeyboardPlayerInputComponent` class:
 
-* `triggerInventoryEvent`: Updates player inventory based on user input; can cycle between weapons or equip a specific weapon.
+* triggerInventoryEvent: Updates player inventory based on user input; can cycle between weapons or equip a specific weapon.
 
 
 `PlayerActions` class:
 
-* `updateInventory`: Updates Inventory.
+* updateInventory: Updates Inventory.
 
 ## Future Directions
 
