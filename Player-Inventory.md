@@ -10,9 +10,9 @@ Equipped weapons can be switched or upgraded the upgrade tree, which can be acce
 ## Key Components
 `InventoryComponent` class:
 
-* cycleEquipped`: Cycles through inventory when called.
+* cycleEquipped: Cycles through inventory when called.
 * getEquippedType: Returns the details of the equipped weapon.
-* `changeEquipped: Updates active weapon.
+* changeEquipped: Updates active weapon.
 * setEquipped: Actives a specific inventory slot
 
 `InventoryDisplayComponent` class:
