@@ -4,7 +4,7 @@ This page will provide you the information related to the sounds effects which h
 
 ## **Player Sound**
 
-The player has been implemented with some effects such as walk, dodge, low-health and weapon upgrade sound effects. these sound effects handle by `Sound Config` and `Sound Component` and the trigger by the `EventHandler`
+The player has been implemented with some effects such as _**walk**_, _**dodge**_, _**low-health**_ and _**weapon upgrade**_ sound effects. These sound effects handle by `Sound Config` and `Sound Component` and the trigger by the `EventHandler`
 
 ### **Player Walk Sound**
 
@@ -16,7 +16,7 @@ Walking sound of the player is trigger when player starts walking and is impleme
 
 <img width="507" alt="Screenshot 2023-10-01 at 6 19 03 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/592c27a5-08bb-4b3e-8abb-ea44b0dbf527">. 
 
-`footstep` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio file
+`footstep` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files
 
 
 ### **Player Dodge Sound**
@@ -25,7 +25,16 @@ Dodging sound of the player is trigger when player press `SPACEBAR` to Dodge and
 
 <img width="508" alt="Screenshot 2023-10-01 at 6 26 25 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/5968f158-b773-4404-bdb7-44819fe49d66">. 
 
-`dodge` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio file
+`dodge` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files
+
+### **Player Weapon Upgrade**
+
+Weapon Upgrade sound of the player is trigger when player press `mouse click` to near by button of each weapon picture in `Upgrade tree` and is implemented in `Upgrade Tree`. This is how sound is been triggered for Player's weapon upgrade selection in the given code Snippet.
+
+
+<img width="545" alt="Screenshot 2023-10-01 at 6 37 37 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/82a22cf5-51a0-4395-afaa-ab9107ff5371">. 
+
+`upgradeWeapon` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files
 
 
 
