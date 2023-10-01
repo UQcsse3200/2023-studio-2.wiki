@@ -16,5 +16,16 @@ Walking sound of the player is trigger when player starts walking and is impleme
 
 <img width="507" alt="Screenshot 2023-10-01 at 6 19 03 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/592c27a5-08bb-4b3e-8abb-ea44b0dbf527">. 
 
-`footstep` in given above code snippet is way of mentioning the audio file which is been implemented in .json file.  
+`footstep` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio file
+
+
+### **Player Dodge Sound**
+
+Dodging sound of the player is trigger when player press `SPACEBAR` to Dodge and is implemented in `KeyboardPlayerInputComponent`. This is how sound is been triggered for Player's Dodge in the given code Snippet.  
+
+<img width="508" alt="Screenshot 2023-10-01 at 6 26 25 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/5968f158-b773-4404-bdb7-44819fe49d66">. 
+
+`dodge` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio file
+
+
 
