@@ -26,7 +26,9 @@ Dodging sound of the player is trigger when player press `SPACEBAR` to Dodge and
 
 <img width="508" alt="Screenshot 2023-10-01 at 6 26 25 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/5968f158-b773-4404-bdb7-44819fe49d66">. 
 
-`dodge` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files
+`dodge` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files.
+
+Here is the video clip for [Player's Dodge Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects-Testing)
 
 ### **Player Weapon Upgrade**
 
@@ -35,7 +37,9 @@ Weapon Upgrade sound of the player is trigger when player press `mouse click` to
 
 <img width="545" alt="Screenshot 2023-10-01 at 6 37 37 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/82a22cf5-51a0-4395-afaa-ab9107ff5371">. 
 
-`upgradeWeapon` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files
+`upgradeWeapon` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files.
+
+Here is the video clip for [Player's Weapon Upgrade Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects-Testing)
 
 
 
