@@ -9,30 +9,64 @@ To validate that the death screen pops up once the player dies, by ensuring the 
 
 ## Methodology:
 
-### **Test Case 1: DeathBackground**
+### **Test Case 1: DeathBackgroundThreeLives**
 
 **Objective:** To validate the death screen showing up once the player's health reaches zero.
 
 **Steps:**
 1. Mock a GdxGame.
 2. Create `Player` entity, and add the `CombatStatsComponent` with the default player stats.
-3. Set player health to zero, to trigger the `PlayerDeathScreen`.
+3. Set player health to zero, to trigger the `PlayerDeathScreen` that shows there are three lives remaining.
 4. Wait 4 seconds, to allow time for the death animation to play. 
-5. Assert that the screen currently being displayed is the `PlayerDeathScreen`.
+5. Assert that the screen currently being displayed is the correct `PlayerDeathScreen`.
+
+### **Test Case 2: DeathBackgroundTwoLives**
+
+**Objective:** To validate the death screen showing up once the player's health reaches zero.
+
+**Steps:**
+1. Mock a GdxGame.
+2. Create `Player` entity, and add the `CombatStatsComponent` with the default player stats.
+3. Set player health to zero, to trigger the `PlayerDeathScreen` that shows there are two lives remaining.
+4. Wait 4 seconds, to allow time for the death animation to play. 
+5. Assert that the screen currently being displayed is the correct `PlayerDeathScreen`.
+
+### **Test Case 3: DeathBackgroundOneLife**
+
+**Objective:** To validate the death screen showing up once the player's health reaches zero.
+
+**Steps:**
+1. Mock a GdxGame.
+2. Create `Player` entity, and add the `CombatStatsComponent` with the default player stats.
+3. Set player health to zero, to trigger the `PlayerDeathScreen` that shows there are one life remaining.
+4. Wait 4 seconds, to allow time for the death animation to play. 
+5. Assert that the screen currently being displayed is the correct `PlayerDeathScreen`.
+
+### **Test Case 4: DeathBackgroundZeroLives**
+
+**Objective:** To validate the death screen showing up once the player's health reaches zero.
+
+**Steps:**
+1. Mock a GdxGame.
+2. Create `Player` entity, and add the `CombatStatsComponent` with the default player stats.
+3. Set player health to zero, to trigger the `PlayerDeathScreen` that shows there are zero lives remaining.
+4. Wait 4 seconds, to allow time for the death animation to play. 
+5. Assert that the screen currently being displayed is the correct `PlayerDeathScreen`.
+
 
 ## Evidence
 ```
-void DeathBackground() {
+@Test
+    void testDeathBackgroundThreeLives() {
         GdxGame game = mock(GdxGame.class);
         Entity player = new Entity();
         player.setEntityType("player");
-        player.addComponent(new CombatStatsComponent(10, 10, 10, false));
-        player.getComponent(CombatStatsComponent.class).setHealth(0);
+        player.addComponent(new CombatStatsComponent(0, 10, 10, false, 3));
         final Timer timer = new Timer();
         java.util.TimerTask testScreen = new java.util.TimerTask() {
             @Override
             public void run() {
-                assertEquals(PLAYER_DEATH, game.getScreenType());
+                assertEquals(PLAYER_DEATH_3, game.getScreenType());
                 timer.cancel();
                 timer.purge();
             }
