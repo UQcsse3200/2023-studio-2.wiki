@@ -4,4 +4,17 @@ This page will provide you the information related to the sounds effects which h
 
 ## **Player Sound**
 
-The player has been implemented with some effects such as walk, dodge, low-health and weapon upgrade sound effects. 
+The player has been implemented with some effects such as walk, dodge, low-health and weapon upgrade sound effects. these sound effects handle by `Sound Config` and `Sound Component` and the trigger by the `EventHandler`
+
+### **Player Walk Sound**
+
+Walking sound of the player is trigger when player starts walking and is implemented in `KeyboardPlayerInputComponent`. This is how sound is been triggered for Player's walk in the given code Snippet.  
+
+
+<img width="508" alt="Screenshot 2023-10-01 at 6 18 51 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/df80c06c-577a-4676-a465-5f4da6dd1f61">.       
+
+
+<img width="507" alt="Screenshot 2023-10-01 at 6 19 03 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/592c27a5-08bb-4b3e-8abb-ea44b0dbf527">. 
+
+`footstep` in given above code snippet is way of mentioning the audio file which is been implemented in .json file.  
+
