@@ -42,4 +42,8 @@ Weapon Upgrade sound of the player is trigger when player press `mouse click` to
 Here is the video clip for [Player's Weapon Upgrade Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects-Testing)
 
 
+## **Testing Plan**
+
+
+Player Sound effects such as Walking, Dodging and Weapon Upgrade has been tested in accordance with [Player Sound Effects Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Sound-Effects-Testing-Plan)
 
