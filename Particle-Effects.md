@@ -44,6 +44,16 @@ classDiagram
     ParticleEffect ..|> Disposable
     ParticleComponent o-- ParticleEffect
 ```
+Below is a sequence diagram highlighting the call order of starting and then stoping a particle effect.
+```mermaid
+sequenceDiagram
+    Entity->>+EventHandler: trigger('startEffect', effectName)
+    EventHandler->>+ParticleComponent: startEffect(effectName)
+    ParticleComponent->>+ParticleEffect: start()
+    Entity->>+EventHandler: trigger('stopEffect', effectName)
+    EventHandler->>+ParticleComponent: stopEffect(effectName)
+    ParticleComponent->>+ParticleEffect: reset()
+```
 
 # ParticleEffectsConfig
 This is a simple config class for particle effects. It stores a mapping from effect names to their .effect file-path.
