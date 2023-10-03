@@ -7,8 +7,25 @@ A ParticleComponent has constructor ```ParticleComponent(ParticleEffectsConfig)`
 The following additional functions are defined within ```ParticleComponent```:
 - ```void startEffect(String effectName)```
 - ```void stopEffect(String effectName)```
-These start and stop the effect of name ```effectName``` within the config file. The effect will be centered on the entity.
+
+These functions start and stop the effect of name ```effectName``` within the config file. The effect will be centered on the entity (plus offset specified in the config file). If an effect which is not specified in the config is started or stopped, nothing will happen.
+
+## Example
+
+## Diagrams
+```mermaid
+sequenceDiagram
+    PlayerActions ->>+ StructureToolPicker : interact(position)
+    StructureToolPicker ->>+ PlacementTool: boolean = interact(player, position)
+    PlacementTool ->>+ StructurePlacementService: placeStructureAt(placeableEntity, position)
+    StructurePlacementService ->>+ PlaceableEntity: willPlace()
+    StructurePlacementService ->>+ EntityService: register(placeableEntity)
+    StructurePlacementService ->>+ PlaceableEntity: placed()
+    PlayerActions ->>+ StructurePlacementService: removeStructureAt(position)
+    StructurePlacementService ->>+ PlaceableEntity: willRemove()
+    StructurePlacementService ->>+ EntityService: unregister(placeableEntity)
+    StructurePlacementService ->>+ PlaceableEntity: removed()
+```
 
 # ParticleEffectsConfig
-
-## 
+This is a simple config class, see 
