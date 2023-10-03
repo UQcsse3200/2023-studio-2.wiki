@@ -29,5 +29,27 @@ Below are the currently available effects, based on the chosen resource:
 
 ## Diagram
 ```mermaid
+classDiagram
+    class Entity {
+    }
+    class PlaceableEntity {
+    }
+    class Fissure {
+        + irremovable : Boolean
+        + update()
+    }
+    class TextureRenderComponent
+    class ParticleEffectsConfig
+    class ParticleComponent
+    class FissureComponent {
+        + produces : Resource
+        + getProduces() : Resource
+    }
+    Entity <|-- PlaceableEntity
+    PlaceableEntity <|-- Fissure
+    TextureRenderComponent o-- Fissure
+    ParticleComponent o-- Fissure
+    ParticleEffectsConfig o-- Fissure
+    FissureComponent o-- Fissure
 
 ```
