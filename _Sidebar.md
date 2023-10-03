@@ -39,7 +39,7 @@
 
 ## Map / Game Area
 
-[Level and Entity Configuration Files](Creating-Entities-with-Configuration-Files)
+[Game and Entity Configuration Files](Game-and-Entity-Configuration-Files)
 
 [Loading Game Configuration Files](Loading-Configuration-classes-with-json)
 
