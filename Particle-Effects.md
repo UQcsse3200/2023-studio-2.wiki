@@ -54,4 +54,4 @@ sequenceDiagram
 ```
 
 # ParticleEffectsConfig
-This is a simple config class, see 
+This is a simple config class for particle effects. It stores a mapping from effect names to their .effect file-path.
