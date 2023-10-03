@@ -43,6 +43,8 @@
 
 [Loading Game Configuration Files](Loading-Configuration-classes-with-json)
 
+[Saving and Loading](Saving-and-Loading)
+
 [Terrain Properties](Terrain-Properties)
 
 ## Game Engine
