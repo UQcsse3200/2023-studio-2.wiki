@@ -31,10 +31,10 @@ classDiagram
     class ParticleComponent {
         <<inherits>>
         - components : Array<Component>
-        + void created()
-        + void willCreate()
-        + void removed()
-        + void willRemove()
+        + void create()
+        + void draw()
+        + void startEffect()
+        + void stopEffect()
     }
     class Entity
 
