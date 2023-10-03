@@ -1,2 +1,2 @@
 # Fissure
-```Fissure``` is a subclass of ```PlaceableEntity``` which can
+```Fissure``` is a subclass of ```PlaceableEntity```. It is a special type of PlaceableEntity that cannot be unlocked, but is instead spawned as part of the level initialization (and can be initialized in the config files). It serves 
