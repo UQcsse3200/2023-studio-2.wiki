@@ -19,6 +19,7 @@ This will initialize a new fissure in the level, at the given location.
 
 ## Interaction with StructurePlacementService
 The fissure is an irremovable structure, and as such will block other structures. It does not block movement however, and has no collision.
+As such, it cannot be built on, however the ExtractorTool has a rejection function uniquely designed to allow placement, which calls remove manually on the fissure simultaneously.
 
 ## Effects
 Below are the currently available effects, based on the chosen resource:
