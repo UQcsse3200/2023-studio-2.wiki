@@ -70,3 +70,5 @@ sequenceDiagram
 This is a simple config class for particle effects. It stores a mapping from effect names to their .effect file-path.
 
 .effect files can be generated using the Libgdx Particle Editor. Documentation can be found [here](https://libgdx.com/wiki/tools/2d-particle-editor).
+
+For organisational purposes, it is recommended particle effects are placed in a subdirectory of ```particle-effects``` in the assets directory.
