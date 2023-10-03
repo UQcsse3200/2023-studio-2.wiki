@@ -28,7 +28,7 @@ entity.getComponent(ParticleComponent.class).stopEffect("effectName");
 ## Diagrams
 ```mermaid
 classDiagram
-    class PlaceableEntity {
+    class RenderComponent {
         <<inherits>>
         - components : Array<Component>
         + void created()
@@ -46,24 +46,11 @@ classDiagram
         + void willRemove()
     }
 
-    Entity <|-- PlaceableEntity
+    Entity <|-- ParticleComponent
     PlaceableEntity --o Placeable
     PlaceableEntity --o Component
     Component --o Placeable
     StructurePlacementService --o PlaceableEntity
-```
-```mermaid
-sequenceDiagram
-    PlayerActions ->>+ StructureToolPicker : interact(position)
-    StructureToolPicker ->>+ PlacementTool: boolean = interact(player, position)
-    PlacementTool ->>+ StructurePlacementService: placeStructureAt(placeableEntity, position)
-    StructurePlacementService ->>+ PlaceableEntity: willPlace()
-    StructurePlacementService ->>+ EntityService: register(placeableEntity)
-    StructurePlacementService ->>+ PlaceableEntity: placed()
-    PlayerActions ->>+ StructurePlacementService: removeStructureAt(position)
-    StructurePlacementService ->>+ PlaceableEntity: willRemove()
-    StructurePlacementService ->>+ EntityService: unregister(placeableEntity)
-    StructurePlacementService ->>+ PlaceableEntity: removed()
 ```
 
 # ParticleEffectsConfig
