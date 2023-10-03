@@ -28,29 +28,21 @@ entity.getComponent(ParticleComponent.class).stopEffect("effectName");
 ## Diagrams
 ```mermaid
 classDiagram
+    class RenderComponent {
+    }
+    class ParticleEffect {
+        +dispose()
+    }
     class ParticleComponent {
-        <<inherits>>
-        - effects : Map<String, ParticleEffect>
-        + void create()
-        + void draw()
-        + void startEffect()
-        + void stopEffect()
+        -effects: Map<string, ParticleEffect>
+        +create()
+        +draw()
+        +startEffect()
+        +stopEffect()
     }
-    class Entity
-
-    class Placeable {
-        <<interface>>
-        + void created()
-        + void willCreate()
-        + void removed()
-        + void willRemove()
-    }
-
-    Entity <|-- ParticleComponent
-    PlaceableEntity --o Placeable
-    PlaceableEntity --o Effects
-    Effects --o Placeable
-    StructurePlacementService --o PlaceableEntity
+    RenderComponent <|-- ParticleComponent
+    ParticleEffect ..|> Disposable
+    ParticleComponent o-- ParticleEffect
 ```
 
 # ParticleEffectsConfig
