@@ -9,4 +9,4 @@ To save the game state we make use of the [`SaveableComponent`](Saveable-Compone
 
 # UML Representation
 Here we can see the sequence diagram of saving the game.
-![SequenceSavingLoading](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/4e105d4e-fd05-4e69-bbed-7ba6375e5305)
+![Sequence Saving Loading Diagram](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/9bde6ea0-89fa-4dd1-9cc7-4e5a27f254be)
