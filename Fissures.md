@@ -3,6 +3,19 @@
 
 Fissures are used to control the placement locations of extractors, and determine the resource produced by extractors based on their stored resource.
 
+## Initialization
+A fissure can be added to fissures.json with the following format:
+```json
+    {
+      class: com.csse3200.game.entities.configs.FissureConfig,
+      "resource": "Durasteel",
+      "position": {
+        "x": 46,
+        "y": 34
+      }
+    }
+```
+
 ## Effects
 Below are the currently available effects, based on the chosen resource:
 | Solstite | Nebulite | Durasteel |
