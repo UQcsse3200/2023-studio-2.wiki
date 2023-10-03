@@ -48,8 +48,8 @@ classDiagram
 
     Entity <|-- ParticleComponent
     PlaceableEntity --o Placeable
-    PlaceableEntity --o Component
-    Component --o Placeable
+    PlaceableEntity --o Effects
+    Effects --o Placeable
     StructurePlacementService --o PlaceableEntity
 ```
 
