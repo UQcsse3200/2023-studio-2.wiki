@@ -30,6 +30,17 @@ Dodging sound of the player is trigger when player press `SPACEBAR` to Dodge and
 
 Here is the video clip for [Player's Dodge Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects-Testing)
 
+### **Upgrade Tree Button**
+
+Upgrade Tree is a Button on `Planet` screen plays the sound when player press `mouse click` on it. This button when click will open the weapon upgrade window to upgrade weapons. This is how sound is been triggered for Upgrade Tree button selection in the given code Snippet.
+
+<img width="522" alt="Screenshot 2023-10-03 at 16 16 53" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/6a144b17-c76d-4b23-b29f-25b2c3192721">.
+
+`upgradeTree` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files.
+
+Here is the video clip for [Upgrade Tree Button's Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects-Testing)
+
+
 ### **Player Weapon Upgrade**
 
 Weapon Upgrade sound of the player is trigger when player press `mouse click` to near by button of each weapon picture in `Upgrade tree` and is implemented in `Upgrade Tree`. This is how sound is been triggered for Player's weapon upgrade selection in the given code Snippet.
