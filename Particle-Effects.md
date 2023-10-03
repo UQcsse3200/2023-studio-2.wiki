@@ -30,7 +30,7 @@ entity.getComponent(ParticleComponent.class).stopEffect("effectName");
 classDiagram
     class ParticleComponent {
         <<inherits>>
-        - components : Array<Component>
+        - effects : Map<String, ParticleEffect>
         + void create()
         + void draw()
         + void startEffect()
