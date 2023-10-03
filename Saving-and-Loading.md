@@ -6,3 +6,7 @@ The saving is implemented by having a file directory ("save/") that replicates t
 
 ## Saving game state
 To save the game state we make use of the [`SaveableComponent`](Saveable-Component). This is implemented for all entities and allows an easy implementation of saving where we use the `EntityService` to collate the saved config files and return a single file for the whole game area. The only additional step required is to save the gamestate from the `GameStateObserverService`. This is a simple map that can just be saved to a .json file.
+
+# UML Representation
+Here we can see the sequence diagram of saving the game.
+![SequenceSavingLoading](https://github.com/UQcsse3200/2023-studio-2/assets/32975186/4e105d4e-fd05-4e69-bbed-7ba6375e5305)
