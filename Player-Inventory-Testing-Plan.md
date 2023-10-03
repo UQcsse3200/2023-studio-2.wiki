@@ -136,8 +136,7 @@ _Example: Inventory UI showing weapon buttons_
 ### **2: Interaction and Updates**
 1. Interact with the weapon buttons to change the equipped weapon.
 2. Ensure that the previously white button turns grey, and the selected button turns white.
-3. Check if any tooltip or description (if applicable) displays the right information on hovering over a weapon button.
-4. Equip different weapons in the game (outside of the `InventoryDisplayComponent`), then validate that the UI updates correctly.
+4. Equip different weapons using another method such as keyboard inputs `1`, `2`, or `3`, then validate that the UI updates correctly.
 
 _Example: Interacting with a weapon button_
 
