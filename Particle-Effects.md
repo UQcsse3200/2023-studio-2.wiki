@@ -68,4 +68,5 @@ sequenceDiagram
 
 # ParticleEffectsConfig
 This is a simple config class for particle effects. It stores a mapping from effect names to their .effect file-path.
+
 .effect files can be generated using the Libgdx particle tool. Documentation can be found [here](https://libgdx.com/wiki/tools/2d-particle-editor).
