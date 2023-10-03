@@ -4,7 +4,7 @@
 Fissures are used to control the placement locations of extractors, and determine the resource produced by extractors based on their stored resource.
 
 ## Initialization
-A fissure can be added to fissures.json with the following format:
+A fissure entry can be added to fissures.json with a value like this:
 ```json
     {
       class: com.csse3200.game.entities.configs.FissureConfig,
@@ -15,6 +15,10 @@ A fissure can be added to fissures.json with the following format:
       }
     }
 ```
+This will initialize a new fissure in the level, at the given location.
+
+## Interaction with StructurePlacementService
+The fissure is an irremovable structure, and as such will block other structures. It does not block movement however, and has no collision.
 
 ## Effects
 Below are the currently available effects, based on the chosen resource:
