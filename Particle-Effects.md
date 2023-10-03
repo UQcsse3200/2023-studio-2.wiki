@@ -28,7 +28,7 @@ entity.getComponent(ParticleComponent.class).stopEffect("effectName");
 ## Diagrams
 ```mermaid
 classDiagram
-    class RenderComponent {
+    class ParticleComponent {
         <<inherits>>
         - components : Array<Component>
         + void created()
