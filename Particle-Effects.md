@@ -14,6 +14,32 @@ These functions start and stop the effect of name ```effectName``` within the co
 
 ## Diagrams
 ```mermaid
+classDiagram
+    class PlaceableEntity {
+        <<inherits>>
+        - components : Array<Component>
+        + void created()
+        + void willCreate()
+        + void removed()
+        + void willRemove()
+    }
+    class Entity
+
+    class Placeable {
+        <<interface>>
+        + void created()
+        + void willCreate()
+        + void removed()
+        + void willRemove()
+    }
+
+    Entity <|-- PlaceableEntity
+    PlaceableEntity --o Placeable
+    PlaceableEntity --o Component
+    Component --o Placeable
+    StructurePlacementService --o PlaceableEntity
+```
+```mermaid
 sequenceDiagram
     PlayerActions ->>+ StructureToolPicker : interact(position)
     StructureToolPicker ->>+ PlacementTool: boolean = interact(player, position)
