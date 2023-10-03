@@ -28,6 +28,7 @@ Below are the currently available effects, based on the chosen resource:
 | <img src="https://github.com/UQcsse3200/2023-studio-2/assets/20262666/a8c123dc-8a28-4e7a-bd26-288906280a43" width="200"> | <img src="https://github.com/UQcsse3200/2023-studio-2/assets/20262666/0fce34ad-20cb-4e89-8021-63fd8361109e" width="200"> | <img src="https://github.com/UQcsse3200/2023-studio-2/assets/20262666/db3507be-2fcd-42a6-b98f-87bc5ef139d6" width="200"> |
 
 ## Diagram
+The below UML diagram serves to highlight how the fissure connects components, and so does not contain the properties of other classes (except those relevant).
 ```mermaid
 classDiagram
     class Entity {
