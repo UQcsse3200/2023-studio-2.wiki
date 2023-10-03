@@ -11,13 +11,18 @@ The following additional functions are defined within ```ParticleComponent```:
 These functions start and stop the effect of name ```effectName``` within the config file. The effect will be centered on the entity (plus offset specified in the config file). If an effect which is not specified in the config is started or stopped, nothing will happen.
 
 ## Example
-Below is an example of creating and triggering a ParticleEffect component.
+Below is an example of creating a ParticleEffect component:
 ```java
 var particleEffectsConfig = new ParticleEffectsConfig();
 particleEffectsConfig.effectsMap = new ObjectMap<>();
-particleEffectsConfig.effectsMap.put("effectName", "particle-effects/subdirectory/subdirectory/effectName.effect");
+particleEffectsConfig.effectsMap.put("effectName", "particle-effects/subdirectory/subdirectory/fileName.effect");
 ParticleComponent particleComponent = new ParticleComponent(particleEffectsConfig);
 entity.addComponent(particleComponent)
+```
+Below is an example of triggering a ParticleEffect component:
+```java
+entity.getComponent(ParticleComponent.class).startEffect("effectName");
+entity.getComponent(ParticleComponent.class).stopEffect("effectName");
 ```
 
 ## Diagrams
