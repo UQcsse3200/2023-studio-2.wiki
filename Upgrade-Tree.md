@@ -22,8 +22,7 @@ Upgrade purchases can be made with extracted ship resource `Nebulite` and the co
 
 [Background texture source](https://paperhatlizard.itch.io/cryos-mini-gui)
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/4087ffe5-22c9-4504-a1f5-2e6953fcbad7)
-
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/0e029129-1937-41e8-88be-95992f7ac992)
 
 # How to use it
 * The upgrade tree can be accessed at any time through the `Upgrade Tree` UI button on the screen.
