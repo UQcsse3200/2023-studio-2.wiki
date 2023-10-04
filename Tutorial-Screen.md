@@ -1,8 +1,9 @@
 
 ##  Overview
 
-This task involves implementing an instructor NPC for the tutorial area of the game . The instructor NPC  provides tips, objectives, and guidance to help players learn the game mechanics. This includes implementing dialogue interactions and NPC movement.
+This task involves implementing an instructor NPC for the tutorial area of the game. The instructor NPC  provides tips, objectives, and guidance to help players learn the game mechanics. This includes implementing dialogue interactions and NPC movement.
 
+Please refer to the TutorialDialogue.java class for the dialogue implementation part.
 
 ## Tasks Completed
 
@@ -25,7 +26,9 @@ This task involves implementing an instructor NPC for the tutorial area of the g
 
 
 #### 3. Written Dialogues for Interaction
-- **Description:** Created engaging dialogues for the instructor NPC to deliver to the player during the tutorial. These dialogues  provided helpful tips and guidance.
+- **Description:** Created engaging dialogues for the instructor NPC to deliver to the player during the tutorial. These dialogues provided helpful tips and guidance.
+
+Please refer to the TutorialDialogue.java class for the dialogue implementation part.
 
 ![Screenshot 2023-10-05 at 4 09 05 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/9aef2761-07f3-4eb9-ae7a-c549c6f892e8)
 
