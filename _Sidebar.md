@@ -105,6 +105,8 @@
 
 [Companion](Companion)
 
+[Laboratory](Laboratory)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
