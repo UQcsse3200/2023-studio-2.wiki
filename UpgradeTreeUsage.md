@@ -37,14 +37,14 @@ _Note: you must click on the `Upgrade Tree` UI button to access it_
 
 
 ## Future Implements
-### Sprint 2:
+### For Sprint 3:
 * Line colour changes between locked and unlocked nodes (e.g. green-green for unlocked, red-red for locked).
 * Dynamic materials display - currently it only updates when an item is purchased, or the window is reopened.
 * Update the window background to be more in line with the Game Design UI goals.
 * Upgrade confirmation (e.g. "Would you like to upgrade... Yes/No confirmation"
 * Add Ship/Extractor placement or upgrades to the building tree.
 
-### Sprint 3:
+### For Sprint 4:
 * Add or modify new weapons/buildables
 * Polish positioning of nodes (towards the end of Sprint 3 new items were added without editing width between nodes).
 * General UI polishing.
