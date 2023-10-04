@@ -42,7 +42,6 @@ All proposed changes were implemented, with some minor additions including a red
 * Upgrading your building hammer allows you to place additional structures - simply equip your hammer by pressing `3` and then choose a building to place with the `T` key.
 
 # Upgrades
-_Note: These are as of 22/09/2023_
 1. Melee: Weapons which can be used close range to attack enemies.
 2. Ranged: Can be used to attack enemies from a distance.
 3. Building Hammer: Allows the user to construct many different buildables such as walls, turrets, gates, etc.
