@@ -1,10 +1,10 @@
 # Test Plan for CombatStatsComponent
 
 ## Introduction:
-The `CombatStatsComponent` manages the combat statistics of an entity in the game, such as health, damage, and lives. Given its critical role in combat dynamics, it's imperative to ensure the integrity of this component.
+The `CombatStatsComponent` manages the combat statistics of an entity in the game, such as health, damage, and lives. Given its critical role in combat between the player and enemies, it is required to ensure this component satisfies the following test plan.
 
 ## Objective:
-To validate the behavior and integrity of combat statistics managed by the `CombatStatsComponent`, ensuring:
+To validate the behaviour and integrity of combat statistics managed by the `CombatStatsComponent`, ensuring:
 
 * The correct initialization, retrieval, and setting of combat stats.
 * Proper combat interactions between entities (like hitting).
@@ -118,4 +118,3 @@ To validate the behavior and integrity of combat statistics managed by the `Comb
 2. Try adding another life.
 3. Verify that the "maxLivesAlert" event is triggered.
 
-##
