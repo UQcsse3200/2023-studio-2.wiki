@@ -74,7 +74,7 @@ Therefore, for Sprint 4 as detailed in future directions, spacing nodes without 
 
 ## UML Diagram
 
-_Note: Interactive, pan and zoom with the side buttons:_
+_Note: Interactive, pan and zoom with the buttons located in the bottom right:_
 
 ```mermaid
 classDiagram
