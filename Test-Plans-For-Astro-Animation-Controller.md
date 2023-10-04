@@ -1,4 +1,4 @@
-# Test Plan for AstroAnimationController Class
+
 
 ## Overview
 This wiki page provides documentation for the test plan of the `AstroAnimationController` class. The `AstroAnimationController` is responsible for controlling the animations of an Astro NPC entity in the game. The purpose of these tests is to ensure that the animation controller behaves as expected and handles animations and updates correctly.
