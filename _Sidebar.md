@@ -19,7 +19,7 @@
 
 [Enemies](Enemies'-Features)
 
-[Player Health Display](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Health-Display)
+[Player Heads Up Display (HUD)](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Heads-Up-Display-(HUD))
 
 [Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects)
 
