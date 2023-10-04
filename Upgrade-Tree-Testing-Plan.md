@@ -154,3 +154,7 @@ _Example: Melee Root node removed, multiple children added to ranged tree_
 
 #### **4: Game State and Dynamic Updates**
 1. Ensure the materials dynamically update in accordance with game state resources (Nebulite).
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/442cc3d6-e729-4926-82a1-605aa89ad40b)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/53a670bf-0ca7-4771-9919-f898debc8e5a)
+
