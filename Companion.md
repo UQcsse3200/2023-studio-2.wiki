@@ -35,6 +35,6 @@ https://github.com/UQcsse3200/2023-studio-2/wiki/FollowEntity
 
 Boost effect and keyboard input special effects:
 
-https://github.com/UQcsse3200/2023-studio-2/wiki/Boost-Speed-Feature
+https://github.com/UQcsse3200/2023-studio-2/wiki/Companion-Modes-Feature
 
 
