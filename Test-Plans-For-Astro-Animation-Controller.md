@@ -44,3 +44,10 @@ The `AstroAnimationController` will be initialized with these mock objects for t
 
 ## Conclusion
 This test plan provides a comprehensive approach to testing the `AstroAnimationController` class, ensuring that it functions correctly in managing animations for the Astro NPC entity. By using mock objects and specifying expected behavior, we validate the initialization, animation triggering, and animation updates of the controller. These tests help maintain the reliability and correctness of the Astro NPC animation system in the game.
+
+## Contributors 
+
+- [Aniket Gupta](https://github.com/aniketgupta17)
+
+- [Dev Gupta](https://github.com/DRG31)
+
