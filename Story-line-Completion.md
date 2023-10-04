@@ -7,7 +7,7 @@
 
 This task encompasses two key components. First, it involves finalizing the game's storyline, ensuring all narrative elements are in place to provide a compelling gaming experience. This includes writing and editing dialogues, adjusting pacing, and refining character arcs. Second, it involves communicating with other teams to coordinate the game's flow, aligning various game elements to create a cohesive and immersive player experience.
 
-
+Please refer to DialogBox.java and TitleBox.java classes for this.
 
 ## Milestones
 
