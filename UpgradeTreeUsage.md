@@ -73,5 +73,114 @@ TLDR:
 Therefore, for Sprint 4 as detailed in future directions, spacing nodes without overlap will be a primary goal in polishing the upgrade tree.
 
 ## UML Diagram
-TODO: improve
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/fe5b1dc4-b901-491d-8372-d51fe429e7b9)
+
+_Note: Interactive, pan and zoom with the side buttons:_
+
+```mermaid
+classDiagram
+    class UpgradeDisplay {
+        -WINDOW_WIDTH_SCALE: float
+        -WINDOW_HEIGHT_SCALE: float
+        -SIZE: float
+        -MATERIALS_FORMAT: String
+        -inputOverrideComponent: InputOverrideComponent
+        -upgradeBench: Entity
+        -materialsLabel: Label
+        -weaponConfigs: WeaponConfigs
+        -player: Entity
+        -skin: Skin
+        -structureTools: ToolsConfig
+        -structurePicker: StructureToolPicker
+        -trees: List<UpgradeNode>
+        -shapeRenderer: ShapeRenderer
+        -nodeYSpacing: float
+        -nodeXSpacing: float
+        +createUpgradeDisplay(): UpgradeDisplay
+        -buildTrees(): void
+        -createTitleTable(): Table
+        -createUpgradeButtons(): Group
+        -createAndPositionNodes(UpgradeNode, float, float, Group, int): void
+        -drawBoxBackground(UpgradeNode): void
+        -drawLines(UpgradeNode): void
+        -setupWindowDimensions(): void
+        -createTextureRegionDrawable(String, float): TextureRegionDrawable
+        -createExitButton(): Table
+        -createMaterialsLabel(): Table
+        -createTooltipLabel(Table, String, String): void
+        -createTooltip(UpgradeNode): Tooltip<Table>
+        -createWeaponTooltip(Table, UpgradeNode): void
+        -createToolTooltip(Table, UpgradeNode): void
+        -createWeaponButtons(UpgradeNode, float, float): ImageButton
+        -createCostButtons(UpgradeNode, ImageButton): TextButton
+        -lockItem(UpgradeNode, UpgradeTree, ImageButton): Image
+        -equipItem(UpgradeNode): ChangeListener
+        -unlockWeapon(UpgradeNode, UpgradeTree, ImageButton, Image, TextButton): ChangeListener
+        -handleWeaponUnlocking(UpgradeNode, UpgradeTree, ImageButton, Image, TextButton): void
+        -exitUpgradeTree(): void
+        +remove(): boolean
+        +drawBackground(Batch, float, float, float): void
+    }
+    UpgradeDisplay --|> Window
+
+    InputOverrideComponent
+    Entity
+    Label
+    WeaponConfigs
+    Skin
+    ToolsConfig
+    StructureToolPicker
+
+    class UpgradeNode {
+        +getChildren(): List<UpgradeNode>
+        +getX(): float
+        +getY(): float
+        +getDepth(): int
+        +getWeaponType(): WeaponType
+        +getConfig(): Object
+        +getName(): String
+        +getNodeCost(): int
+        +getParent(): UpgradeNode
+    }
+    ShapeRenderer
+    ServiceLocator
+    Table
+    Tooltip
+    TextButton
+    ImageButton
+    Image
+    Batch
+    class UpgradeTree {
+        +subtractMaterials(int): void
+        +isWeaponUnlocked(String): boolean
+        +getMaterials(): int
+        +unlockWeapon(String): void
+    }
+    WeaponConfig
+    ToolConfig
+    class InventoryComponent {
+        +getEquippedWeapons(): ArrayList<WeaponType>
+        +replaceSlotWithWeapon(SlotType, WeaponType): void
+    }
+    
+    UpgradeDisplay --> InputOverrideComponent
+    UpgradeDisplay --> Entity
+    UpgradeDisplay --> Label
+    UpgradeDisplay --> WeaponConfigs
+    UpgradeDisplay --> Skin
+    UpgradeDisplay --> ToolsConfig
+    UpgradeDisplay --> StructureToolPicker
+    UpgradeDisplay --> UpgradeNode
+    UpgradeDisplay --> ShapeRenderer
+    UpgradeDisplay --> ServiceLocator
+    UpgradeDisplay --> Table
+    UpgradeDisplay --> Tooltip
+    UpgradeDisplay --> TextButton
+    UpgradeDisplay --> ImageButton
+    UpgradeDisplay --> Image
+    UpgradeDisplay --> Batch
+    UpgradeDisplay --> UpgradeTree
+    UpgradeDisplay --> WeaponConfig
+    UpgradeDisplay --> ToolConfig
+    UpgradeDisplay --> InventoryComponent
+
+```
