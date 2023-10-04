@@ -31,7 +31,7 @@ Possible bugs and limitations of the pathfinder:
 -- possible solution: apply an update function to the pathfinder class which will update the list of "RED" grids when a new entity is placed on the map
 
 Testing
-The test plan for the `PathFinder` class is written [here](link)
+The test plan for the `PathFinder` class is written [here](https://github.com/UQcsse3200/2023-studio-2/wiki/Pathfinding-Test-Plan)
  
 
 
