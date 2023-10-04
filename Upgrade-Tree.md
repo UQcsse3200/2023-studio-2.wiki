@@ -34,9 +34,9 @@ Upgrade purchases can be made with extracted ship resource `Nebulite` and the co
 
 # Upgrades
 _Note: These are as of 22/09/2023_
-1. Melee: `Katana -> Wrench / Bees`
-2. Ranged: `Boomerang -> Slingshot -> Bazooka`
-3. Building Hammer: `Wooden hammer -> Stone hammer -> Steel hammer`
+1. Melee: Weapons which can be used close range to attack enemies.
+2. Ranged: Can be used to attack enemies from a distance.
+3. Building Hammer: Allows the user to construct many different buildables such as walls, turrets, gates, etc.
 
 # Code Specifics
 Code usage can be visited at the [Upgrade Tree Usage Wiki page](https://github.com/UQcsse3200/2023-studio-2/wiki/UpgradeTreeUsage)
