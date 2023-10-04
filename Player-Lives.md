@@ -30,3 +30,7 @@ Player lives has been tested in relation to the death screen, and therefore the 
 
 Further, the [Powerup Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Powerups-Testing-Plan) has also been updated to include testing for the "extra life" powerup. 
 
+# Class interaction / UML Diagrams
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140563158/6f38f50e-5675-4dca-b478-91b26157179a)
+_To enlarge: Right click -> Open image in new tab_
+
