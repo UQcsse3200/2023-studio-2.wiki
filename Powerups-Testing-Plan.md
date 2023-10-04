@@ -1,5 +1,5 @@
 # Introduction:
-Powerups play a large role in the game dynamics and must be tested thoroughly, therefore `PowerupFactory` and `PowerupComponent` have been tested in accordance with the following testing plan:
+Powerups play a significant role in the game dynamics and must be tested thoroughly; therefore, `PowerupFactory` and `PowerupComponent` have been tested in accordance with the following testing plan:
 
 # Test Plan for PowerupFactory
 
@@ -7,7 +7,7 @@ Powerups play a large role in the game dynamics and must be tested thoroughly, t
 To validate the correct creation and behaviour of powerup entities by the PowerupFactory ensuring:
 
 * Powerup entities are successfully created and are not null.
-* Powerup entities created have the expected type, whether it's a health boost, speed boost or extra life.
+* Powerup entities created have the expected type, whether a health boost, speed boost or extra life.
 ## Methodology:
 ### Setup (BeforeEach):
 
@@ -42,7 +42,43 @@ To validate the correct creation and behaviour of powerup entities by the Poweru
 * Check that the created powerup entity is not null.
 * Validate that the powerup entity type is EXTRA_LIFE.
 
-### Test Case 4: createHealthPowerupConfigTest
+### Test Case 4: testCreateDoubleCrossPowerup
+**Objective: To verify the creation of a double cross powerup entity.**
+
+**Steps:**
+* Use PowerupFactory to create a double cross powerup entity.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is DOUBLE_CROSS.
+
+### Test Case 5: testCreateDoubleDamagePowerup
+**Objective: To verify the creation of a double damage powerup entity.**
+
+**Steps:**
+* Use PowerupFactory to create a double damage powerup entity.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is DOUBLE_DAMAGE.
+
+### Test Case 6: testCreateSnapPowerup
+**Objective: To verify the creation of a snap powerup entity.**
+
+**Steps:**
+* Use PowerupFactory to create a snap powerup entity.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is SNAP.
+
+### Test Case 7: testCreateTempImmunityPowerup
+**Objective: To verify the creation of an immunity powerup entity.**
+
+**Steps:**
+* Use PowerupFactory to create an immunity powerup entity.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is TEMP_IMMUNITY.
+
+### Test Case 8: createHealthPowerupConfigTest
 **Objective: To verify the creation of a health powerup config.**
 
 **Steps:**
@@ -53,7 +89,7 @@ To validate the correct creation and behaviour of powerup entities by the Poweru
 * Check that the created powerup entity is not null.
 * Validate that the powerup entity type is HEALTH_BOOST.
 
-### Test Case 5: createSpeedPowerupConfigTest
+### Test Case 9: createSpeedPowerupConfigTest
 **Objective: To verify the creation of a speed powerup config.**
 
 **Steps:**
@@ -64,7 +100,7 @@ To validate the correct creation and behaviour of powerup entities by the Poweru
 * Check that the created powerup entity is not null.
 * Validate that the powerup entity type is SPEED_BOOST.
 
-### Test Case 6: createExtraLifePowerupConfigTest
+### Test Case 10: createExtraLifePowerupConfigTest
 **Objective: To verify the creation of a health powerup config.**
 
 **Steps:**
@@ -74,6 +110,50 @@ To validate the correct creation and behaviour of powerup entities by the Poweru
 * Extract the PowerupType from the created powerup entity.
 * Check that the created powerup entity is not null.
 * Validate that the powerup entity type is EXTRA_LIFE.
+
+### Test Case 11: createDoubleCrossPowerupConfigTest
+**Objective: To verify the creation of the double cross powerup config.**
+
+**Steps:**
+* Use PowerupConfig to create a double cross powerup config.
+* Check that the created powerup config is not null.
+* Use PowerupFactory to create a powerup entity based on the double cross powerup config.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is DOUBLE_CROSS.
+
+### Test Case 12: createDoubleDamagePowerupConfigTest
+**Objective: To verify the creation of a double damage powerup config.**
+
+**Steps:**
+* Use PowerupConfig to create a double damage powerup config.
+* Check that the created powerup config is not null.
+* Use PowerupFactory to create a powerup entity based on the double damage powerup config.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is DOUBLE_DAMAGE.
+
+### Test Case 13: createSnapPowerupConfigTest
+**Objective: To verify the creation of a Snap powerup config.**
+
+**Steps:**
+* Use PowerupConfig to create a Snap powerup config.
+* Check that the created powerup config is not null.
+* Use PowerupFactory to create a powerup entity based on the Snap powerup config.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is SNAP.
+
+### Test Case 14: createTempImmunityPowerupConfigTest
+**Objective: To verify the creation of an immunity powerup config.**
+
+**Steps:**
+* Use PowerupConfig to create an immunity powerup config.
+* Check that the created powerup config is not null.
+* Use PowerupFactory to create a powerup entity based on the immunity powerup config.
+* Extract the PowerupType from the created powerup entity.
+* Check that the created powerup entity is not null.
+* Validate that the powerup entity type is TEMP_IMMUNITY.
 
 **Assumptions:**
 * The ServiceLocator class works correctly and has been previously tested.
@@ -91,7 +171,7 @@ The test class relies on external resources such as images (images/healthpowerup
 
 ## Objective:
 
-To validate the correct behaviour of various power-up effects in the `PowerupComponent` class ensuring:
+To validate the correct behaviour of various power-up effects in the `PowerupComponent` class, ensuring:
 - The health power-up effectively sets an entity's health to full.
 - The speed power-up properly sets an entity's speed.
 - The extra life power-up properly increases the player's lives by 1, unless the player lives is 4.
@@ -117,7 +197,7 @@ To validate the correct behaviour of various power-up effects in the `PowerupCom
 1. Mock necessary components and services.
 2. Create a speed power-up component.
 3. Apply the speed effect on a mock player entity.
-4. Ensure that the player's speed is set to (5, 5).
+4. Ensure the player's speed is set to (5, 5).
 
 ### **Test Case 3: testExtraLife**
 
