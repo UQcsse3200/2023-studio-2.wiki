@@ -24,10 +24,9 @@ The Controls Screen has a clean and informative user interface:
 
 <img width="839" alt="Controls" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/3adc284b-5607-4bee-8590-f5ac50ee5626">
 
-## UML Diagrams
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140365701/b1516ce3-cd0e-4eb6-a5b7-4c5602a21d83)
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140365701/7be792d2-2552-41b2-bc38-9920748d0459)
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140365701/9602e7bf-d086-4daa-a127-bb3d4f45c31c)
+## UML Diagram
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/104201585/7b8a84f3-af60-425a-9744-1b2dca6dc919)
+
 
 
 
