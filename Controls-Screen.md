@@ -24,16 +24,14 @@ The Controls Screen has a clean and informative user interface:
 
 <img width="839" alt="Controls" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/3adc284b-5607-4bee-8590-f5ac50ee5626">
 
-## UML Diagram
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/104201585/7b8a84f3-af60-425a-9744-1b2dca6dc919)
-
-
-
-
 
 - **Control Instructions**: The center of the screen displays instructions for the game controls. These instructions help players understand how to navigate and interact within the game.
 
 - **Exit Button**: Located at the bottom  of the screen, the "Exit" button allows players to return to the settings  menu when clicked.
+
+## UML Diagram
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/104201585/7b8a84f3-af60-425a-9744-1b2dca6dc919)
+
 
 ## Game Controls
 
