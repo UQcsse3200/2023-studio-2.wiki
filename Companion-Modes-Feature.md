@@ -28,21 +28,20 @@ The `CompanionActions` class constructor initializes the companion's action comp
 
 # Methods
 
-### `public void setCompanionMode(String mode)`
-
-Set the companion mode to one of three available modes: Normal, Defense, or Attack.
+`setCompanionMode(String mode)`
+- Set the companion mode to one of three available modes: Normal, Defense, or Attack.
 
 - `mode` (String): The mode to set the companion to (Normal, Defense, or Attack).
 
-### `public void CompanionSwitchMode()`
+`CompanionSwitchMode()`
 
 Toggle between the available companion modes in a cycle: Normal -> Defense -> Attack -> Normal. This method allows the player to switch between modes during gameplay.
 
-### `public boolean isCompanionBeingMoved()`
+`isCompanionBeingMoved()`
 
 Check if the companion is currently being moved. Returns `true` if the companion is being moved and `false` otherwise.
 
-### `public void updateSpeed()`
+`updateSpeed()`
 
 Update the companion's speed and movement direction based on player input. This method ensures the companion follows the player and adjusts its speed as needed.
 
