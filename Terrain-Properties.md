@@ -85,5 +85,18 @@ As you can see in the image below, the UML diagram features different branches s
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140547865/66b29ec0-4d78-470a-bd0e-121f9980d4c6)
 
+# Sliding
+When walking over an ice tile, the player won't come to a complete stop when they stop moving. Instead, they will slide for a short time. Like with the `speedMult` property, ice tiles have a `sliding` property, which when the player stops moving (handled by `stopWalking()` in `PlayerActions.java`), whether the player is on a tile with the `sliding` property is checked. If they are, when `updateSpeed()` is called, instead of setting the player's velocity to 0, it is instead scaled to 95% of it's current value, until the magnitude of the velocity is less than 0.01.
 
-
+```java
+if(sliding) {
+    velocity.scl(0.95f);
+    if(velocity.isZero(0.01f)){
+        sliding = false;
+    }
+}
+else {
+    Vector2 impulse = desiredVelocity.sub(velocity).scl(body.getMass());
+    body.applyLinearImpulse(impulse, body.getWorldCenter(), true);
+}
+```
