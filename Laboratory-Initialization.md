@@ -1,3 +1,6 @@
 # Overview
 [Laboratory](https://github.com/UQcsse3200/2023-studio-2/issues/175) create a Laboratory for the player and companion to access and spawn different powerups to assist the player.
+
+# Design
+Laboratory asset was selected to fits the overall [Game Design](https://github.com/UQcsse3200/2023-studio-2/wiki/Game-Design-Document-%E2%80%90-Studio-2-Escaping-Earth) objective.
 ![laboratory](https://github.com/UQcsse3200/2023-studio-2/assets/140630788/318a8d54-4e48-4a35-81bb-c2d211ae3b86)
