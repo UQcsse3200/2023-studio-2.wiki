@@ -48,7 +48,7 @@ _Note: These are as of 22/09/2023_
 3. Building Hammer: Allows the user to construct many different buildables such as walls, turrets, gates, etc.
 
 # Code Specifics
-Changes to plan, code usage, and the UML diagram can be viewed at the [Upgrade Tree Usage Wiki page](https://github.com/UQcsse3200/2023-studio-2/wiki/UpgradeTreeUsage)
+**Changes to plan**, **code usage**, and the **UML diagram** can be viewed at the [Upgrade Tree Usage Wiki page](https://github.com/UQcsse3200/2023-studio-2/wiki/UpgradeTreeUsage)
 
 # Testing Plan
 The detailed testing plan is located on the [Upgrade Tree Testing Plan wiki page](https://github.com/UQcsse3200/2023-studio-2/wiki/Upgrade-Tree-Testing-Plan)
