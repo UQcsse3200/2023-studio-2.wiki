@@ -44,6 +44,13 @@ _Note: you must click on the `Upgrade Tree` UI button to access it_
 * Upgrade confirmation (e.g. "Would you like to upgrade... Yes/No confirmation"
 * Add Ship/Extractor placement or upgrades to the building tree.
 
+### Sprint 3:
+* Add or modify new weapons/buildables
+* Polish positioning of nodes (towards the end of Sprint 3 new items were added without editing width between nodes).
+* General UI polishing.
+* Upgrade Tree access button polishing (currently just uses a standard button and Game Design skin).
+* Make distinction between trees clearer, potentially by just adding labels "Melee", "Ranged", and "Buildables" above the root nodes.
+
 # Changes to plan
 ## Drawing the Upgrade Tree
 - During the early stages of design, the upgrade tree was created by manually positioning images within a `Group` on the screen, with a fixed window background containing the outline of each node. As it became very tedious to position nodes while creating, modifying, and removing nodes, a new data structure was implemented to automatically draw and space nodes on the upgrade tree window.
