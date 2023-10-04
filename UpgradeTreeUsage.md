@@ -36,7 +36,7 @@ _Note: you must click on the `Upgrade Tree` UI button to access it_
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/a8bb38a1-b5ff-497b-90f3-dccc53e3f90f)
 
 
-## Future Implements
+## Future Directions
 ### For Sprint 3:
 * Line colour changes between locked and unlocked nodes (e.g. green-green for unlocked, red-red for locked).
 * Dynamic materials display - currently it only updates when an item is purchased, or the window is reopened.
@@ -65,7 +65,12 @@ TLDR:
 * **Code readability:** Less clutter (all you need to modify is the buildTrees function).
 
 ## Tree Access
-- Initially, the Upgrade Tree was accessed through an Upgrade Bench on the map by interacting with the `F` key. However, to cater to UX design principles such as ease of use, this access was changed to a UI button which allows the player to upgrade weapons/buildables at any time. 
+- Initially, the Upgrade Tree was accessed through an Upgrade Bench on the map by interacting with the `F` key. However, to cater to UX design principles such as ease of use, this access was changed to a UI button which allows the player to upgrade weapons/buildables at any time.
+
+## Tree Size
+- Initially, there were only a few weapons and a building hammer added to the tree, however, it was discussed with another team that it may be a good addition if buildables were purchased directly from the tree, rather than by upgrading a hammer to indirectly unlock more buildables. Although this makes the tree more visually appealing and increases gameplay depth, it causes an increase in tree nodes. This would not have been an issue if the total amount of nodes on the upgrade tree were static, however many new weapons and buildables were implemented in Sprint 3. Consequently, it became increasingly harder to space nodes without overlap.
+
+Therefore, for Sprint 4 as detailed in future directions, spacing nodes without overlap will be a primary goal in polishing the upgrade tree.
 
 ## UML Diagram
 TODO: improve
