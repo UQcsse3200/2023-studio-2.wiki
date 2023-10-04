@@ -8,7 +8,8 @@
 
 ## How to add or remove nodes
 Within the `UpgradeDisplay` class is the `buildTrees` function which can be easily modified to change the upgrade tree:
-1. **Define a desired weapon config and root node(s):** 
+
+1. **Define a desired weapon or tool config and root node(s):** 
 
 _(weapon configs can be found in `config/weapons.json`)_
 ```java
