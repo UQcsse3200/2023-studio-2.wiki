@@ -33,13 +33,20 @@ The current planet is displayed in the top left of the screen. The UI includes t
 
 The health bar is the top element of the player stats section of the HUD. It is a green bar (green is intuitively indicative of health) which resizes depending on the health of the player. To the right, the numerical value of player health is displayed.
 
+Each time the player's health changes, the bar width and health label change accordingly.
+
+
 **Dodge Bar**
 
 The dodge bar is a blue bar which indicates the availability of the dodge move. When available, the bar is full, and a "Ready!" label is displayed. When unavailable, the bar displays a "refilling" animation, and there is not "Ready!" label.
 
+Each time the player dodges, the bar width and dodge label change accordingly.
+
+
 **Player Lives**
 
 Simply, the number of player lives is displayed as the number of hearts.
+
 
 **Current Weapon Ammunition**
 
