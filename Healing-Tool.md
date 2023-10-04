@@ -7,10 +7,8 @@ The Healing Tool is a component of the game that allows players to interact with
 - [Overview](#overview)
 - [Code Structure](#code-structure)
 - [Usage](#usage)
-- [UML Diagram](#uml-diagram)
 - [Purpose](#purpose)
 - [Testing](#testing)
-- [Future Work](#future-work)
 
 ## Overview
 
