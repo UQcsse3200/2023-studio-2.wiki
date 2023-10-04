@@ -35,3 +35,5 @@ Spawn Laboratory:
         }
     }
 ```
+#UML
+![chatuml-diagram](https://github.com/UQcsse3200/2023-studio-2/assets/140630788/26032ad9-a881-4926-a97e-bd74dcc3f201)
