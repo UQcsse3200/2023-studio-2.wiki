@@ -7,22 +7,31 @@ Upgrade purchases can be made with extracted ship resource `Nebulite` and the co
 ## Sprint 2
 **Initial concept design:**
 
+Initially, lines between nodes were placed in a horizontal/vertical manner, with lines able to connect two sides of the upgrade tree together.
+
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/f9324579-68d8-4a45-b122-40c2dcb000f6)
 
 **Final Implementation** _(with some example nodes)_:
+
+To modularise weapons/buildables, three main trees were constructed to allow respective weapon/tool types to be placed under their corresponding node (i.e. melee in the melee tree, buildables in the buildables tree. This allows for a more consistent design pattern and extension for future weapons and tools. The building hammer can be upgraded to a stronger hammer - which allows the user to build stronger gates, walls, or turrets.
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/bf7943ae-3aae-4cda-a761-ceb37823c5d5)
 
 ## Sprint 3
 **Initial concept design**
 
+To provide more depth of gameplay to the user, proposed changes include coloured status lines between nodes, an equipped weapon highlight, and tooltips which allow the user to hover over a weapon/buildable and easily view its associated stats.
+
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/a5668551-52b9-4d51-bb37-4eaebcf0af0e)
 
 **Final Implementation**:
 
+All proposed changes were implemented, with some minor additions including a redesigned background and title, and the materials label displaying the required resource to purchase items within the tree. Additional buildables and weapons were also implemented, including a new swarm missile, grenade, 'bluemerang' and explosive buildables. 
+
 [Background texture source](https://paperhatlizard.itch.io/cryos-mini-gui)
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/0e029129-1937-41e8-88be-95992f7ac992)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/51cd83c2-0e5a-49b7-8af4-45865e609b53)
+
 
 # How to use it
 * The upgrade tree can be accessed at any time through the `Upgrade Tree` UI button on the screen.
