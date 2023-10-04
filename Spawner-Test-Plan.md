@@ -1,5 +1,5 @@
 # Introduction:
-Spawner Component was created to have a real-time spawner that spawns desired enemies in waves. The `SpawnerComponent` was tested in accordance with the following testing plan:
+The `SpawnerComponent` class manages the spawning of enemy waves in a game. It tracks the timing and configuration of waves, handles the spawning of various enemy types based on the configuration, and updates the spawning state over time. It extends a generic game component (`Component`) and utilizes a `GameTime` service for time tracking. The class features methods like `update`, `shouldSpawnNewWave`, `shouldSpawnEnemy`, and `handleEnemySpawn` to control the spawning logic, and it allows for the configuration of different wave compositions through the `SpawnerConfig` parameter. The `SpawnerComponent` was tested in accordance with the following testing plan:
 
 # Test Plan for SpawnerComponent
 
