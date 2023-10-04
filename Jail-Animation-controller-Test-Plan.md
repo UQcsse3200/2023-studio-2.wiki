@@ -1,4 +1,4 @@
-# Wiki Page for JailAnimationController Class
+
 
 ## Overview
 This wiki page provides documentation for the `JailAnimationController` class, an essential component responsible for managing animations for a jail entity in the game. This page includes details about the class, its responsibilities, and associated unit tests to ensure its correct functionality.
