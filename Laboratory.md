@@ -7,3 +7,15 @@
 laboratory Initialisation:
 
 https://github.com/UQcsse3200/2023-studio-2/wiki/Laboratory-Initialization
+
+*Link 2:*
+
+labwindow Initialisation:
+
+https://github.com/UQcsse3200/2023-studio-2/wiki/LabWindow-Initialization
+
+*Link 3:*
+
+Powerup Spawn:
+
+https://github.com/UQcsse3200/2023-studio-2/wiki/Powerup-spawn
