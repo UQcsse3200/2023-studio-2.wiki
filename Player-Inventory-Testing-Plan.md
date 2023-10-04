@@ -29,17 +29,7 @@ To validate the correct behaviour of the inventory after pressing down number ke
 2. Simulate activation of different weapon slots using `setEquipped`.
 3. Ensure that the correct slot has been activated.
 
-### **Test Case 3: testCycleEquipped**
-
-**Objective:** To validate cycling through weapon slots.
-
-**Steps:**
-1. Create an InventroyComponent named inventory.
-2. Set the active slot to 3 using `setEquipped`.
-3. Simulate cycling through weapon slots using `cycleEquipped`.
-4. Ensure that the correct slot has been activated.
-
-### **Test Case 4: testGetEquippedType**
+### **Test Case 3: testGetEquippedType**
 
 **Objective:** To validate cycling through weapon slots.
 
@@ -49,7 +39,7 @@ To validate the correct behaviour of the inventory after pressing down number ke
 3. Simulate getting the type of active weapon using `getEquippedType`.
 4. Ensure that the correct weapon type has been returned.
 
-### **Test Case 5: testGetEquippedType**
+### **Test Case 4: testGetEquippedType**
 
 **Objective:** To validate the weapon type returned for the active weapons slot.
 
