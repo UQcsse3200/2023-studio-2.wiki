@@ -27,13 +27,12 @@ This task involves implementing an instructor NPC for the tutorial area of the g
 #### 3. Written Dialogues for Interaction
 - **Description:** Created engaging dialogues for the instructor NPC to deliver to the player during the tutorial. These dialogues  provided helpful tips and guidance.
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/ffbaa589-1238-486f-978d-a43488b23ba0)
-
+![Screenshot 2023-10-05 at 4 09 05 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/9aef2761-07f3-4eb9-ae7a-c549c6f892e8)
 
 #### 4. Hook Up Dialogue System
 - **Description:** Integrated the dialogue system with the instructor NPC to ensure that dialogues are triggered at the right moments during gameplay.
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/7e95ba5e-730c-420d-a95c-2e47e7978888)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/ffbaa589-1238-486f-978d-a43488b23ba0)
 
 
 ## Conclusion 
