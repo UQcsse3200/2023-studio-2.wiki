@@ -26,7 +26,7 @@ To provide more depth of gameplay to the user, proposed changes include coloured
 
 **Final Implementation**:
 
-All proposed changes were implemented, with some minor additions including a redesigned background and title, and the materials label displaying the required resource to purchase items within the tree. Additional buildables and weapons were also implemented, including a new swarm missile, grenade, 'bluemerang' and explosive buildables. 
+All proposed changes were implemented, with some minor additions including a redesigned background and title, and the materials label displaying the required resource to purchase items within the tree. Additional buildables and weapons were also implemented, including a new swarm missile, grenade, 'bluemerang' and explosive buildables. The overall design was carefully chosen to be in line with the Game Design Document.
 
 [Background texture source](https://paperhatlizard.itch.io/cryos-mini-gui)
 
