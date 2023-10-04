@@ -2,7 +2,7 @@
 
 ## Introduction:
 The `CombatStatsComponent` manages the combat statistics of an entity in the game, such as health, damage, and lives. Given its critical role in combat between the player and enemies, it is required to ensure this component satisfies the following test plan. 
-The following tests were created with a generic entity in mind to ensure the tests are easily extendable for future use.
+The following tests were created with a **generic entity** in mind to ensure the tests are **easily extendable for future use**.
 
 ## Objective:
 To validate the behaviour and integrity of combat statistics managed by the `CombatStatsComponent`, ensuring:
