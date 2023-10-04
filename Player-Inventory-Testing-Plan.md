@@ -114,7 +114,7 @@ _Example: Inventory UI showing weapon buttons_
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/d39cb39b-1b7e-4450-a8fc-078774ab88c8)
 
 ### **2: Interaction and Updates**
-1. Interact with the weapon buttons to change the equipped weapon.
+1. Interact (`MOUSE1`) with the weapon buttons to change the equipped weapon.
 2. Ensure that the previously white button turns grey, and the selected button turns white.
 4. Equip different weapons using another method such as keyboard inputs `1`, `2`, or `3`, then validate that the UI updates correctly.
 
