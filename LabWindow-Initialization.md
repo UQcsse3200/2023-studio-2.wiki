@@ -4,25 +4,41 @@ The `LabWindow` class represents a window that can be added to a stage to pop up
 
 ## Constructors
 
-### `public LabWindow(Texture background)`
+`LabWindow(Texture background)`
 
 - Creates a new instance of `LabWindow` with the specified background texture.
 - The window is centered on the stage with 80% width and 65% height of the stage.
 - It sets up buttons and actions for various in-game potions and an exit button.
 - Overrides normal user input to handle interactions within the Laboratory.
 
+
 ## Methods
 
-### `public static LabWindow MakeNewLaboratory()`
+`LabWindow MakeNewLaboratory()`
 
 - Creates and returns a new instance of `LabWindow` with a laboratory-themed background.
 - This method is used to initialize a laboratory window.
 
-### `private void failLaboratory()`
+#Example 
+```java
+public static LabWindow MakeNewLaboratory() {
+        Texture background = new Texture("images/companion/lab.png");
+        background.setWrap(Texture.TextureWrap.ClampToEdge, Texture.TextureWrap.ClampToEdge);
+        return new LabWindow(background);
+    }
+```
+
+`failLaboratory()`
 
 - Call this method to exit the Laboratory window.
+#Example 
+```java
+private void failLaboratory() {
+        remove();
+    }
+```
 
-### `public boolean remove()`
+`remove()`
 
 - Overrides the `remove` method to stop overriding user input when exiting the Laboratory.
 
@@ -54,3 +70,4 @@ To create a new Laboratory window:
 ```java
 LabWindow laboratoryWindow = LabWindow.MakeNewLaboratory();
 stage.addActor(laboratoryWindow);
+```
