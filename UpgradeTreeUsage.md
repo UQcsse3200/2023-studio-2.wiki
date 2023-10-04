@@ -53,7 +53,7 @@ TLDR:
 * **Flexibility:** Easy to add, remove and modify nodes without affecting other nodes.
 * **Scalability:** The tree can be easily expanded to add more weapons/buildables if implemented.
 * **Progression Visualisation:** The user is provided with a clear visual of how progression works for weapon/buildables.
-* **Code readability:** Less clutter (all you need is the buildTrees function).
+* **Code readability:** Less clutter (all you need to modify is the buildTrees function).
 
 ## Tree Access
 - Initially, the Upgrade Tree was accessed through an Upgrade Bench on the map by interacting with the `F` key. However, to cater to UX design principles such as ease of use, this access was changed to a UI button which allows the player to upgrade weapons/buildables at any time. 
