@@ -83,7 +83,7 @@ The `GameAreaConfig` class is used to store all static textures, sounds and map 
 _Note that the if using the `mapConfigLoader.loadMapDirectory` method the `areaEntityConfig` does not have to be in the same file._
 
 ## The `AreaEntityConfig` class
-The `AreaEntityConfig` class is used to store all enemies that exist in a game area. This class contains a hashmap from a `String` to a `List<Object>`. The key for this map is the `getSimpleName()` of the objects configuration class - i.e. "PlayerConfig", "ShipConfig", "ExtractorConfig", etc. For more information about creating entities got to [[Creating and adding a new entity |Creating-Entities-with-Configuration-Files#Creating-and-adding-a-new-Entity]]. An example AreaEntityConfig .json file would look like:
+The `AreaEntityConfig` class is used to store all enemies that exist in a game area. This class contains a hashmap from a `String` to a `List<Object>`. The key for this map is the `getSimpleName()` of the objects configuration class - i.e. "PlayerConfig", "ShipConfig", "ExtractorConfig", etc. For more information about creating entities got to [[Creating and adding a new entity |#Creating-and-adding-a-new-Entity]]. An example AreaEntityConfig .json file would look like:
 ```json
 {
   "ShipConfig": [
