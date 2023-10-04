@@ -8,6 +8,6 @@ test 1: test if the nodes correctly mirror the "red" tiles (tiles that have an o
 
 test 2: test if the update function correctly updates the tiles
 
-test 3: simulate a straight forward task (no obstacle in the way)
+test 3: simulate a straight forward route (no obstacle in the way)
 
-test 4: simulate a straight forward task (with obstacle in the way)
+test 4: simulate a route with an obstacle in the way
