@@ -19,6 +19,10 @@
 
 [Enemies](Enemies'-Features)
 
+[Companion](Companion)
+
+[Laboratory](Laboratory)
+
 [Player Heads Up Display (HUD)](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Heads-Up-Display-(HUD))
 
 [Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects)
@@ -102,10 +106,6 @@
 [Concurrency & Threading](Concurrency-&-Threading)
 
 [Settings](Settings)
-
-[Companion](Companion)
-
-[Laboratory](Laboratory)
 
 ## Troubleshooting
 
