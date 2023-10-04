@@ -25,3 +25,13 @@ Example:
                 .addComponent(new HitboxComponent().setLayer(PhysicsLayer.LABORATORY))
                 .addComponent(new CombatStatsComponent(4, 0, 0, false));
 ```
+Spawn Laboratory:
+```java
+ private void spawnLaboratory(){
+        LaboratoryConfig laboratoryConfig = mapConfig.areaEntityConfig.getEntity(LaboratoryConfig.class);
+        if (laboratoryConfig !=null){
+            Entity newLaboratory = LaboratoryFactory.createLaboratory();
+            spawnEntityAt(newLaboratory, laboratoryConfig.position, true,false);
+        }
+    }
+```
