@@ -4,14 +4,18 @@ The Companion Modes feature enhances gameplay by allowing the in-game companion 
 Players can switch between companion modes during gameplay to suit different situations or strategies. Typically, the mode switch is activated by pressing a designated button, offering real-time flexibility.
 
 # Companion Modes
+Normal Mode
+
 In Normal Mode, the companion primarily follows the player character.
 This mode is suitable for exploration and general gameplay.
 The companion provides no additional offensive or defensive capabilities.
+
 Attack Mode
 
 Attack Mode equips the companion with offensive abilities.
 In this mode, the companion throws potions as weapons, targeting enemies.
 The companion's actions contribute to attacking and defeating foes effectively.
+
 Defense Mode
 
 In Defense Mode, the companion's focus shifts to defense and protection.
