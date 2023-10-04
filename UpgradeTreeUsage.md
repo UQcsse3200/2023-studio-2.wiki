@@ -37,6 +37,7 @@ _Note: you must click on the `Upgrade Tree` UI button to access it_
 
 
 ## Future Implements
+### Sprint 2:
 * Line colour changes between locked and unlocked nodes (e.g. green-green for unlocked, red-red for locked).
 * Dynamic materials display - currently it only updates when an item is purchased, or the window is reopened.
 * Update the window background to be more in line with the Game Design UI goals.
