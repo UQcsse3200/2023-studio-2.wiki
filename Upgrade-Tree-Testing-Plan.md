@@ -108,7 +108,9 @@ To validate the displaying of the Upgrade Tree window is correct, including:
 ## **Methodology:**
 As the test class heavily depends on visuals, it is difficult to ensure from unit tests alone - therefore various visual tests were conducted.
 
-### **Visual Testing**
+## **Visual Testing**
+
+### Sprint 2: 
 
 #### **1: Basic Tests**
 1. Are node sprites, lines, and backgrounds drawn?
@@ -134,10 +136,21 @@ _Example: Melee Root node removed, multiple children added to ranged tree_
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/651ad7eb-5cc0-4676-b185-fe1c64de8ce5)
 
-### **Visual Testing**
-- Ensure lines are correctly coloured between locked/unlocked nodes.
-- Ensure correct equipped-item numbers and border is displayed correctly.
-- Ensure hovering mouse displays the weapon stats tooltip.
-- Ensure aspect ratio is maintained for windowed and fullscreen modes so that it is consistent with bug fixes in sprint 2.
-- Ensure the materials dynamically updates in accordance with game state resources (Nebulite).
-- Ensure correct implementation of buidables menu upgrades with respect to hammer level.
+### Sprint 3:
+
+#### **1: Setup**
+1. Ensure all tests from Sprint 2 pass.
+
+#### **2: Node Interaction and Display**
+1. Ensure lines are correctly coloured between locked/unlocked nodes.
+2. Ensure correct equipped-item numbers and border is displayed correctly.
+3. Ensure hovering mouse displays the weapon stats tooltip.
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/7b3c46dc-ab62-4953-9245-219fe6d9b1d5)
+
+
+#### **3: Window and Aspect Ratio**
+1. Ensure aspect ratio is maintained for windowed and fullscreen modes so that it is consistent with bug fixes in sprint 2.
+
+#### **4: Game State and Dynamic Updates**
+1. Ensure the materials dynamically update in accordance with game state resources (Nebulite).
