@@ -18,6 +18,8 @@ Players and developers now have clear insights into how this feature enhances th
 
 ## Code Implementation
 
+Please refer to the InitialSequence package for this, especially InitialScreenDisplay.java class
+
 ### `addUIElements` Function
 
 The addUIElements function is responsible for setting up and displaying the initial story sequence on the screen. This function orchestrates the visual elements, such as the background, animated planet, story text, and the "Continue" button.
