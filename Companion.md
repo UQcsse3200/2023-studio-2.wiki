@@ -33,7 +33,7 @@ https://github.com/UQcsse3200/2023-studio-2/wiki/FollowEntity
 
 *Link 6:*
 
-Boost effect and keyboard input special effects:
+Companion Modes feature:
 
 https://github.com/UQcsse3200/2023-studio-2/wiki/Companion-Modes-Feature
 
