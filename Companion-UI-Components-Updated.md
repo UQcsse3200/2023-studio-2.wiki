@@ -6,6 +6,9 @@ Java class called CompanionStatsDisplay.java is responsible for showing the comp
 
 The CompanionStatsDisplay class extends UIComponent and is used for managing the UI elements related to companion statistics. It has several instance variables and methods for updating and displaying companion health. Handling alerts will be done in a new class, CompanionInGameAlerts.
 
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/78782542/e8859c35-4f0a-41c4-8d9c-e83b96ac259f)
+
+
 ## 1. Instance Variables:
 ### Table container:
 A UI layout element used for organising all the relevant UI components. Bundles them all together into one section
