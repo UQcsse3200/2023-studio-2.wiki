@@ -39,6 +39,10 @@ Appearance: The Astro NPC is visually represented with sprite animations provide
 
 Behaviour: The Astro NPC exhibits basic AI behaviour, such as  following the player character using Follow Component through Intractable Component , and initiating dialogues when interacted with.
 
+### UML Diagram
+<img width="593" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/1a5bf9cc-8988-48da-8efb-03b8c8819760">
+
+
 ### Astronaut NPC
 Appearance: The Astronaut NPC's appearance is represented by sprite animations made by the Story Team , and these animations are managed by the AstronautAnimationController component.
 
