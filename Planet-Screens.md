@@ -43,22 +43,12 @@ Once a planet screen has been created the given planet name is then used to gene
 
 Each planet can support multiple game areas but at a minimum must have a `main_area` that acts as the initial entry point into the planet. The `areaNames` correspond to the area directories as part of the level configs. This is outlined further [here](Loading-Configuration-classes-with-json#level-files) which outlines loading configuration files and what everything represents.    
 
-An example of a planet (level) with two game areas, being the `main_area` and a secondary, additional `caves`.
-
-```json
-{
-  "areaNames": [
-    "main_area",
-    "caves",
-  ],
-}
-```
 **Note:** Each Planet must have a `main_area` game area to act as the first initial screen unless explicitly changed.   
 
 There are multiple under-the-hood helper methods that streamline this process even further to generate the corresponding directories for config files and 
 handling save loads, therefore only requiring the config file to specify the specific names of the areas.
 
-## Adding a new planet example
+## Multiple Game Areas and Planets Example
 
 The setup of a new planet and its corresponding game areas is quite simple merely requiring the `generateGameAreas()` lookup method to be extended to insert additional planets into the chain using the helper generation method.
 
@@ -66,27 +56,37 @@ Below is an example of two new planets with the name `"Mars"` and `"Jupiter"` wh
         
 **Note:** Mars and Jupiter config files do not exist and are simply examples of usage.   
 
-```java 
-private void generateGameAreas() {
-    if ("Earth".equals(name)) {
-        this.nextPlanetName = "Mars"; // Name of new planet to link to, and where in chain.
-        generateGameArea("primary", "levels/earth/main-area"); // Use helper method to create areas
-    } else if ("Mars".equals(name)) {
-        this.nextPlanetName = "Jupiter";
-        generateGameArea("primary", "levels/mars/main-area");
-        generateGameArea("cave", "levels/mars/cave-area");
-    } else if ("Jupiter".equals(name)) {
-        this.nextPlanetName = "Default"; // Make sure to link back into chain somewhere
-        generateGameArea("primary", "levels/jupiter/main-area");
-        generateGameArea("mountain-1", "levels/jupiter/mountain1-area");
-        generateGameArea("mountain-2", "levels/jupiter/mountain2-area");
-    } else {
-        // Default
-        this.nextPlanetName = "Earth";
-        generateGameArea("primary", "levels/earth/main-area");
-    }
+`levels/earth/level.json`
+```json
+{
+  "areaNames": [
+    "main_area"
+  ],
+  "nextPlanet": "mars"
+}
+
+`levels/mars/level.json`
+```json
+{
+  "areaNames": [
+    "main_area"
+    "caves"
+  ],
+  "nextPlanet": "jupiter"
 }
 ```
+
+`levels/jupiter/level.json`
+```json
+{
+  "areaNames": [
+    "main_area",
+    "mountain_1",
+    "mountain_2"
+  ]
+}
+```
+
 
 ## Changing displayed game area
 The switching of the current displayed GameArea is a simple feat merely requiring a method call to the new areas name on the PlanetScreen. This name is the name given in the `level.json` config file and can be used anywhere that has access to the `GdxGame`.
