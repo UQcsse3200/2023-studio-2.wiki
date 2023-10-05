@@ -1,24 +1,32 @@
-# Overview
-Player Weapons allow the player to deal damage at a range (Both ranged and melee weapons are implemented as projectiles). This is a small range for melee weapons or a longer range for ranged weapons. 
-There are currently 6 weapons implemented in the game, 3 melee and 3 ranged. The player starts with 1 of each type. Weapons can be swapped between using tab and used with mouse 1 (left click).
-Additionally the currently equipped weapon can be visually seen next to the player.
+# Overview:
+Player Weapons allow the player to deal damage, the player uses weapons be pressing mouse 1 (left click) in any direction of the player. 
 
 # Implementation
-Player weapons are made possible through the Player weapon component (`Player.WeaponComponent`) which is added to the player and responds to weapon attacks triggered by the player with intern creates a weapon attack. Weapons are implemented as entities produced by the `AttackFactory` which are then spawned using the entity placement service.
+## Config implementation:
+Weapons are configured through a config file which holds:
+ - appearance file paths such as holding sprite and animation atlas and animation type
+ - movement variables such as weapon speed and number of projectile
+ - usage variables such as ammo consumption and cooldown
 
-The weapon entity is controlled by a `WeaponControllerComponent` this contains the logic for how each type of weapons moves. Weapons are initially spawned at the origin of the players location, additionally weapons have a direction component which is the relative mouse direction to the player at the time of attack, this direction is used for weapon movement.
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/133844906/35b33bc1-b032-49e9-b6b8-97a4f2036cb7)
+## Movement implementation:
+Weapons are implemented as entities and generated using an associated config values along with a specified weapon controller component. `WeaponControllerComponenent` is an abstract class that implements common function shared between all weapons such as base variables, a create function, an update loop, an add animations function and a despawn function.
+Along with this are six abstract functions that control the weapon. Three are called to initiate the weapons: rotation, position, animation. And another three are called every tick to update the weapons: rotation, position and animation.
 
-Some weapons also make use of weapon target component allowing for targeting capabilities, this allows for melee weapons to track the player, meaning if the user swings a sword the sword with move with the player. This also allows for homing with the missile launch that tracks the players mouse.
+Concrete weapon controllers inherit the base class and override these methods to implement weapon specific behavior.
+Additionally child classes can implement additional variables to control the weapons movement, this can be to implement features such as gradually rotation or acceleration, or a player tracker variable to have the weapon follow the players movement.
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/133844906/8f4aad5d-c119-40af-9b83-9737793705f3)
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/133844906/e187dd41-c6c4-4a77-83fe-df2adc725136)
+## Other Components Functionality:
+Along with the control component each weapon makes use of  combat stats component to deal damage and a sound component to play sounds defined in the config file (currently no sounds implemented).
 
-Weapon entities also make use a `HitboxComponent`, `TouchAttackComponent` and `CombatStatsComponent` to make use of the games inbuilt collision detection to deal damage.
+If a weapon specific component is required this is to be added in the create function of the controller component to prevent the attack factory having any weapon specific code except the definition of the controller component.
 
-# Future Direction
-- There are still minior issues with weapons interaction with enemies that need to be addressed
-- Some weapon animations are not the cleanest and could be improved through making more sprite sheets
-- There are still only a limited number of weapons in the game and this could be increased
+## Usage implementation:
+Each time the player attacks an array of Entity integer pairs are generated from the attack factory, each entity is a weapon and each pair is a time delay for the attack to be spawned. This allows for sequence attacks to be made such as a swarm of missiles that fires multiple missiles over a few seconds all in one attack.
+Each attack is given a sequence number, this allows for sequence attacks to have well defined behavior.
 
+Weapon ammo is implemented in the players inventory component which holds a max ammo, current ammo and a cooldown for each slot. With ammo usage for an attack being defined in a config file. The player is unable to use an attack if it would make their ammo negative or if their cool down has not fully reset for the current swap. A cool down for a slot is only decreases if the player has that current slot equipped.
 
+Weapons in the Game:
+There are currently 3 melee weapons. For the most part these weapons travel 90degrees offset to the attack direction to form a swing arc and make use of a swing animation. Except for the bee sting weapon which is 8 swords is a burst sequence.
+
+There are currently 6 Ranged weapons, two boomerangs with travel at an initial 45 degree offset to the click direction before wrapping back around to the player. A sling shot which is straight line stone shooter. A grenade which travels in an arc and explode which it reaches the end of its arc. A homing missile which tracks the players cursor and explodes upon impact or when its duration runs out. And a swarm missile launcher which launches a swarm of missiles roughly in the direction of the player click, these missiles also accelerate.
