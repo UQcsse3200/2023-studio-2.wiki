@@ -190,6 +190,67 @@ The run task takes in a target entity, run distance and priority as parameters. 
 AT death enemy entity drop a random power potion
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/8fa3407f-19f5-49aa-a826-eb187dfee554
 
+# Sprint 3
+## Final boss Guardian 
+
+
+<table style="width:100%"align="center" >
+  <tr>
+    <th>Variance 1</th>
+    <th>Variance 2</th>
+    <th>Variance 3</th>
+  </tr>
+  <tr>
+    <td><img width="220" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/e253d4f2-c2f4-4317-9ffc-247876e299a7"></td>
+    <td><img width="220" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/2edf62e5-7ef9-485f-9d1d-a60c2e44dace"></td>
+    <td><img width="220" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/a6df0037-4061-48cb-b581-d31331444aca"></td>
+  </tr>
+</table>
+
+
+## Melee (Chain)
+<p align="center">
+<img align="center" width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/138a5af8-62c3-4e52-9598-defb6de01fc2">
+</p>
+
+## Enemy New Features
+
+### Bosses
+
+#### Spray task:
+This task replaces the current chase task where enemy fire bullets that split and spray in multiple directs making it challenging to dodge compare to the original single firing mode 
+<p align="center">
+<img align="center" width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/bd83d547-8701-40f8-be79-675ef0003559">
+</p>
+
+https://github.com/UQcsse3200/2023-studio-2/assets/138426092/20c02012-f308-4b1d-a397-7f79d5f63595
+
+#### God task:
+This task involves firing bullets in a sequential manner with incrementing angles to create a spiraling effect. 
+
+<p align="center">
+<img align="center" width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/d608db3e-a910-4dd0-ab3a-b2b3b0d6af16">
+</p>
+
+
+https://github.com/UQcsse3200/2023-studio-2/assets/138426092/3e9779fd-cd69-41c3-8a73-794cf759d453
+
+## Summoner 
+This feature allows an enemy to sumons multiple enemies. It ill keep spawning more enemies unless itself is killed by the player. 
+<p align="center">
+<img align="center" width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/e4882c46-e27b-4346-b3ae-82df326a133b">
+</p>
+
+https://github.com/UQcsse3200/2023-studio-2/assets/138426092/24228470-bbe9-4494-8140-015b0ef39ba7
+
+
+
+
+
+
+
+
+
 
 
 
