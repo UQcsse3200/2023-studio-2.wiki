@@ -6,3 +6,12 @@
 4. There is a small knockback effect when the ship and an asteroid collide
 5. There are no Game Over scenario yet for debugging purposes, the label on the top left will simply show current health and additional text
 once health goes below or equal to 0
+
+
+#Components for collision
+
+##SpaceCollideDamageComponent
+* Added to Asteroid Entities with Hitbox Component
+* Detect Hitbox with the specified physicsLayer, ideally the Ship entity with ShipActions component
+* Once collision with target Hitbox detected, obtain Ship Entity and triggers onCollisionStart to process collision actions
+* Calls ShipActions class's hit() to update health of Ship and apply a knockback by linearImpulses to the Ship entity
