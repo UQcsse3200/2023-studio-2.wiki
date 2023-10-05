@@ -9,9 +9,9 @@ once health goes below or equal to 0
 6. All space obstacle minigame entity creation moved to MinigameObjectFactory from ObstacleFactory in entities/factories.
 
 
-##Components for collision
+## Components for collision
 
-##SpaceCollideDamageComponent
+## SpaceCollideDamageComponent
 * Added to Asteroid Entities with Hitbox Component
 * Detect Hitbox with the specified physicsLayer, ideally the Ship entity with ShipActions component
 * Once collision with target Hitbox detected, obtain Ship Entity and triggers onCollisionStart to process collision actions
