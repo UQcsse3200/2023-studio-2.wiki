@@ -20,3 +20,9 @@ Death Potion effects:
 
 https://github.com/UQcsse3200/2023-studio-2/wiki/Death-Potion
 
+*Link 3:*
+
+Merging Potions and Powerups:
+
+https://github.com/UQcsse3200/2023-studio-2/wiki/Merge-Powerups
+
