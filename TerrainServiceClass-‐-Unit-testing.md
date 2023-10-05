@@ -56,6 +56,4 @@ The expected result of running the `TerrainServiceTest` class is that the `Scree
 
 The `TerrainServiceTest` class is an essential part of your game development process, ensuring that the `TerrainService` accurately translates user input into game world coordinates. By mocking the `TerrainComponent` and setting up test cases, you can verify the correctness of this critical functionality, contributing to a more reliable and robust game.
 
-For more information on the `TerrainService` class and its usage, please refer to the source code and JavaDoc documentation.
 
-**Note:** Ensure that you have met all prerequisites before running the tests, and keep this documentation up to date as the code evolves.
