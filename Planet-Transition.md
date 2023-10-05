@@ -11,26 +11,37 @@ In planetary transitioning, there are 2 major ways of causing this. Using a pre-
 ## Space Map:
 The space map is an interactive screen that displays all the planets in the game and their progression path in a clear and visually appealing way. This is the most visually appealing way to trigger a planet transition due to giving the full package of visual map, loading transitionary visuals, and triggering minigames the user must complete in their spaceship.     
 
-To do this is very simple just requiring the transitioning to this map screen as outlined below.
-```java
-GdxGame game = new GdxGame();
-game.setScreen(NAVIGATION_SCREEN);
-```
+There are two ways to do this, either using the `PlanetTravel`, or manually transitioning to the appropriate screen.
 
-## Call Minigame Transition:
-If you do not want the map to display and instead just go directly into transitionary screens and minigame you can cause a planetary transition into the next area as outlined below:
-
+### PlanetTravel
+This method uses the PlanetTravel class to handle the transitioning calls and is the preferred method.
 ```java
 GdxGame game = new GdxGame();
 PlanetTravel travel = new PlanetTravel(game);
 travel.beginFullTravel();
 ```
 
+### Screen Call
+To do this is very simple just requiring the transitioning to this map screen as outlined below.
+```java
+GdxGame game = new GdxGame();
+game.setScreen(NAVIGATION_SCREEN);
+```
+
 ## Instant Planetary Travelling:
+This method instantly travels to the next planet in the sequence, appropriately updating the game states and cleanup.
 ```java
 GdxGame game = new GdxGame();
 PlanetTravel travel = new PlanetTravel(game);
 travel.beginInstantTravel();
+```
+
+## Returning to the current planet
+This method simply returns to the current planet the player was just on and loads its state back in from the save file, just like they never left.
+```java
+GdxGame game = new GdxGame();
+PlanetTravel travel = new PlanetTravel(game);
+travel.returnToCurrent();
 ```
 
 ## Return Button:
@@ -52,7 +63,9 @@ Below is example code that simply creates a UI entity with these two components 
 ```
 
 # Manual Planet Transition.
-Other than using the pre-existing methods, you can also forcefully cause a planetary transition manually by getting the screens and updating the game state yourself. These steps are outlined below for a full planetary transition. (Further information of the GameState aspect of transitioning is further below or [here](Planet-Transition#planet-state-storage)).
+Other than using the pre-existing methods, you can also forcefully cause a planetary transition manually by getting the screens and updating the game state yourself. These steps are outlined below for a full planetary transition. (Further information of the GameState aspect of transitioning is further below or [here](Planet-Transition#planet-state-storage)).    
+
+The instance of requiring to call this is quite rare and should only occur if you want to explicitly break the gameplay travel chain for a reason, otherwise `PlanetTravel` should be used. A full suite of examples are provided for full functionality, such as transitioning back to a previous planet but this is already covered by the `PlanetTravel` and that should be used instead.
 
 ## Full planetary transitioning.
 Most accesses of the PlanetScreen will be due to a need to return from the currently displayed screen back to a planet for the player to interact with. As such outlined below are the two key transitions that can be manually triggered to return to the current planet the player was just on or to go to the next planet the player can access.
@@ -61,7 +74,8 @@ Most accesses of the PlanetScreen will be due to a need to return from the curre
 Most commonly a transition back to the current planet the player was using will occur be it from a cut-away screen or minigame. Below is the procedure to return to this current planet and continue gameplay.
 ```java
 GdxGame game = new GdxGame(); 
-PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
+String currentPlanetName = (String) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
+PlanetScreen currentPlanet = PlanetScreen(game, currentPlanetName);
 game.setScreen(currentPlanet); // Return back to planet
 ```
 
@@ -69,7 +83,8 @@ game.setScreen(currentPlanet); // Return back to planet
 The other primary planetary transition is to advance to the next planet/level in the game.
 ```java
 GdxGame game = new GdxGame();
-PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
+String currentPlanetName = (String) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
+PlanetScreen currentPlanet = PlanetScreen(game, currentPlanetName);
 PlanetScreen nextPlanet = currentPlanet.getNextPlanet(); // Generate next planet in chain
 ServiceLocator.getGameStateObserverService().trigger("updatePlanet", "currentPlanet", nextPlanet); // Save new planet in state
 currentPlanet.clear(); // Cause a disposal of old planets data
@@ -77,7 +92,7 @@ game.setScreen(nextPlanet); // Display new planet
 ```
 
 # Planet State Storage
-As outlined [here](Planet-Screens#planet-disposal-and-preservation), PlanetScreens are intended to be stored inside the `GameState` to ensure all areas of the code have access to the current planet level the player is accessing, even if they are inside another screen at that moment to play a minigame or view a map.
+The GameState is simply designed to store the name of the planet the player is currently one as well as the next in the sequence, as such this name should then be used to create the appropriate `PlanetScreen`, and if a save file exists, it will be loaded in and the game will continue from the state.
 
 ## Storing the current planet:
 The current planet the player is to be stored inside the `GameState` to be easily accessed across all screens. As such it is important to ensure the current planet stored is correct and up to date.
@@ -86,11 +101,13 @@ The current planet the player is to be stored inside the `GameState` to be easil
 ServiceLocator.registerGameStateObserver(new GameStateObserver());
 GdxGame game = new GdxGame();
 PlanetScreen currentPlanet = new PlanetScreen(game, "Earth");
-ServiceLocator.getGameStateObserverService().trigger("updatePlanet", "currentPlanet", currentPlanet); //Update current planet in GameState
+String currentPlanetName = currentPlanet.name;
+ServiceLocator.getGameStateObserverService().trigger("updatePlanet", "currentPlanet", currentPlanetName); //Update current planet in GameState
 ```
 
 ## Retrieving the current planet:
 In most instances, the current planet will already be appropriately updated in the `GameState` and it can be accessed whenever required to return back to the planet screen.
 ```java
-PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
+String currentPlanetName = (String) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
+PlanetScreen currentPlanet = PlanetScreen(game, currentPlanetName);
 ```
