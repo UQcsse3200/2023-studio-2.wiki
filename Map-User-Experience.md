@@ -14,7 +14,7 @@ As you can see by added layering to the tree and allowing the player to move beh
 
 
 ## Portal Experience
-![p 1](https://github.com/UQcsse3200/2023-studio-2/assets/140146232/f02f3f89-eb5a-45de-8726-d24fbd7ac453)
+![p 2](https://github.com/UQcsse3200/2023-studio-2/assets/140146232/df3b39a0-9780-4fe6-9c75-014fcd38400a)
 This portal which teleports the player to a different region of the map allows the player to understand that this is a sci-fi take on Earth, and makes the game much more interesting.
 
 # Map 2
