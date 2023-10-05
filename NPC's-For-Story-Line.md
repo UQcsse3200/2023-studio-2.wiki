@@ -48,12 +48,13 @@ Appearance: The Astronaut NPC's appearance is represented by sprite animations m
 
 ![astronaut_npc](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/d164f379-1092-4eac-b4d5-3cd774f288c0)
 
+Behavior: Similar to the Astro NPC, the Astronaut NPC also exhibits AI behavior. It can wander, interact with the player, and trigger dialogues.
+
 ### UML Diagram
 
 <img width="721" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/19f84e7a-ef00-4eb3-af55-d1c6580a0f4d">
 
 
-Behavior: Similar to the Astro NPC, the Astronaut NPC also exhibits AI behavior. It can wander, interact with the player, and trigger dialogues.
 
 ### Jail NPC Entity
 
@@ -63,6 +64,11 @@ Appearance: The Jail NPC is visually represented with animations, particularly t
 
 
 Behavior: The Jail NPC can be interacted with by the player. When approached and interacted with, it initiates dialogues that reveal aspects of the storyline and potential quests.
+
+### UML Diagram
+
+<img width="643" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/43266bca-e65b-47f4-ae31-434052f059cd">
+
 
 ## Code Implementation
 The NPC's are  created using the provided code in the create method for all the NPC. The code initializes the NPC's components, animations, physics, and interactions.
