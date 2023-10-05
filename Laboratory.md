@@ -14,3 +14,9 @@ labwindow Initialisation:
 
 https://github.com/UQcsse3200/2023-studio-2/wiki/LabWindow-Initialization
 
+*Link 3:*
+
+Death Potion effects:
+
+https://github.com/UQcsse3200/2023-studio-2/wiki/Death-Potion-Effects
+
