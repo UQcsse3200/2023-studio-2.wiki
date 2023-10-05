@@ -11,6 +11,10 @@ The **CompanionWeaponComponent** is the main class responsible for managing comp
 
 **CurrentWeapon:** A reference to the currently equipped weapon.
 
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/78782542/36670356-8b0f-4ebe-b3fc-db83fda1db4d)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/78782542/71107ead-9da5-42a5-b788-ba7a2fafdd1b)
+
+
 ### Usage 
 
 1. Create an instance of **CompanionWeaponComponent**.
@@ -21,6 +25,7 @@ Here's an example of how to use the component:
 
 **CompanionWeaponComponent weaponComponent = new CompanionWeaponComponent();**
 **weaponComponent.create();**
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/78782542/1ae6eea7-64e7-491b-994d-9a908d1ab839)
 
 ### Methods 
 1.create()
