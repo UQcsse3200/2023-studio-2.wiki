@@ -6,7 +6,7 @@ It plays the role of a surface (like the boundary of our game) that allows the b
 
 ## Design of the Slider
  
-<img width="300" alt="CameraBasic" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/cf8ca092-67fd-4241-99a4-5ba93c15685d">
+<img width="150" alt="CameraBasic" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/cf8ca092-67fd-4241-99a4-5ba93c15685d">
 
 ## Key Bindings for the Slider
 
