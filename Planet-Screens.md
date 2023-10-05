@@ -64,6 +64,7 @@ Below is an example of two new planets with the name `"Mars"` and `"Jupiter"` wh
   ],
   "nextPlanet": "mars"
 }
+```
 
 `levels/mars/level.json`
 ```json
