@@ -19,3 +19,17 @@ Merge Potions and Powerups to reduce Code duplication and accomodate it all in L
     public PowerupConfig death_potion = new PowerupConfig();
 }
 ```
+## **Example - Spawning Powerups**
+```java
+private void spawnPowerups() {
+    GridPoint2 minPos = new GridPoint2(0, 0);
+    GridPoint2 maxPos = terrain.getMapBounds(0).sub(2, 2);
+    GridPoint2 deathPosition = RandomUtils.random(minPos, maxPos);
+
+    // Create a health and speed powerup
+    Entity deathPotion = PowerupFactory.createDeathPotion();
+
+    // Spawn the created powerups at the two random locations
+    spawnEntityAt(deathPotion, deathPosition, true, false);
+  }
+```
