@@ -1,1 +1,1 @@
-TEMP
+TEMP - Mention this wasn't completed due and will be finished next sprint. But layout is there.
