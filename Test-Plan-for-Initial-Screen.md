@@ -26,6 +26,9 @@ The tests will be conducted in a headless environment using a mock application i
 1. Call the `verifyAssetLoaded` method with known loaded and unloaded assets.
 2. Verify that the method correctly identifies loaded assets and prints appropriate messages.
 
+
+<img width="459" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/858d6950-4b8d-4506-88e0-d253e3f60b97">
+
 ## Mock Objects
 - `Application` (Mock): Used to simulate application behavior.
 - `GdxGame` (Mock): Represents the game instance.
@@ -37,3 +40,7 @@ Before running the test cases, the necessary mock objects will be created and co
 
 ## Conclusion
 This test plan ensures that the `InitialScreen` class, responsible for asset loading and screen rendering behaves as intended. This ensures that the screen is correctly set up for use in the game by simulating various scenarios and verifying asset loading.
+
+## Contributors 
+
+- [Jival](https://github.com/JivalX)
