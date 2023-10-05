@@ -18,7 +18,7 @@ This documentation outlines the types of enemies present in different map levels
 ## Level 1: Earth
 | Name      | Type & behaviour   | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
 |-----------|--------------------|----------------------------|--------|-------------|-------|-------------|----------------|
-| RoboMan   | MeleePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/55ed9fbc-2ed4-4693-b8b8-1294b5e865c7)  | 20  | 5          | 0.8  | TBA     | N/A            |
+| RoboMan   | MeleePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/c7f4d8f4-365b-4929-809f-e812cd4b0593)  | 20  | 5          | 0.8  | TBA     | N/A            |
 
 
 
@@ -33,14 +33,13 @@ This documentation outlines the types of enemies present in different map levels
 | Name      | Enemy Type         | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
 |-----------|--------------------|----------------------------|--------|-------------|-------|-------------|----------------|
 | Chain    | MeleePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/9bd421d4-f7d7-4ec7-9bcc-8c8060446ee0) | TBA  | TBA          | TBA   | TBA     | N/A            |
-| Bull| MeleeDTE           |![image](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/226aa5b2-b267-495c-8422-15743e46fc96) | TBA   | TBA          | TBA   | TBA     | N/A            |
+| RoboMan   | MeleePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/c7f4d8f4-365b-4929-809f-e812cd4b0593)  | 20  | 5          | 0.8  | TBA     | N/A            |
 | Knight| BossMelee               |![NightBorne_attack](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/b80e1cda-e33a-4a76-8020-09a61269c5de)     | TBA| TBA          | TBA   | TBA     | TBA     |
 
 ## Level 4: Fire
 | Name      | Enemy Type         | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
 |-----------|--------------------|----------------------------|--------|-------------|-------|-------------|----------------|
-| RoboMan| MeleePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/55ed9fbc-2ed4-4693-b8b8-1294b5e865c7) | TBA  | TBA          | TBA   | TBA     | N/A            |
-| Bull| MeleeDTE           |![image](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/226aa5b2-b267-495c-8422-15743e46fc96) | TBA   | TBA          | TBA   | TBA     | N/A            |
+| RoboMan   | MeleePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/c7f4d8f4-365b-4929-809f-e812cd4b0593)     | 20  | 5          | 0.8  | TBA     | N/A            |
 | Necromancer| RangePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/26807fb9-2733-4dcd-919d-6a2ed890932a)     | TBA   | TBA          | TBA   | TBA     | N/A            |
 | Knight| BossMelee               |![NightBorne_attack](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/b80e1cda-e33a-4a76-8020-09a61269c5de)     | TBA| TBA          | TBA   | TBA     | TBA     |
 | Guardian      | BossRange| ![mage_guardian_blue](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/44221b24-3898-4ee8-93ae-078dcea8c1fa)   | TBA  | TBA          | TBA   | TBA     | TBA     |
