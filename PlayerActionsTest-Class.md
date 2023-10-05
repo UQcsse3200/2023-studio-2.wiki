@@ -53,7 +53,8 @@ The `testStopWalking` method tests the `stopWalking` method of the `PlayerAction
 3. Defining a walk direction vector and calling the `walk` method.
 4. Verifying that the player is no longer moving by checking the `isMoving` method.
 
-##UML
+## UML
+
 <img width="291" alt="Screenshot 2023-10-05 at 2 23 17 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/101665084/47775331-613f-4b55-af11-8a6d03e2da3e">
 
 
