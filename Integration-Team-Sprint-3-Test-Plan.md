@@ -47,3 +47,31 @@ To test the `startEffect` method, mockito verifications were used to verify that
 To test the `stopEffect` method, mockito verifications were used to verify that the sound mapping to the given effectName were successfully stopped.
 
 # ExplosiveComponent
+To test the `ExplosiveComponent`, mockito verifications were used. This required the use of the white-box testing methodology since it requires intricate knowledge of how the class interacts with other classes. Since there is no public state stored in the ExplosiveComponent, not assertion testing has been performed. The `chainExplode` method could not be tested since it used the `postRunnable` method to trigger the explosion. The following methods had test cases created for them.
+## create
+For this test case, mockito was used to verify that the expected events where registered with the entity with the expected number of parameters for their methods. The events that are expected to be added are `explode`, and `chainExplode`.
+## explode
+To test the `ExplodeComponent` mockito verifications were used to ensure that a new entity was placed at the expected location when the explode event is triggered on the components entity.
+
+There were also two additional test cases to test the damage and the chain functionalities respectively. To test the damage functionality, mockito verifications were used to ensure that entities with the CombatStatsComponent which are in the range of the explosive are correctly damaged.
+
+To test the chain functionality, mockito verifications were used to ensure that explosives within the specified range have the chainExplode event triggered.
+
+# ExplosiveBarrelTool
+To test this class, assertion testing was used. Since the class only overrides one method, only `createStructure` was tested. The remaining methods defined in the parent class are tested in other test files.
+## createStructure
+Two test cases were created for this method. One creates a structure with no cost and the second creates a structure with a cost. `assertNotNull` is used to ensure that a structure was successfully returned.
+
+# LandmineTool
+To test this class, assertion testing was used. Since the class only overrides one method, only `createStructure` was tested. The remaining methods defined in the parent class are tested in other test files.
+## createStructure
+Two test cases were created for this method. One creates a structure with no cost and the second creates a structure with a cost. `assertNotNull` is used to ensure that a structure was successfully returned.
+
+# ProximityTriggerComponent
+To test this component, mockito verifications were used to test its integration with other classes. This is due to the fact that no public state is accessible for the class. As such, white-box testing was used since it was necessary to understand how the class interacted with other classes. Test cases were created for the `update` function. The test cases utilise mockito verifications to ensure the triggerFunction is triggered or not triggered depending on the entities returned from the EntityService. The following test cases were implemented:
+- trigger function is called with one flag entity in range.
+- trigger function is not called with one flag entity out of range.
+- trigger function is called when the flag entity is equal to the range.
+- trigger function is called when there is a single entity in range and the rest are out of range.
+- trigger function is called only once when there are multiple flag entities in range.
+- trigger function is never called with multiple flag entities out of range.
