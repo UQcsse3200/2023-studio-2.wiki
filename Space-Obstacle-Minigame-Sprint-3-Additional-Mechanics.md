@@ -1,3 +1,4 @@
+# Description
 1. Implemented Fuel, where each press of a movement button will reduce fuel by 1.
 2. Once Fuel runs out, the press of a button will not accelerate the ship. 
 3. Implemented Health, where the ship will lose health by 1 for each collision with an asteroid
