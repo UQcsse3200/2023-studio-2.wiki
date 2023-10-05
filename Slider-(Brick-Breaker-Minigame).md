@@ -1,8 +1,8 @@
 # Description
 
-The Slider in the BrickBreaker Mini-game plays an important role as **the ball** is required to touch this particular entity to bounce back, preventing **the ball** from leaving the game area I.e. the game will end as soon as the ball will go beyond the Slider.
+The Slider in the BrickBreaker Mini-game plays an important role as **the ball** is required to touch this particular entity to bounce back, preventing **the ball** from leaving the game area I.e. the game will end as soon as the ball goes beyond the Slider.
 
-It plays a role of a surface (like the boundary of our game) that allows the ball to be reverted back to its task of destroying all **the Bricks** in the game.
+It plays the role of a surface (like the boundary of our game) that allows the ball to be reverted back to its task of destroying all **the Bricks** in the game.
 
 ## Design of the Slider
  
@@ -15,7 +15,9 @@ It plays a role of a surface (like the boundary of our game) that allows the bal
 
 ## SliderFactory 
 
-### Entity Creation 
+### Entity Creation
+ 
+This defines a static method `createSlider` that creates a slider entity in the mini-game. It sets up various components for the slider, including input handling, rendering, physics, and hitbox. The entity is associated with an image in the assets folder with the path being `"images/brick-game/Slider.png"` and a designated layer. Finally, it's tagged as a "slider" and returned as the result of the method.
 
 ```Java 
 public static Entity createSlider() {
@@ -32,12 +34,12 @@ public static Entity createSlider() {
     }
 ```
 
-### Key components defining its behaviour
+### Key components defining its behavior
 
-- `TextureRenderComponent` : Handles the rendering of the slider's visual representation.
-- `PhysicsComponent` : Provides the necessary physics properties to handle collision and placement.
-- `HitboxComponent` : Specifies the hitbox layer, ensuring collision detection.
-- `inputComponent` : Specifies the keys or the input required for the movement of the Slider.
+- `TextureRenderComponent`: Handles the rendering of the slider's visual representation.
+- `PhysicsComponent`: Provides the necessary physics properties to handle collision and placement.
+- `HitboxComponent`: Specifies the hitbox layer, ensuring collision detection.
+- `inputComponent`: Specifies the keys or the input required for the movement of the Slider.
 
 
 ## SliderConfigs
@@ -53,6 +55,7 @@ public static Entity createSlider() {
 
 ## Spawning Slider
 
+This defines a method called `spawnSlider` that creates a new slider entity, places it in the mini-game area at a predefined location, adds it to a list of targetable entities, sets it as the active slider, and finally returns the newly created slider entity.
 
 ```Java
 private Entity spawnSlider()
