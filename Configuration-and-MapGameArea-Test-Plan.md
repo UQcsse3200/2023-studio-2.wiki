@@ -2,6 +2,7 @@
 No testing will be performed on the EntityConfig classes, as there is no functionality explicitly defined in this function.
 
 # Map Configuration files
+The map configuration files need 
 The `LevelConfig.getTextures()` and `GameAreaConfig.getTextures()` methods all need to be tested and have their tests updated as the attributes being stored in these Configuration classes are changed. This testing has been completed in sprint 2.
 
 Note that at this time we are unable to test `AreaEntityConfig.getAllConfigs()` as it requires testing that all public fields are returned in a list. This will be further investigated in sprint 3.
