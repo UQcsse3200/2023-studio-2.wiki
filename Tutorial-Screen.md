@@ -37,6 +37,10 @@ Please refer to the TutorialDialogue.java class for the dialogue implementation 
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/ffbaa589-1238-486f-978d-a43488b23ba0)
 
+##UML Diagram for Tut NPC
+<img width="612" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/7694f4aa-c118-4273-a1cd-304f6a3f400f">
+
+
 
 ## Conclusion 
 
