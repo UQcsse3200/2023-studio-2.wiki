@@ -37,12 +37,14 @@ utilsMock and fileLoaderMock need to be closed as they are mocking static classe
     - Attempts to load a saved level successfully.
 - `loadInvalidSaveLevel()`
     - Attempts to load an invalid saved level and throws the correct error
-- `loadLevelInvalidSecondSave()`
-    - Attempt to load a 
-- `loadValidNewMapDirectory()`
-- `loadInvalidNewMapDirectory()`
+- `loadNewMapDirectory()`
+    - Attempts to load a non-existent map directory (therefore using the default) successfully.
+- `loadInvalidSavedMapDirectory()`
+    - Attempts to load an invalid map directory with the correct error.
 - `LoadValidSaveMapDirectory()`
+    - Attempts to load a valid saved map directory successfully.
 - `LoadInvalidSaveMapDirectory()`
+    - 
 - `loadEntityFromFolder()`
 - `loadEntitiesFromFolder()`
 - `loadInvalidEntityFromFolder()`
