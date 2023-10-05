@@ -23,7 +23,7 @@ utilsMock and fileLoaderMock need to be closed as they are mocking static classe
 # Tests
 - `loadNewValidGame()`
     - Attempts to load a non-existent game (therefore using the default game) successfully
-- `loadSavedGameFiles()`
+- `loadSavedGame()`
     - Attempts to load a saved game successfully
 - `loadInvalidGameFile()`
     - Attempts to load an invalid game file and throws the correct error
