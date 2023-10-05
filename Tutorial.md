@@ -6,5 +6,5 @@ The `tutorial` is responsible for providing the player with the required informa
 Players can call the tutorial from the main menu screen by clicking the **tutorial** button, which calls the new Tutorial Screen, which extends the ScreenAdapter.
 
 
-
-
+### UML Diagram
+<img width="417" alt="Screenshot 2023-10-05 at 2 54 11 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/78434240/c80b95f0-9994-47a0-951e-4ba27413ec63">
