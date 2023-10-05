@@ -12,7 +12,7 @@ Once you press `⎵`, the game will start and **the ball** will be off **the sli
 
 ### Entity Creation
 
-This function, `createMinigameBall`, is designed to create and return a `ball` entity for a mini-game. Here's a short breakdown of its functionality:
+This function, `createMinigameBall`, is designed to create and return a `ball` entity for the mini-game. Here's a short breakdown of its functionality:
 
 1. Retrieve an `InputComponent` specific to a ball from the input service.
 2. Create a new `Entity` object called `ball`.
@@ -23,7 +23,7 @@ This function, `createMinigameBall`, is designed to create and return a `ball` e
 4. Set the entity type of the ball to "ball".
 5. Return the configured `ball` entity.
 
-In essence, the function creates a graphical ball entity with input and physics behavior for a mini-game.
+In essence, the function creates the ball entity with input and physics behavior for brick breaker mini-game.
 
 ```Java
  public static Entity createMinigameBall() {
@@ -40,11 +40,11 @@ In essence, the function creates a graphical ball entity with input and physics 
         return ball;
 }
 ```
-### Key components defining its behaviour
+### Key components defining its behavior
 
-- `TextureRenderComponent` : Handles the rendering of the ball's visual representation.
-- `PhysicsComponent` : Provides the necessary physics properties to handle collision and placement.
-- `inputComponent` : Specifies the keys or the input required for the movement of the ball.
+- `TextureRenderComponent`: Handles the rendering of the ball's visual representation.
+- `PhysicsComponent`: Provides the necessary physics properties to handle collision and placement.
+- `inputComponent`: Specifies the keys or the input required for the movement of the ball.
 
 ## Spawning Ball
 
@@ -63,7 +63,7 @@ This `spawnBall` function carries out the following tasks:
 
 5. **Return the New Ball**: Finally, the `newBall` entity is returned by the function, potentially allowing other parts of the program to interact with or reference it immediately after it's spawned.
 
-In summary, `spawnBall` creates a new ball entity, places it in the game world, adds it to a list of targetable entities, and updates the class's current ball reference to this new ball.
+In summary, `spawnBall` creates a new ball entity, places it in the mini-game, adds it to a list of targetable entities, and updates the class's current ball reference to this new ball.
 
 ```Java 
   private Entity spawnBall()
