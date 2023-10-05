@@ -44,12 +44,18 @@ utilsMock and fileLoaderMock need to be closed as they are mocking static classe
 - `LoadValidSaveMapDirectory()`
     - Attempts to load a valid saved map directory successfully.
 - `LoadInvalidSaveMapDirectory()`
-    - 
+    - Attempts to load an invalid saved map directory with the correct error.
 - `loadEntityFromFolder()`
+    - Attempts to load an entity from a folder correctly
 - `loadEntitiesFromFolder()`
+    - Attempts to load multiple entities correctly
 - `loadInvalidEntityFromFolder()`
+    - Attempts to load an invalid entity from a folder with the correct error.
 - `loadInvalidEntityPath()`
+    - Attempts to load an invalid entity with an incorrect path, with the correct error.
 - `loadValidConfigFile()`
+    - Attempts to load a valid config file of arbitrary output class and ensure valid output.
 - `loadInvalidConfigFile()`
+    - Attempts to load a invalid config file of arbitrary output class and throw InvalidConfigException.
 - `loadProductionGame()`
     - Attempts to load the production (not mocked) game fully, not performing assertion testing, but verifying there are no errors or invalid state. This will ensure that a failing production game cannot be committed to main.
