@@ -5,9 +5,9 @@
 In this game, we plan on creating a minigame that will emulate the classic game of brickbreaker. Here, the ball bounces across the map and destroys the bricks above upon contact and the player must ensure that on the return the ball doesn't pass beyond the slider. They must use the slider to redirect the ball again and again to hit the bricks at different angles. This needs to be done until the player has completely destroyed all the possible bricks in the game screen for its successful completion.
 
 Each Entity in this game have their own documentation as well 
-- `Brick` - https://github.com/UQcsse3200/2023-studio-2/wiki/Bricks(BrickBreaker-Mini%E2%80%90game
-- `Ball` - https://github.com/UQcsse3200/2023-studio-2/wiki/Ball-(BrickBreaker-Mini%E2%80%90Game
-- `Slider` - https://github.com/UQcsse3200/2023-studio-2/wiki/Slider-(BrickBreaker-Mini%E2%80%90game
+- `Brick` - https://github.com/UQcsse3200/2023-studio-2/wiki/Bricks(BrickBreaker-Mini%E2%80%90game)
+- `Ball` - https://github.com/UQcsse3200/2023-studio-2/wiki/Ball-(BrickBreaker-Mini%E2%80%90Game)
+- `Slider` - https://github.com/UQcsse3200/2023-studio-2/wiki/Slider-(BrickBreaker-Mini%E2%80%90game)
  
 
 ## Key Bindings for the game 
