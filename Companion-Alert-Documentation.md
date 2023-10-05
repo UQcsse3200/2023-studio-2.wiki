@@ -4,7 +4,7 @@ CompanionStatsDisplay is a Java class that represents a user interface component
 ![game_area](https://github.com/UQcsse3200/2023-studio-2/assets/62831255/9d6e808c-d1f2-41a4-8ca8-efedd39ffacb)
 
 
-# Properties
+# Propertie
 
 ### table: 
 A layout container that arranges UI elements.
