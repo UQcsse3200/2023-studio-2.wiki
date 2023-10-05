@@ -12,6 +12,7 @@ The obstacle minigame feature is implemented in the game as an immersive experie
 ## Sprint-wise Documentation 
 * [Sprint 1 Documentation](https://github.com/UQcsse3200/2023-studio-2/wiki/Obstacle-Minigame-%E2%80%90-Sprint-1)
 * [Sprint 2 Documentation](https://github.com/UQcsse3200/2023-studio-2/wiki/Obstacle-Minigame-%E2%80%90-Sprint-2)
+* [Sprint 3 Documentation](https://github.com/UQcsse3200/2023-studio-2/wiki/Obstacle-Minigame-%E2%80%90-Sprint-3)
 
 ## UML Diagram
 <img src="https://github.com/UQcsse3200/2023-studio-2/assets/76105033/eefd8b7b-f7f5-4648-a287-39d3aa1031af" alt="UML" width="500" />
