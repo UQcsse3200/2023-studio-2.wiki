@@ -30,7 +30,7 @@ The Controls Screen has a clean and informative user interface:
 - **Exit Button**: Located at the bottom  of the screen, the "Exit" button allows players to return to the settings  menu when clicked.
 
 ## UML Diagram
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/104201585/7b8a84f3-af60-425a-9744-1b2dca6dc919)
+<img width="613" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/b5c1f2f9-52cd-4b8d-8e27-6580ecafe79b">
 
 
 ## Game Controls
