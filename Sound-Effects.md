@@ -18,7 +18,7 @@ Walking sound of the player is trigger when player starts walking and is impleme
 
 `footstep` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files
 
-Here is the video clip for [Player's walking Sound effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects-Testing)
+
 
 ### **Player Dodge Sound**
 
@@ -28,7 +28,7 @@ Dodging sound of the player is trigger when player press `SPACEBAR` to Dodge and
 
 `dodge` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files.
 
-Here is the video clip for [Player's Dodge Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects-Testing)
+
 
 ### **Upgrade Tree Button**
 
@@ -38,7 +38,7 @@ Upgrade Tree is a Button on `Planet` screen plays the sound when player press `m
 
 `upgradeTree` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files.
 
-Here is the video clip for [Upgrade Tree Button's Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects-Testing)
+
 
 
 ### **Player Weapon Upgrade**
@@ -50,7 +50,6 @@ Weapon Upgrade sound of the player is trigger when player press `mouse click` to
 
 `upgradeWeapon` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files.
 
-Here is the video clip for [Player's Weapon Upgrade Sound Effects](https://github.com/UQcsse3200/2023-studio-2/wiki/Sound-Effects-Testing)
 
 
 ## **Testing Plan**
