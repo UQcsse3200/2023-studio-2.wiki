@@ -25,7 +25,6 @@ Here's an example of how to use the component:
 
 **CompanionWeaponComponent weaponComponent = new CompanionWeaponComponent();**
 **weaponComponent.create();**
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/78782542/1ae6eea7-64e7-491b-994d-9a908d1ab839)
 
 ### Methods 
 1.create()
