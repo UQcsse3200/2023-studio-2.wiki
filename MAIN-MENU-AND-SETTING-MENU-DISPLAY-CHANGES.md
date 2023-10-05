@@ -14,24 +14,35 @@ The MainMenuDisplay and  class is a UI component responsible for displaying the 
 
 [Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#contributors)
 
+## The base of the main menu screen's background:
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/d0701b4e-0847-46b5-a563-e7fa8f3e968d)
+
 ## Added visual effects
 
-- In the MainMenuDisplay class, static  images are added which runs as an animation to enhance the visual appeal of the main menu. Here's how it's done:
+In the MainMenuDisplay class, the background is initialized with the following code:
 
-<img width="1440" alt="Screenshot 2023-09-14 at 12 01 01 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/aae4bc3b-1c49-49b1-bf88-a90180845992">
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/dd6b3f96-dc72-414d-b960-0025ea3eeeeb)
 
 
-- In the SettingsMenuDisplay class, images are added to enhance the visual appeal of the main menu. Here's how it's done:
+The buttons that are necessary for the main menu are initialized with the following code:
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/b26999c1-95ea-4c53-a6bf-aaba37bcf689)
+
+The buttons are given listeners to ensure that they work when pressed, and do not do anything when unpressed.
+
+
+### Settings Display
+In the SettingsMenuDisplay class, images are added to enhance the visual appeal of the main menu as shown below:
 
 <img width="759" alt="Screenshot 2023-08-31 at 1 42 40 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/501fb01b-bcae-4e8d-8425-552b93380924">
 
+## Main Menu
 
-- This is the final output of the Main Menu screen Display
-
-![Screenshot 2023-09-14 at 12 07 11 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/5228b08a-52fa-4093-a971-b3dbf4ca41f0)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/0a81ab15-4144-41b3-94ab-6b2e2e0abc20)
 
 
-- This is the Final output of the Settings Screen Display 
+
+## Settings Menu
 
 ![Screenshot 2023-09-14 at 12 45 41 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140570495/b9b7d07e-2310-45cd-abe9-a4f039b7e2e5)
 
@@ -41,26 +52,19 @@ The MainMenuDisplay and  class is a UI component responsible for displaying the 
 create()
 The create method is called during component creation and is responsible for setting up the main menu's UI elements, including the title image and menu buttons
 
-## Animation Code Explanation
+## Starry Background Explanation
 
-In the `MainMenuDisplay` class, we have a method called `AmendAnimation()`. This method is responsible for animating the main menu screen. Here's a breakdown of how it works:
+The `MainMenuDisplay` class, imports a class called `MainMenuStarBackground`. This class is responsible for animating the main menu screen. It works via:
 
-- `frame` is a variable that keeps track of the current animation frame.
-- `MainMenuScreen.MountedFrames` is the total number of frames in the animation.
-- `transitionFrames` is an object that represents the animation frame being displayed.
-- `lastFrameTime` stores the time when the last frame was updated.
+The creation of stars via the `MainMenuStarBackground` constructor, which involves:
 
-### `AmendAnimation()`
+Iterating through each of the star animation sprites via a for loop.
 
-This method is called to update the animation frame. It does the following:
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/8748ac76-9dbf-477e-9695-7ba6779de72d)
 
-1. Checks if the current frame is less than the total number of frames.
-2. If yes, it updates `transitionFrames` with the next frame's texture.
-3. Sets the dimensions of `transitionFrames` to match the screen size.
-4. Advances the frame counter and updates `lastFrameTime`.
-5. If all frames have been shown, it resets `frame` to 1.
+Setting the animation style of the stars, and the area of the screen they can take up.
 
-<img width="1207" alt="Screenshot 2023-09-14 at 12 12 54 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/140606994/2edfc508-20ac-44be-8b89-ecb2035918cb">
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/4b0b76bf-2ae0-4ecf-92c9-ecf7832cede1)
 
 
 ## Dependencies
@@ -72,3 +76,5 @@ This method is called to update the animation frame. It does the following:
 - Yash Mittal [@YashMitttal](https://github.com/YashMitttal)
 
 - Aniket Gupta [@aniketgupta17](https://github.com/aniketgupta17)
+
+- Neil Barigye [@neil-nb](https://github.com/neil-nb)
