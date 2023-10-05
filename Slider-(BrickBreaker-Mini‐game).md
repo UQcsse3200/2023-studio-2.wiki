@@ -51,5 +51,20 @@ public static Entity createSlider() {
 }
 ```
 
+## Spawning Slider
+
+
+```Java
+private Entity spawnSlider()
+    {
+        Entity newSlider = SliderFactory.createSlider();
+        spawnEntityAt(newSlider, SLIDER_SPAWN, true, true);
+        targetables.add(newSlider);
+        slider = newSlider;
+        return newSlider;
+    }
+```
+
+
 
 
