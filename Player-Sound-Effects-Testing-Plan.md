@@ -41,3 +41,18 @@ To validate whether the sound effects triggering in function for upgrading weapo
 3. Setting the 'unlockWeaponSound' as the entity for sound events.
 4, Mocking the event handling for the 'unlockWeaponSound' entity.
 5. Testing the whole trigger unlockWeaponEvent to test Player's dodge Sound.
+
+
+# **Video Clips for Testing Sound Effects**
+
+## **Player's Walking Sound Testing**
+This [video](https://www.youtube.com/watch?v=GVaxnZ7H9RU&ab_channel=rach) provides manual testing of the player's walking sound effects.
+
+## **Player's Dodge Sound Testing**
+This [video](https://www.youtube.com/watch?v=c2iTCdAvbwg&ab_channel=rach) provides manual testing of the player's dodging sound effects.
+
+## **Upgrade Tree Button Sound Effects**
+This [video](https://www.youtube.com/watch?v=Yc_O2ayP0Yw&ab_channel=rach) provides manual testing of the upgrade tree buttons' sound effects.
+
+## **Player's Weapon Upgrade Sound Testing**
+This [video](https://www.youtube.com/watch?v=fdk6DP8cwzY&ab_channel=rach) provides manual testing of the player's weapon upgrade sound effect.
