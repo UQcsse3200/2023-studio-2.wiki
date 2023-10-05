@@ -142,14 +142,14 @@ Animations for all new enemies sprites are rendered the same as the base enemy.
 <img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/8d2ea541-7445-46e7-91a4-e4a68bfe7a08">
 </p>
 
-## Melee DTE: Bull
+## Melee DTE: RoboMan
 <p align="center">
-<img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/a4b6c301-8bfc-421a-a2f5-63289ec4e688">
+<img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/140381186/eacdd8e1-c078-4761-b57f-712e33fe98c1">
 </p>
 
 ## Upgraded animation render: 
 <p align="center">
-<img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/add7d1e6-07f0-4a85-a373-e5b38820728d">
+<img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/140381186/13ea3819-fb24-41e4-9bb7-697e85faf1b2">
 </p>
 Player position dictates the direction that the enemy is facing. This applies for chasing, attacking and standing animation. The new animation controllers loop through different sequences for both left and right motions to give the effect that the enemy is actively tracking the player. 
 
