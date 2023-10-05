@@ -7,9 +7,9 @@ The **final condition** for the game to finish is when you destroy all these bri
 
 <img width="200" alt="CameraBasic" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/5b549ce1-9664-4450-8312-c67538b10ca4">
 
-### Method for spawning the Bricks
+### **Methods used for spawning the Bricks**
 
-**Method to spawn all bricks together**
+### Method to spawn all bricks together
 
 Using the spawnStaticBrickRight(int n, GridPoint2 pos) method, **20 bricks were spawned in each row**.
 
@@ -27,7 +27,7 @@ private void spawnBrickLayout(){
 
 <img width="1438" alt="Screenshot 2023-10-05 at 10 06 55 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/ef4edebe-4549-4a6e-997d-7e32f3c533c0">
 
-**spawnStaticBrickRight(int n, GridPoint2 pos) Code**
+### spawnStaticBrickRight(int n, GridPoint2 pos) Code
 
 Instead of placing bricks one by one a method is created to create a row of bricks and n will determine how many bricks would be present in that row.
 ```Java
