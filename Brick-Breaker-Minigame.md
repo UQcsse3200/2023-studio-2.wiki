@@ -20,19 +20,19 @@ The player can do basic movements with the slider using the arrow keys as follow
 
 ### Design of Brick
 
-<img width="100" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/030e2477-cb3d-4d00-af3a-ef596136a727">
+<img width="150" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/030e2477-cb3d-4d00-af3a-ef596136a727">
 
 ### Design of Ball
 
-<img width="200" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/dc4987b6-87a6-4d9c-a17c-38d3cfec8cd7">
+<img width="150" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/dc4987b6-87a6-4d9c-a17c-38d3cfec8cd7">
 
 ### Design of Slider
 
-<img width="350" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/18db5282-45d4-4db6-8c0a-39de09ffa0b4">
+<img width="150" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/18db5282-45d4-4db6-8c0a-39de09ffa0b4">
 
 ### Background
 
-<img width="500" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/0e0d8807-e9ce-44a1-9fe2-4bb231e8c176">
+<img width="150" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/0e0d8807-e9ce-44a1-9fe2-4bb231e8c176">
 
 
  
