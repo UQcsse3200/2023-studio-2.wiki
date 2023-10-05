@@ -1,4 +1,4 @@
-# **Sprint 1**
+# **Sprint 1-3**
 ## **Introduction**
 
 In the game, the extractor minigame feature is designed as an immersive experience that allows players to repair extractor by clicking on it. The core of the extractor mini-game is a racing mini-game in which players must repair as quickly as possible to avoid affecting their schedule or causing more damage to the enemy during the repair.
@@ -30,6 +30,8 @@ partly in[StructureFactory.java](https://github.com/UQcsse3200/2023-studio-2/blo
 [HoleInputComponent.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/input/HoleInputComponent.java)
 
 [SpannerInputComponent.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/input/SpannerInputComponent.java)
+
+[ExtractorRepairPartComponent.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/components/ExtractorRepairPartComponent.java)
 
 **Assets/Design Decisions:** 
 
@@ -64,5 +66,14 @@ spanner:A button icon that helps users select spanner
 else due to incident trouble have not been pushed to the main in sprint 3
 
 # **UML Diagram**
+<img width="213" alt="ExtractorMiniGameArea" src="https://github.com/UQcsse3200/2023-studio-2/assets/140684413/81d03b80-39c1-413d-8644-4a34c945e746">
+
+<img width="203" alt="ExtractorMiniGameScreen" src="https://github.com/UQcsse3200/2023-studio-2/assets/140684413/a4270473-ae83-4faf-af4e-58009f0c79a9">
+
+<img width="208" alt="ExtractorRepairPartComponent" src="https://github.com/UQcsse3200/2023-studio-2/assets/140684413/1712bf3b-ee96-4835-9084-4843f4c4f0bf">
+
+<img width="212" alt="ExtractorMiniGameWindow" src="https://github.com/UQcsse3200/2023-studio-2/assets/140684413/56c13d67-f839-4ee7-a1a4-a32038ae1e69">
+
+<img width="695" alt="RelatedInput components" src="https://github.com/UQcsse3200/2023-studio-2/assets/140684413/22e8ed49-762e-4063-a42c-926859af87b0">
 
 
