@@ -1,5 +1,3 @@
-# Test Plan: InitialScreenTest
-
 ## Overview
 This test plan covers unit testing for the `InitialScreen` class in the game. The purpose of these tests is to ensure that the `InitialScreen` class behaves as expected, particularly with regard to asset loading and screen rendering.
 
