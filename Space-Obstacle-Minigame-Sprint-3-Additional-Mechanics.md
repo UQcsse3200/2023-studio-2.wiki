@@ -11,7 +11,7 @@ once health goes below or equal to 0
 
 ## Components for collision
 
-## SpaceCollideDamageComponent
+1. SpaceCollideDamageComponent
 * Added to Asteroid Entities with Hitbox Component
 * Detect Hitbox with the specified physicsLayer, ideally the Ship entity with ShipActions component
 * Once collision with target Hitbox detected, obtain Ship Entity and triggers onCollisionStart to process collision actions
