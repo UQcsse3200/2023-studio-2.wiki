@@ -11,9 +11,9 @@ In this game, we plan on creating a minigame that will emulate the classic game 
 > Kenny (@JunxianHuang)
 
 ## Documentation for each entity in the minigame
-* [Brick Documentation](https://github.com/UQcsse3200/2023-studio-2/wiki/Bricks(BrickBreaker-Mini%E2%80%90game))
-* [Ball Documentation](https://github.com/UQcsse3200/2023-studio-2/wiki/Ball-(BrickBreaker-Mini%E2%80%90Game))
-* [Slider Documentation](https://github.com/UQcsse3200/2023-studio-2/wiki/Slider-(BrickBreaker-Mini%E2%80%90game))
+* [Brick Documentation](https://github.com/UQcsse3200/2023-studio-2/wiki/Brick-(Brick-Breaker-Minigame))
+* [Ball Documentation](https://github.com/UQcsse3200/2023-studio-2/wiki/Ball-(Brick-Breaker-Minigame))
+* [Slider Documentation](https://github.com/UQcsse3200/2023-studio-2/wiki/Slider-(Brick-Breaker-Minigame))
 
 ## Key Bindings for the game 
 The player can do basic movements with the slider using the arrow keys as follows: <br>
