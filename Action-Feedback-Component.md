@@ -1,4 +1,4 @@
-First see [Components](./Components), [Loading Resources](./loading-resources).
+First see [Components](./Components).
 
 The `ActionFeedbackComponent` is a vital component in our game development project responsible for generating action feedback alerts based on entity events. These alerts are visually distinctive and are created using the `AlertUIComponent`.
 
