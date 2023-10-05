@@ -24,7 +24,7 @@ The tests will be conducted in a headless environment using a mock application i
 
 **Test Steps:**
 1. Call the `verifyAssetLoaded` method with known loaded and unloaded assets.
-2. Verify that the method correctly identifies loaded asset Controls.png and asserts their presence.
+2. Verify that the method correctly identifies loaded assets and asserts their presence.
 3. Dispose the assets after testing.
 
 
