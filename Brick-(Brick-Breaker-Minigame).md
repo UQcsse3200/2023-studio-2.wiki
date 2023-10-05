@@ -5,13 +5,13 @@ The **final condition** for the game to finish is when you destroy all these bri
 
 ## Design of the Brick (will be updated)
 
-<img width="200" alt="CameraBasic" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/5b549ce1-9664-4450-8312-c67538b10ca4">
+<img width="150" alt="CameraBasic" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/5b549ce1-9664-4450-8312-c67538b10ca4">
 
 ## **Methods used for spawning the Bricks**
 
 ### Method to spawn all bricks together
 
-Using the spawnStaticBrickRight(int n, GridPoint2 pos) method, **20 bricks were spawned in each row**.
+The `spawnBrickLayout` method spawns a vertical column of six static bricks on a 2D grid. Each brick has a size of `20`. They are positioned at the x-coordinate `5`, with y-coordinates ranging from `10` to `15`, indicating a stacked layout. The `spawnStaticBrickRight` method is responsible for placing each brick at its specified position.
 
 ```Java
 private void spawnBrickLayout(){
@@ -29,7 +29,9 @@ private void spawnBrickLayout(){
 
 ### spawnStaticBrickRight(int n, GridPoint2 pos) Code
 
-Instead of placing bricks one by one a method is created to create a row of bricks and n will determine how many bricks would be present in that row.
+This method defines a recursive function `spawnStaticBrickRight` that spawns static brick entities to the right of a specified position. It takes the number of entities to spawn (`n`) and the starting position (`pos`). 
+The function creates a static brick entity and spawns it at the current position. It then increments the X-coordinate of the position to move it to the right. This process continues recursively until `n` reaches 0, at which point the recursion stops. 
+
 ```Java
 private void spawnStaticBrickRight(int n, GridPoint2 pos){
         Entity asteroid_length = ObstacleFactory.createStaticBrick(1f,1f);
