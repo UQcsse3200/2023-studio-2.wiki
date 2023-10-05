@@ -100,3 +100,7 @@ else {
     body.applyLinearImpulse(impulse, body.getWorldCenter(), true);
 }
 ```
+
+# Map Feature UML Diagram - Sprint 3
+
+![sprint 3 map uml](https://github.com/UQcsse3200/2023-studio-2/assets/140547865/53154d35-4b73-4088-9fc8-1fbc6a39840b)
