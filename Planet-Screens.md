@@ -30,6 +30,14 @@ PlanetScreen nextPlanet = currentPlanet.getNextPlanet();
 game.setScreen(nextPlanet); // Load in assets, and display screen and primary game area.
 ```
 
+If the name of the next planet is known then it can be directly created using its name without using a reference to the previous planet screen
+```java
+GdxGame game = new GdxGame(); // Game that is being used (usually passed in as a parameter).
+String nextPlanetName = "Verdant Oasis";
+PlanetScreen nextPlanet = new PlanetScreen(game, nextPlanetName);
+game.setScreen(nextPlanet); // Load in assets, and display screen and primary game area.
+```
+
 # Creating planet data from name:
 Once a planet screen has been created the given planet name is then used to generate additional data surrounding its state including its game areas and next planet. This is done through a private helper method that outlines the given behaviour based on the name.
 
