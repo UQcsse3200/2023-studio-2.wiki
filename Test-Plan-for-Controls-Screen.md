@@ -37,3 +37,7 @@ Before running the test cases, the necessary mock objects will be created and co
 
 ## Conclusion
 This test plan ensures that the `ControlsScreen` class, responsible for asset loading and screen rendering, behaves as intended. By simulating various scenarios and verifying asset loading, it ensures that the screen is correctly set up for use in the game.
+
+## Contributors 
+
+- [Jival Kapoor](https://github.com/JivalX)
