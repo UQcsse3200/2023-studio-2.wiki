@@ -1,4 +1,4 @@
-First see [Components](./Components), [Loading Resources](./loading-resources).
+First see [Components](./Components).
 
 The `ExplosiveComponent` is a fundamental component designed for handling the explosion behavior of explosive entities. It provides the capability to trigger explosions, apply damage, and propagate chain reactions, along with associated sound and particle effects.
 
