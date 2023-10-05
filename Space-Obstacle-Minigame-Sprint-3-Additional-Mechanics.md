@@ -6,6 +6,7 @@
 4. There is a small knockback effect when the ship and an asteroid collide
 5. There are no Game Over scenario yet for debugging purposes, the label on the top left will simply show current health and additional text
 once health goes below or equal to 0
+6. All space obstacle minigame entity creation moved to MinigameObjectFactory from ObstacleFactory in entities/factories.
 
 
 #Components for collision
