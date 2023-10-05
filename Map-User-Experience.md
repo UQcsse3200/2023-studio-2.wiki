@@ -9,9 +9,13 @@ As it can visually be seen when the player tries to move against the boxes surro
 As it can be seen when the player tries to move into the log they are unable to move further
 
 ## Depth Experience
+![d 1](https://github.com/UQcsse3200/2023-studio-2/assets/140146232/84885b76-c916-4979-a0c8-d7011ba2fb78)
+As you can see by added layering to the tree and allowing the player to move behind the tree with the tree covering the player it adds to the games immersion, by creating an aspect of depth
 
 
 ## Portal Experience
+![p 1](https://github.com/UQcsse3200/2023-studio-2/assets/140146232/f02f3f89-eb5a-45de-8726-d24fbd7ac453)
+This portal which teleports the player to a different region of the map allows the player to understand that this is a sci-fi take on Earth, and makes the game much more interesting.
 
 # Map 2
 
