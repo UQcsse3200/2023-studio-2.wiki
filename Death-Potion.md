@@ -1,4 +1,4 @@
-# **Death Potion Powerup**
+# **Death Potion**
 
 **Appearance**
 ![death_potion](https://github.com/UQcsse3200/2023-studio-2/assets/140630788/dea0bbf0-9c54-4029-ac8e-6cee5d538112)
