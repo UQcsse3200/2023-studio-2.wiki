@@ -28,6 +28,12 @@ Currently, the ship can pick up a health upgrade in the form of a ship by using 
 <img width="1223" alt="shipUpgradeVer1p2" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/fb5194d4-50f5-4c01-b408-892a95f3b0c4">
 
 
+### 4. UML Diagram
+
+![Blank_diagram](https://github.com/UQcsse3200/2023-studio-2/assets/79640786/077d2d8e-c248-4c7c-ae1a-ed2655a285fc)
+
+
+
 
 
 
