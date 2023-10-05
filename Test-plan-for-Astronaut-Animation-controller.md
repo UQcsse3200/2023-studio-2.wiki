@@ -32,8 +32,9 @@ The `AstronautAnimationController` will be initialized with these mock objects f
 
 **Test Steps:**
 1. Set the `animationDuration` property of the controller to a specific value (e.g., 10f).
-2. Mock the `getCurrentAnimation` method of the `AnimationRenderComponent` to return a specific animation key (e.g., "Astro_Up").
+2. Mock the `getCurrentAnimation` method of the `AnimationRenderComponent` to return a specific animation key (e.g., "row-1-column-2").
 3. Call the `update` method of the `AstronautAnimationController`.
+4. Verify that the `AnimationRenderComponent` updates the animation state accordingly based on the specified animation key and duration.
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140365701/0ce02c15-5bdc-406d-b57d-320bfdf32010)
 
