@@ -16,6 +16,10 @@ Dynamic letter-by-letter text animations have been meticulously designed and imp
 Players and developers now have clear insights into how this feature enhances the storytelling experience.
 
 
+## UML Diagram
+<img width="467" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/a7d12258-066c-431c-8d8b-e56cb05a94cb">
+
+
 ## Code Implementation
 
 Please refer to the InitialSequence package for this, especially InitialScreenDisplay.java class
