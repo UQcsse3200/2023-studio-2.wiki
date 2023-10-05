@@ -67,6 +67,10 @@ Add the laboratory window to the game stage
 
 `labWindow.remove();`
 
+# UML Diagram
+![WhatsApp Image 2023-10-05 at 9 26 38 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140461356/11830535-6c23-4221-941c-1e7aa27bd1a2)
+
+
 # Testing Plan
 
 [LabWindowTest](https://github.com/UQcsse3200/2023-studio-2/commit/110ca8e86e204fa7270c2d0e9a3e96d0529f309c) is the test class for the modified LabWindow.
