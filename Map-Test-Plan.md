@@ -41,6 +41,36 @@ void testSetCustomCollider(){
 }
 ```
 
+# Testing environmental damage
+
+Testing the functionalities of the EnvironmentStatsComponent class, which manages environmental effects in the game.
+In the damage() test case, a CombatStatsComponent object with 10 health points and a damage value of 1 is subjected to the damage() method of the EnvironmentStatsComponent. The test waits for 2 seconds and checks if the player's health decreases to 9, validating the proper functioning of the damage over time effect.
+```java
+@Test
+  void damage() throws InterruptedException {
+
+    CombatStatsComponent player = new CombatStatsComponent(10, 10, 1, false);
+    EnvironmentStatsComponent environmentStatsComponent = new EnvironmentStatsComponent();
+    environmentStatsComponent.damage(player);
+
+    // Wait for 2 seconds
+    Thread.sleep(2000);
+    assertEquals(9, player.getHealth(), "Health should be reduced after the timer delay");
+  }
+```
+In the setImmunity() test case, a GameAreaConfig object representing the Earth map is created. The setImmunity() method of EnvironmentStatsComponent is invoked with this configuration. The test asserts that the player is not immune while on Earth, ensuring correct immunity behavior based on the game area.
+```java
+void setImmunity() {
+
+    GameAreaConfig earthMapConfig = new GameAreaConfig();
+    earthMapConfig.mapName = "Earth";
+
+    environmentStatsComponent.setImmunity(earthMapConfig);
+    assertFalse(environmentStatsComponent.getImmunity(), "Entity should not be immune on Earth");
+  }
+```
+
+
 # Testing Custom Collision Box Location
 
 The exact position of a collision box relative to the sprite location was tested manually. By enabling the debug mode in game, the outlines of all collision boxes are displayed on the screen. This was used to alter the locations of the collision boxes so they are properly centered around the sprite.
