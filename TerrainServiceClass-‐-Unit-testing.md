@@ -25,7 +25,9 @@ Before running the `TerrainServiceTest` class, ensure that you have the followin
 
 The primary objective of the `TerrainServiceTest` class is to verify that the `ScreenCoordsToGameCoords` method of the `TerrainService` class correctly converts screen coordinates (pixel positions on the screen) to game coordinates (in-game positions). This test is essential to ensure that the game accurately maps user input to the game world.
 
-## Test Setup
+## UML
+<img width="207" alt="Screenshot 2023-10-05 at 2 10 38 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/101665084/8d40decd-f736-490f-835a-bee7fff3d2ae">
+
 
 ### Mocking `TerrainComponent`
 
