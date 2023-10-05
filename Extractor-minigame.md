@@ -2,6 +2,8 @@
 ## **Introduction**
 
 In the game, the extractor minigame feature is designed as an immersive experience that allows players to repair extractor by clicking on it. The core of the extractor mini-game is a racing mini-game in which players must repair as quickly as possible to avoid affecting their schedule or causing more damage to the enemy during the repair.
+
+Based on the new requirements, we added new elements to increase player engagement, such as the need to use the right tool for repairs that would otherwise result in punishment, to prevent players from doing things lightly。
  
 ## **Members**
 Arsh Upadhyaya (@mr-popo123)
@@ -13,22 +15,54 @@ Junxian Huang(@JunxianHuang)
 Left Mouse click to control,just click to choose tool and then click on right entity to repair.
  
 # **Code Documentations**
+[ExtractorMinigameWindow.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/ExtractorMinigameWindow.java)
 
+ [ExtractorMiniGameArea.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/areas/ExtractorMiniGameArea.java)
 
- 
+[ExtractorMiniGameScreen.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/screens/ExtractorMiniGameScreen.java)
+
+partly in[StructureFactory.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/entities/factories/StructureFactory.java)
+
+[ExtinguisherInputComponent.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/input/ExtinguisherInputComponent.java)
+
+[FireInputComponent.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/input/FireInputComponent.java)
+
+[HoleInputComponent.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/input/HoleInputComponent.java)
+
+[SpannerInputComponent.java](https://github.com/UQcsse3200/2023-studio-2/blob/4a419f32f3c15b008141d348d5cc6cca439e193c/source/core/src/main/com/csse3200/game/input/SpannerInputComponent.java)
+
 **Assets/Design Decisions:** 
 
+extinguisher：A button icon that helps users select fire extinguishers
 
-![Hole](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/153fc0b4-2d4d-4bda-8c73-e8719a09ed10)
-![fire](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/1f7a4e51-16da-4c6f-8686-88538ed3c328)
-![ExtractorMiniGameBackground](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/f8ce5c05-dbc6-4380-960a-fba29794c5fa)
- 
+<img width="64" alt="extinguisher" src="https://github.com/UQcsse3200/2023-studio-2/assets/140684413/54fab606-a767-46bc-a29f-f40d13e218d7">
+
+extinguisherCursor:After the user mouse image is changed, the corresponding tool is extinguisher
+
+![extinguisherCursor](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/1b55d874-0026-4030-9bb4-19c1865e6950)
+
+bang：Using the wrong tool to repair  will cause it to need to be repaired again!
+
+![bang](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/d5f12b07-280c-437b-aded-6ea7961f32dd)
+
+fire：Machine damage is part of a description of the appearance of this icon，That means there's a fire and it needs to be put out
+
+![fire](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/6965a067-fb2a-489d-af42-d0c95122a821)
+
+Hole：Machine damage is part of a description of the appearance of this icon，That means physical damage. It needs to be repaired by spanner
+
+![Hole](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/f68365df-95a9-42b4-8740-272ae9052215)
+
+spanner:A button icon that helps users select spanner
+
+<img width="64" alt="spanner" src="https://github.com/UQcsse3200/2023-studio-2/assets/140684413/57c9d464-0110-4748-be74-e60e62103e92">
+
+ spannerCursor:After the user mouse image is changed, the corresponding tool is spanner
+
+<img width="64" alt="spannerCursor" src="https://github.com/UQcsse3200/2023-studio-2/assets/140684413/fb191236-b8c9-40c7-9702-603d8064d1f2">
+
+else due to incident trouble have not been pushed to the main in sprint 3
+
 # **UML Diagram**
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/d0d53aaf-8cfe-4b91-b113-bbc73e7eaaea)
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/ef4bb51e-2ae9-4b22-afa0-383947c48421)
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/4718164d-3f32-4f86-a90a-48877db6cf7a)
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/92e2cb9b-cfa2-4c40-875b-bc34c1e1a65d)
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/87d33015-d8dd-4b53-8de3-d898951f4b76)
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140684413/972adc7c-9e9c-4f41-b920-30fb811f525f)
 
 
