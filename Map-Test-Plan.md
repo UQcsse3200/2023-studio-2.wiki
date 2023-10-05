@@ -41,3 +41,6 @@ void testSetCustomCollider(){
 }
 ```
 
+# Testing Custom Collision Box Location
+
+The exact position of a collision box relative to the sprite location was tested manually. By enabling the debug mode in game, the outlines of all collision boxes are displayed on the screen. This was used to alter the locations of the collision boxes so they are properly centered around the sprite.
