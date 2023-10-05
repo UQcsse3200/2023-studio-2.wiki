@@ -48,6 +48,10 @@ Appearance: The Astronaut NPC's appearance is represented by sprite animations m
 
 ![astronaut_npc](https://github.com/UQcsse3200/2023-studio-2/assets/140606994/d164f379-1092-4eac-b4d5-3cd774f288c0)
 
+### UML Diagram
+
+<img width="721" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/19f84e7a-ef00-4eb3-af55-d1c6580a0f4d">
+
 
 Behavior: Similar to the Astro NPC, the Astronaut NPC also exhibits AI behavior. It can wander, interact with the player, and trigger dialogues.
 
