@@ -7,7 +7,8 @@ The Space Map allows the player to either select the next planet in the gameplay
 ## Space Navigation Map
 Below is an image of the space map when you interact with the spaceship on Earth, preparing to head towards Verdant Oasis.    
 
-**Note:** The stars have a twinkling effect, and are randomly placed to add variation and an interesting background visual to make it seem more lively and dynamic. 
+**Note:** The stars have a twinkling effect, and are randomly placed to add variation and an interesting background visual to make it seem more lively and dynamic.    
+
 ![Image of what Navigation Map looks like](https://github.com/UQcsse3200/2023-studio-2/blob/8cfdad404bcf06d9fb12edd74e08ec1ff9f8f646/source/core/assets/images/navigationmap/wiki/first_view.png)
 
 
