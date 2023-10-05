@@ -6,8 +6,6 @@ Load in the a map with obstacles placed on the map
 
 test 1: test if the nodes correctly mirror the "red" tiles (tiles that have an obstacle on it)
 
-test 2: test if the update function correctly updates the tiles
-
 test 3: simulate a straight forward route (no obstacle in the way)
 
 test 4: simulate a route with an obstacle in the way
