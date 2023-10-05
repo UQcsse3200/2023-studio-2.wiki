@@ -5,6 +5,9 @@ After successfully destroying the extractor on each map, a mini frame will be sp
 
 A minigame is spawned during the transaction, and the player must complete it to move to the next planet. 
 
+Currently, after reaching the goal in the space obstacle minigame, the screen will change to a new PlanetScreen.
+If the return button is clicked on, the game will exit to main menu screen.
+
 ### 2. Minigame Spawning
 A different minigame will be spawned each time and update the enemies' attack and challenging levels. Therefore, the player needs their space ship updated. Otherwise, they cannot reach the new planet until they finish the minigame.
 
