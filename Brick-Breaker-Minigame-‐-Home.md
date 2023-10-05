@@ -7,7 +7,7 @@ In this game, we plan on creating a minigame that will emulate the classic game 
 > Anshul Dadhwal (@AnshulDadhwal) <br>
 > Arsh Upadhyaya (@mr-popo123) <br>
 > Manpreet Singh (@Manpreetingh) <br>
-> Zhen Feng (@Foref)
+> Zhen Feng (@Foref) <br>
 > Kenny (@JunxianHuang)
 
 ## Documentation for each entity in the minigame
