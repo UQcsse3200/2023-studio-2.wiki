@@ -32,7 +32,9 @@ The primary objective of the `StructurePlacementServiceTest` class is to validat
 
 In this test class, no external dependencies are mocked, but an instance of the `EventHandler` class is created for testing purposes. The `StructurePlacementService` is then initialized for testing.
 
-## Test Execution
+## UML
+![Screenshot 0005-10-05 at 2 09 58 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140509506/686d2e61-f2f2-45a1-bbd9-de979d63c790)
+
 
 ### Testing `getStructurePosition`
 
@@ -46,6 +48,7 @@ The `testGetStructurePosition` method tests the `getStructurePosition` method of
 ### Testing `canPlaceStructureAt`
 
 The `testCanPlaceStructureAt` method tests the `canPlaceStructureAt` method of the `StructurePlacementService` class. It involves the following steps:
+
 
 1. Creating a sample `PlaceableEntity` with a defined width and height.
 2. Defining a position for placement.
