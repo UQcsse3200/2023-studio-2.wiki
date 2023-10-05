@@ -236,7 +236,9 @@ This task involves firing bullets in a sequential manner with incrementing angle
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/3e9779fd-cd69-41c3-8a73-794cf759d453
 
 ## Summoner 
-This feature allows an enemy to sumons multiple enemies. It ill keep spawning more enemies unless itself is killed by the player. 
+This feature allows an enemy to sumons multiple enemies. It ill keep spawning more enemies unless itself is killed by the player.
+#### Spawn task:
+The spawnTask takes in target entity as its sole parameter when being initialized. This will be the target for entities spawned within the task. The task then spawns in enemies using the spawnEnemy function. This function can take in 0, 1 or 2 entities as parameters. The function then takes the entities and spawns them either to the left or right of the owner entity.
 <p align="center">
 <img align="center" width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/e4882c46-e27b-4346-b3ae-82df326a133b">
 </p>
