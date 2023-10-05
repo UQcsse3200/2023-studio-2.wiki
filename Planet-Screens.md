@@ -39,33 +39,24 @@ game.setScreen(nextPlanet); // Load in assets, and display screen and primary ga
 ```
 
 # Creating planet data from name:
-Once a planet screen has been created the given planet name is then used to generate additional data surrounding its state including its game areas and next planet. This is done through a private helper method that outlines the given behaviour based on the name.
+Once a planet screen has been created the given planet name is then used to generate additional data surrounding its state including its game areas and next planet. The planet's game areas are created based on the configuration files for the given level (planet) name.
 
-Each planet screen has support for multiple game areas to make up a planet being the `"primary"` and optional addition ones.
+Each planet can support multiple game areas but at a minimum must have a `main_area` that acts as the initial entry point into the planet. The `areaNames` correspond to the area directories as part of the level configs. This is outlined further [here](Loading-Configuration-classes-with-json#level-files) which outlines loading configuration files and what everything represents.    
 
-**Note:** Each Planet must have a `primary` game area to act a the first initial screen unless explicitly changed.   
-Multiple helper functions have been created to aid in the process of game area creation to simplify usage.
+An example of a planet (level) with two game areas, being the `main_area` and a secondary, additional `caves`.
 
-```java
-private void generateGameAreas() {
-    if ("Earth".equals(name)) {
-        this.nextPlanetName = "Not Earth"; 
-        generateGameArea("primary", "levels/earth/main-area"); // Use helper method to create areas
-    } else {
-        // Default
-        this.nextPlanetName = "Earth";
-        generateGameArea("primary", "levels/earth/main-area");
-    }
+```json
+{
+  "areaNames": [
+    "main_area",
+    "caves",
+  ],
 }
 ```
+**Note:** Each Planet must have a `main_area` game area to act as the first initial screen unless explicitly changed.   
 
-Provided helper method to create a new game area for a planet.
-```java
-private void generateGameArea(String name, String configPath) {
-    TerrainFactory terrainFactory = new TerrainFactory(renderer.getCamera());
-    this.allGameAreas.put(name, new MapGameArea(configPath, terrainFactory, game));
-}
-```
+There are multiple under-the-hood helper methods that streamline this process even further to generate the corresponding directories for config files and 
+handling save loads, therefore only requiring the config file to specify the specific names of the areas.
 
 ## Adding a new planet example
 
@@ -98,41 +89,27 @@ private void generateGameAreas() {
 ```
 
 ## Changing displayed game area
-The switching of the current displayed GameArea is a simple feat simply requiring a method call to the new areas name on the PlanetScreen.     
+The switching of the current displayed GameArea is a simple feat merely requiring a method call to the new areas name on the PlanetScreen. This name is the name given in the `level.json` config file and can be used anywhere that has access to the `GdxGame`.
 
-### Defined Planet
+### Defining a Planet Screen
 Below is an example of doing this for a created planet screen that represents to example planet Mars:
+This is used if you have a direct reference to the desired planet you wish to target.
 
 ```java 
 GdxGame game = new GdxGame(); // Game that is being used (usually passed in as a parameter).
 String planetName = "Mars";
 PlanetScreen currentPlanet = new PlanetScreen(game, planetName);
-currentPlanet.setCurrentArea("cave");
+currentPlanet.setCurrentArea("caves");
 ```
 
-### `GameState` Planet
-Below is an example of doing this for the current planet loaded into the `GameState` that contains a second game area called caves:    
-**Note:** Planet Screens and their game state information is expanded further below and [here](Planet-Transition).
-```java
-PlanetScreen currentPlanet = (PlanetScreen) ServiceLocator.getGameStateObserverService().getStateData("currentPlanet");
-currentPlanet.setCurrentArea("cave");
-```
+### The currently displayed planet
+In most instances you will not have a reference to the current planet, it is trivial however to change the displayed area of the currently shown `PlanetScreen` through the `GdxGame`.   
 
+An example is shown below by getting the current planet screen.   
 
-# Planet Disposal and Preservation
-These planet screens are designed to be stored inside the `GameState` for referral and as such they are not automatically disposed of when a new screen is set and must be manually cleared when they are no longer required so that planets can be transitioned back into without requiring a full recreation of their state.
-
-```java
+```java 
 GdxGame game = new GdxGame(); // Game that is being used (usually passed in as a parameter).
-PlanetScreen currentPlanet = new PlanetScreen(game, "Earth);
-game.setScreen(currentPlanet); // Load in Earth.
-
-PlanetScreen nextPlanet = currentPlanet.getNextPlanet();
-game.setScreen(nextPlanet); // Earth Screen has not been disposed yet.
-
-game.setScreen(currentPlanet); // Can return to Earth and will still be loaded.
-game.setScreen(nextPlanet);
-currentPlanet.clear(); // Trigger disposal of Earth and its assets.
+game.getScreen().setCurrentArea("caves");
 ```
 
 # Transitioning between planets either using the Space Map, return button, or manually whilst storing their state is outlined [here](Planet-Transition).
