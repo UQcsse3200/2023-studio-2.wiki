@@ -24,7 +24,12 @@ The tests will be conducted in a headless environment using a mock application i
 
 **Test Steps:**
 1. Call the `verifyAssetLoaded` method with known loaded and unloaded assets.
-2. Verify that the method correctly identifies loaded assets and asserts their presence.
+2. Verify that the method correctly identifies loaded asset Controls.png and asserts their presence.
+3. Dispose the assets after testing.
+
+
+<img width="490" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/81b3eade-efc7-4200-a8f5-691613469cb3">
+
 
 ## Mock Objects
 - `Application` (Mock): Used to simulate application behavior.
@@ -40,4 +45,4 @@ This test plan ensures that the `ControlsScreen` class, responsible for asset lo
 
 ## Contributors 
 
-- [Jival Kapoor](https://github.com/JivalX)
+- [Jival](https://github.com/JivalX)
