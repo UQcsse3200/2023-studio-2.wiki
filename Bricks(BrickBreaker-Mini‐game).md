@@ -7,7 +7,7 @@ The **final condition** for the game to finish is when you destroy all these bri
 
 <img width="200" alt="CameraBasic" src="https://github.com/UQcsse3200/2023-studio-2/assets/72340265/5b549ce1-9664-4450-8312-c67538b10ca4">
 
-### **Methods used for spawning the Bricks**
+## **Methods used for spawning the Bricks**
 
 ### Method to spawn all bricks together
 
