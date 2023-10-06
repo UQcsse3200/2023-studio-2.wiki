@@ -22,7 +22,7 @@ After pressing movement keys, the ship will lose fuel.
 
 <img width="482" alt="FlyShipAction" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/95bb57c1-5d64-4156-80c1-9891b1e69fa7">
 
-Pressing movement keys will trigger the fly() method, which will reduce fuel by 1 for each trigger.
+1. Pressing movement keys will trigger the fly() method, which will reduce fuel by 1 for each trigger.
 
 
 ## Components for collision
