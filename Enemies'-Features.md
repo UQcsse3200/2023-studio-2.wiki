@@ -248,7 +248,8 @@ The SpawnAttackTask takes in wait time, target entity and priority as parameters
 
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/24228470-bbe9-4494-8140-015b0ef39ba7
 
-
+## UML for the task interactions with enemies
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/113686544/deaefdbe-d5bb-4ae0-b1e8-858c894d2422)
 
 
 
