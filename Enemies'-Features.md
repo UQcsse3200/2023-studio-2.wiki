@@ -232,8 +232,9 @@ This task involves firing bullets in a sequential manner with incrementing angle
 <img align="center" width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/d608db3e-a910-4dd0-ab3a-b2b3b0d6af16">
 </p>
 
+#### Invisibility
 
-https://github.com/UQcsse3200/2023-studio-2/assets/138426092/3e9779fd-cd69-41c3-8a73-794cf759d453
+https://github.com/UQcsse3200/2023-studio-2/assets/138426092/38634e6c-ea95-4c96-ba8b-1c329f6657d2
 
 ## Summoner 
 This feature allows an enemy to sumons multiple enemies. It ill keep spawning more enemies unless itself is killed by the player.
