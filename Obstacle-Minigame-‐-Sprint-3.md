@@ -14,6 +14,9 @@ simpler testing purpose. Acceleration by default is 1.
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/79640786/5a6f0363-c4d1-4658-8403-d400699a83f5)
 
 ## Fuel Mechanic
+<img width="1247" alt="ship fuel indicator" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/7f8cdda5-a50a-4bda-a642-6fbe76752add">
+On the top left is the indicator for the amount of fuel and health left.
+
 
 ## Components for collision
 
