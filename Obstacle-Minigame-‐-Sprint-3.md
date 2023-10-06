@@ -1,4 +1,4 @@
-# Description
+# Summary
 
 1. Implemented Fuel, where each press of a movement button will reduce fuel by 1.
 2. Once Fuel runs out, the press of a button will not accelerate the ship. 
@@ -8,6 +8,7 @@
 once health goes below or equal to 0
 6. All space obstacle minigame entity creation moved to MinigameObjectFactory from ObstacleFactory in entities/factories.
 
+# Description
 
 ## Components for collision
 
