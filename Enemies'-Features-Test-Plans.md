@@ -79,3 +79,39 @@ Assert that the priority is -1.
 # Functionality Demonstrations
 
 https://github.com/UQcsse3200/2023-studio-2/assets/113686544/a3b75587-5d3c-46c3-9d9c-be777ec59ff1
+
+## Sprint 3
+
+For all Boss Functionality Demonstration, Please [click here](Enemy Wiki) and check out each respective Boss Attack.
+
+### Test Plan for SpawnAttackTask (Summoner Boss)
+
+- **Objective:** To ensure the task is spawning entities appropriately.
+- **Methodology:** Test through in-game testing.
+  - Do initial game test; Start `GdxGame`
+  - Walk to summoner enemy
+  - Ensure that summoner enemy initially spawns only 2 enemies.
+  - Kill one of the spawned enemies.
+  - Ensure that the summoner enemy spawns only 1 new enemy.
+  - Kill both of the spawned enemies.
+  - Ensure that only 2 new enemies are spawned.
+
+### Test Plan for God Task (Final Boss)
+
+- **Objective:** Spawn Final Boss, watch its attack functionality
+- **Methodology:** Test through in-game testing
+  - Specify in `Spawner.json` file for Final Boss to spawn; request for only one boss
+  - Start `GdxGame`
+  - Wait for boss to spawn on map, assuming the spawner already exists on map.
+  - Walk towards Final Boss, and see multiple projectiles firing out of boss
+  - Many Projectiles should be firing in a spiral shape.
+
+### Test Plan for Spray Task (Ranged Boss)
+
+- **Objective:** Spawn Ranged Boss, watch its attack functionality
+- **Methodology:** Test through in-game testing
+  - Specify in `Spawner.json` file for Ranged Boss to spawn; request for only one boss
+  - Start `GdxGame`
+  - Wait for boss to spawn on map, assuming the spawner already exists on map.
+  - Walk towards Ranged Boss, and see multiple projectiles firing out of boss
+  - 3 Projectiles should be firing periodically
