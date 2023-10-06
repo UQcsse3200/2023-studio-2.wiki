@@ -36,6 +36,14 @@ preventing the acceleration of the ship
 * The events will trigger relevant methods in ShipStatDisplay, which in turn will change the top left display of ship Stats
 
 ## Health and Collision Mechanics
+Ship will lose health when Hitbox Component of the ship collide with Hitbox component of the asteroid
+
+<img width="1250" alt="shipCollidelose" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/ec0fd661-4a01-4983-b127-b8f991c2597c">
+
+* In addition to losing health (health will reduce by 1 and label will display new text as shown above in Fuel Mechanics), a knockback effect will be
+applied to the ship, as can be seen in the image above.
+
+ 
 
 
 ## Components for collision
