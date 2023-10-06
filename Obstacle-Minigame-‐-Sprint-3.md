@@ -9,6 +9,7 @@ once health goes below or equal to 0
 6. All space obstacle minigame entity creation moved to MinigameObjectFactory from ObstacleFactory in entities/factories.
 
 # Description
+Stats such as fuel and health are modified in the ShipActions class
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/79640786/5a6f0363-c4d1-4658-8403-d400699a83f5)
 
 ## Fuel Mechanic
