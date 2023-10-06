@@ -10,7 +10,7 @@ once health goes below or equal to 0
 
 # Description
 Stats such as fuel and health are modified in the ShipActions class. Here, they are initialized to be fuel=20 and health=1 for 
-simpler testing purpose.
+simpler testing purpose. Acceleration by default is 1.
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/79640786/5a6f0363-c4d1-4658-8403-d400699a83f5)
 
 ## Fuel Mechanic
