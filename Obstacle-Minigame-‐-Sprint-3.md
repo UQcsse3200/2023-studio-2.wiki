@@ -18,6 +18,7 @@ simpler testing purpose. Acceleration by default is 1.
 On the top left is the indicator for the amount of fuel and health left.
 
 <img width="1250" alt="ship fuel indicator2" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/4f3649f7-bdf3-41e8-ac4b-c36c441b27d1">
+
 * After pressing movement keys, the ship will lose fuel.
 
 <img width="482" alt="FlyShipAction" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/95bb57c1-5d64-4156-80c1-9891b1e69fa7">
