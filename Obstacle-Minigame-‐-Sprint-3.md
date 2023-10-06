@@ -43,13 +43,16 @@ Ship will lose health when Hitbox Component of the ship collide with Hitbox comp
 * In addition to losing health (health will reduce by 1 and label will display new text as shown above in Fuel Mechanics), a knockback effect will be
 applied to the ship, as can be seen in the image above.
 
- 
+<img width="669" alt="asteroidentitycreafac" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/a0f61100-c3b2-42df-993e-712d80eb9d9e">
 
+* To have collision, the component SpaceCollideDamageComponent has to be added to the asteroid entities in the MinigameObjectFactory,
+with Hitbox Component and PhysicsComponent as prerequisites. 
+* When creating a new SpaceCollideDamageComponent, the layer for the Hitbox component to detect the Ship entity 
+has to be set to PhyiscsLayer.SHIP while the float number 0.5 is used to specify the knockback force
 
-## Components for collision
+<img width="627" alt="asteroidentitycolDetecc" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/1340b922-5b4f-4b33-bcf0-b890619553cc">
 
-1. SpaceCollideDamageComponent
-* Added to Asteroid Entities with Hitbox Component
-* Detect Hitbox with the specified physicsLayer, ideally the Ship entity with ShipActions component
-* Once collision with target Hitbox detected, obtain Ship Entity and triggers onCollisionStart to process collision actions
-* Calls ShipActions class's hit() to update health of Ship and apply a knockback by linearImpulses to the Ship entity
+* Once collision is detected, hitOnce method will be called and handle the collision interaction, including
+
+1. Calling the ship entity's ShipActions hit() method
+2. Apply a knockback force on the ship
