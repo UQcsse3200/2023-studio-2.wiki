@@ -17,6 +17,9 @@ simpler testing purpose. Acceleration by default is 1.
 <img width="1247" alt="ship fuel indicator" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/7f8cdda5-a50a-4bda-a642-6fbe76752add">
 On the top left is the indicator for the amount of fuel and health left.
 
+<img width="1250" alt="ship fuel indicator2" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/4f3649f7-bdf3-41e8-ac4b-c36c441b27d1">
+After pressing movement keys, the ship will lose fuel.
+
 
 ## Components for collision
 
