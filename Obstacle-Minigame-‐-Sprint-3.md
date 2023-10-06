@@ -26,6 +26,10 @@ On the top left is the indicator for the amount of fuel and health left.
 * Pressing movement keys will trigger the fly() method, which will reduce fuel by 1 for each trigger.
 * Once fuel reaches 0, the noFuel() method will be triggered instead
 
+<img width="541" alt="Newsprint3methods" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/52e4fea2-e15f-4f7a-a7a7-479339f3aae7">
+
+* noFuel() and other fuel/health update method will call their respective events
+
 
 ## Components for collision
 
