@@ -65,3 +65,4 @@ The `CompanionInventoryComponent` class is responsible for managing inventory an
 - `int getEquippedCooldown()`: Get the cooldown for the equipped weapon.
 - `void setEquippedCooldown(int coolDown)`: Set the cooldown for the equipped weapon.
 
+<img width="1335" alt="Screenshot 2023-10-10 at 9 57 48 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/62831255/89cfe8ca-f469-46c3-80c0-9d3b93996cd5">
