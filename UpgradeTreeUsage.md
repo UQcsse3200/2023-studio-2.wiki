@@ -78,6 +78,9 @@ _Note: Interactive, pan and zoom with the buttons located in the bottom right:_
 
 ```mermaid
 classDiagram
+    
+    UpgradeDisplay --|> Window
+
     class UpgradeDisplay {
         -WINDOW_WIDTH_SCALE: float
         -WINDOW_HEIGHT_SCALE: float
@@ -120,15 +123,6 @@ classDiagram
         +remove(): boolean
         +drawBackground(Batch, float, float, float): void
     }
-    UpgradeDisplay --|> Window
-
-    InputOverrideComponent
-    Entity
-    Label
-    WeaponConfigs
-    Skin
-    ToolsConfig
-    StructureToolPicker
 
     class UpgradeNode {
         +getChildren(): List<UpgradeNode>
@@ -141,46 +135,42 @@ classDiagram
         +getNodeCost(): int
         +getParent(): UpgradeNode
     }
-    ShapeRenderer
-    ServiceLocator
-    Table
-    Tooltip
-    TextButton
-    ImageButton
-    Image
-    Batch
+
     class UpgradeTree {
         +subtractMaterials(int): void
         +isWeaponUnlocked(String): boolean
         +getMaterials(): int
         +unlockWeapon(String): void
     }
-    WeaponConfig
-    ToolConfig
+    
+    class WeaponConfigs {
+
+    }
+    class ToolConfigs {
+
+    }
+    
     class InventoryComponent {
         +getEquippedWeapons(): ArrayList<WeaponType>
         +replaceSlotWithWeapon(SlotType, WeaponType): void
     }
     
-    UpgradeDisplay --> InputOverrideComponent
-    UpgradeDisplay --> Entity
-    UpgradeDisplay --> Label
-    UpgradeDisplay --> WeaponConfigs
-    UpgradeDisplay --> Skin
-    UpgradeDisplay --> ToolsConfig
-    UpgradeDisplay --> StructureToolPicker
-    UpgradeDisplay --> UpgradeNode
-    UpgradeDisplay --> ShapeRenderer
-    UpgradeDisplay --> ServiceLocator
-    UpgradeDisplay --> Table
-    UpgradeDisplay --> Tooltip
-    UpgradeDisplay --> TextButton
-    UpgradeDisplay --> ImageButton
-    UpgradeDisplay --> Image
-    UpgradeDisplay --> Batch
-    UpgradeDisplay --> UpgradeTree
-    UpgradeDisplay --> WeaponConfig
-    UpgradeDisplay --> ToolConfig
-    UpgradeDisplay --> InventoryComponent
+    class Entity {
 
+    }
+
+    class FileLoader {
+
+    }
+
+    UpgradeDisplay o-- UpgradeNode: uses
+    UpgradeDisplay o-- FileLoader: loads weapon/tool configs
+    UpgradeNode o-- UpgradeTree: interacts
+    FileLoader "1" o-- "*" WeaponConfigs
+    FileLoader "1" o-- "*" ToolConfigs
+    UpgradeDisplay *-- Entity: uses
+    Entity *-- InventoryComponent: has
+    Entity *-- UpgradeTree: has
+    Component <|-- InventoryComponent
+    Component <|-- UpgradeTree
 ```
