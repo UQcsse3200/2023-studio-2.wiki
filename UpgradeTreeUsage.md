@@ -163,14 +163,14 @@ classDiagram
 
     }
 
-    UpgradeDisplay o-- UpgradeNode: uses
-    UpgradeDisplay o-- FileLoader: loads weapon/tool configs
-    UpgradeNode o-- UpgradeTree: interacts
+    UpgradeDisplay "1" o-- "1..*" UpgradeNode: uses
+    UpgradeDisplay "*" o-- "1" FileLoader: loads weapon/tool configs
+    UpgradeNode "*" o-- "1" UpgradeTree: interacts
     FileLoader "1" o-- "*" WeaponConfigs
     FileLoader "1" o-- "*" ToolConfigs
-    UpgradeDisplay *-- Entity: uses
-    Entity *-- InventoryComponent: has
-    Entity *-- UpgradeTree: has
+    UpgradeDisplay "1" *-- "1" Entity: uses
+    Entity "*" *-- "1" InventoryComponent: has
+    Entity "*" *-- "1" UpgradeTree: has
     Component <|-- InventoryComponent
     Component <|-- UpgradeTree
 ```
