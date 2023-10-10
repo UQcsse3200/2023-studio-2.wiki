@@ -18,19 +18,57 @@ Powerup assets were sourced from a [free asset pack](https://merchant-shade.itch
 
 When a player approaches a powerup and presses the `F` key, the following effects will apply:
 
+### Base Powerups
+
+Base powerups are only obtainable by picking them up when they are dropped after defeating an enemy.
+
 <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/383e0305-de28-451d-8bfa-11e8bd93118a" width=2.5% height=2.5%>`Health Powerup:` Restores the player to total health.
 
 <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/88120f1c-6c0a-4e69-a43b-ca95a751b814" width=2.5% height=2.5%>`Movement Powerup:` Increases the player's default movement speed by **66%** for **1.5** seconds.
 
+### Craftable Powerups
+
+These powerups provide an advancement to the gameplay whcih can only be obtained by crafting them in the laboratory done by your companion.
+
 <img src="https://github.com/UQcsse3200/2023-studio-2/blob/main/source/core/assets/images/powerups/extra_life.png" width=2.5% height=2.5%>`Extra Life Powerup:` Increases the number of players' lives by 1, unless the number of players lives is already 4 (max amount allowed).
+
+Required Materials:
+
+- <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/383e0305-de28-451d-8bfa-11e8bd93118a" width=2.5% height=2.5%>`Health Powerup:` 4
 
 <img src="https://github.com/UQcsse3200/2023-studio-2/blob/main/source/core/assets/images/powerups/double_cross.png" width=2.5% height=2.5%>`Double Cross:` Picks a random enemy to fight for the player for 12 seconds.
 
+Required Materials:
+
+- <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/383e0305-de28-451d-8bfa-11e8bd93118a" width=2.5% height=2.5%>`Health Powerup:` 2
+
+- <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/88120f1c-6c0a-4e69-a43b-ca95a751b814" width=2.5% height=2.5%>`Movement Powerup:` 2
+
 <img src="https://github.com/UQcsse3200/2023-studio-2/blob/main/source/core/assets/images/powerups/double_damage.png" width=2.5% height=2.5%>`Double Damage:` Doubles damage dealt by the player for 12 seconds.
+
+Required Materials:
+
+- <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/88120f1c-6c0a-4e69-a43b-ca95a751b814" width=2.5% height=2.5%>`Movement Powerup:` 4
 
 <img src="https://github.com/UQcsse3200/2023-studio-2/blob/main/source/core/assets/images/powerups/snap.png" width=2.5% height=2.5%>`Snap:` Eliminates half of the enemies present on the map.
 
+Required Materials:
+
+- <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/383e0305-de28-451d-8bfa-11e8bd93118a" width=2.5% height=2.5%>`Health Powerup:` 4
+
+- <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/88120f1c-6c0a-4e69-a43b-ca95a751b814" width=2.5% height=2.5%>`Movement Powerup:` 4
+
 <img src="https://github.com/UQcsse3200/2023-studio-2/blob/main/source/core/assets/images/powerups/temp_immunity.png" width=2.5% height=2.5%>`Immunity:` Grants player immunity from any damage for 6 seconds.
+
+Required Materials:
+
+- <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/383e0305-de28-451d-8bfa-11e8bd93118a" width=2.5% height=2.5%>`Health Powerup:` 3
+
+- <img src="https://github.com/UQcsse3200/2023-studio-2/assets/94519823/88120f1c-6c0a-4e69-a43b-ca95a751b814" width=2.5% height=2.5%>`Movement Powerup:` 2
+
+## Crafting
+
+Crafting is a feature that allows the player to access craftable powerups that are more advanced and used further into the gameplay.
 
 # Usage
 
