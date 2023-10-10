@@ -28,3 +28,6 @@ Textures used for powerup buttons and background elements are loaded dynamically
 
 # Conclusion
 The CompanionInventoryDisplay, with its sophisticated input handling and dynamic updates, enhances the overall gameplay experience by providing players with a visually appealing and responsive companion powerup inventory interface. Developers can leverage the class to create immersive games with interactive inventory management features.
+<img width="1440" alt="Screenshot 2023-10-10 at 9 54 28 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/62831255/6c77794a-d13b-4c0c-aace-411cfdb63e66">
+
+
