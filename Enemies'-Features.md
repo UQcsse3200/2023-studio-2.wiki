@@ -13,7 +13,50 @@ Enemies can also have two different behaviours:
 
 # How to spawn enemies
 
+1. **Decide on Enemy Look and Name**:
+
+   - **Look**: Decide on the appearance or sprite of your enemy.
+   - **Name**: Choose a name for your enemy. For example:
+     - Look: [Image Sample]
+     - Name: Necromancer
+
+2. **Create Spritesheet**:
+
+   - Create a spritesheet for your enemy with both a PNG image and an atlas file.
+   - Create a new folder in the "images" directory with the name of your enemy. For example:
+     - Create a folder named "Necromancer" under "images" so that the directory becomes "images/Necromancer."
+     - <img width="300" alt="Screenshot 2023-10-11 at 7 02 16 pm" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/56939bb4-e092-4fef-bca7-4e2de7a35536">
+
+
+3. **Define Enemy Stats and Behavior in enemy.json**:
+
+   - Configure your enemy's stats, type, and behavior in the "enemy.json" file. This step defines your enemy's characteristics and abilities.
+   - <img width="300" alt="Screenshot 2023-10-11 at 6 45 05 pm" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/9c301a5b-3972-4c9e-b19e-db9aebe32507">
+
+
+4. **Add Atlas Path to main.json**:
+
+   - Include the path to your enemy's atlas file in the "main.json" file for the levels where you want to spawn your enemy. For instance, if you want to add the Necromancer to the Earth level, update the relevant section in "levels/earth/main_area/main.json."
+   - <img width="300" alt="Screenshot 2023-10-11 at 6 55 47 pm" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/b150a869-236f-4d1d-aeac-a5104481aa10">
+
+5. **Spawn the Enemy via Spawner**:
+
+   - To spawn your enemy in the game, you'll use a spawner entity placed on the map. Spawners are configured in the level's configuration files.
+   - Access the "spawners.json" file for the specific level where you want to spawn your enemy. In the example, the Necromancer is added to "levels/earth/main_area/entities/spawners.json."
+
+  
+   - <img width="300" alt="Screenshot 2023-10-11 at 6 50 42 pm" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/1144dbde-b66f-411b-b25d-db16a9b483a5">
+
+
+   - In the spawners configuration, you can specify three types of enemies to spawn per wave in order. Adjust the quantity of each enemy by modifying the number next to its name.
+
+This process allows you to customize and spawn enemies in your game world.
+
 # Enemy functionalities
+
+## Dropping Mechanic (Sprint 2)
+At death enemy entity drop a random power potion.
+https://github.com/UQcsse3200/2023-studio-2/assets/138426092/8fa3407f-19f5-49aa-a826-eb187dfee554
 
 ## Animations
 
@@ -25,7 +68,7 @@ The followings are some examples on animation sequence for base melee enemy:
 </p>
 To achieve a moving image, the animator components were set to loop through this sequence at 0.05 - 0.3f/second.
 
-### Invisibility
+### Invisibility (Sprint 4)
 
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/38634e6c-ea95-4c96-ba8b-1c329f6657d2
 
@@ -77,6 +120,7 @@ Bullets:
 
 
 ## Tasks
+
 ### Task interactions (Sprint 3)
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/113686544/deaefdbe-d5bb-4ae0-b1e8-858c894d2422)
 
@@ -126,7 +170,6 @@ Boss Special Attack
 Release one instances of projectiles, where all directionality of projectiles are predetermined through calculations to form a circle.
 
 Example: Calculating direction for all projectiles (SpecialAttackTask)
-
 <p align="left">
 <img align="center" width="600" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/b6e26f95-db0e-441b-b869-24d8dd2bdad4">
 </p>
@@ -142,18 +185,18 @@ This task replaces the current chase task where enemy fire bullets that split an
 
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/20c02012-f308-4b1d-a397-7f79d5f63595
 
-### Spawn task:
+### Spawn task (Sprint 3):
 The spawnTask takes in target entity as its sole parameter when being initialized. This will be the target for entities spawned within the task. The task then spawns in enemies using the spawnEnemy function. This function can take in 0, 1 or 2 entities as parameters. The function then takes the entities and spawns them either to the left or right of the owner entity.
 <p align="center">
 <img align="center" width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/e4882c46-e27b-4346-b3ae-82df326a133b">
 </p>
 
-### Spawn Attack Task:
+### Spawn Attack Task (Sprint 3):
 The SpawnAttackTask takes in wait time, target entity and priority as parameters. The wait time is the time to wait between spawning entities.  The target is the target entity to use when spawning in the additional entities. And the priority is the priority of the task. The task maintains an array list containing all entities which have been spawned using the SpawnAttackTask. The entities are created and added to the list then passed on to the SpawnTask which handles spawning the entities into the game. Once the maximum number of entities has been spawned (currently 2), the task constantly checks and removes all dead entities from the list. If the list then contains less the maximum number of entities, a new one will be created, added to the list and spawned in.
 
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/24228470-bbe9-4494-8140-015b0ef39ba7
 
-### God task:
+### God task (Sprint 3):
 This task involves firing bullets in a sequential manner with incrementing angles to create a spiraling effect. 
 
 <p align="center">
@@ -162,7 +205,9 @@ This task involves firing bullets in a sequential manner with incrementing angle
 
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/73e5418d-9f3d-4bd9-a53a-47a0a0e92700
 
-## Boss PTE: Knight
+# Enemy Wiki
+
+## Boss PTE: Knight (Sprint 2)
 
 <table style="width:100%"align="center" >
   <tr>
@@ -179,19 +224,18 @@ https://github.com/UQcsse3200/2023-studio-2/assets/138426092/73e5418d-9f3d-4bd9-
 
   </tr>
 </table>
-Animations for all new enemies sprites are rendered the same as the base enemy. 
 
-## Range PTE
+## Range PTE: Necromancer (Sprint 3)
 <p align="center">
 <img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/8d2ea541-7445-46e7-91a4-e4a68bfe7a08">
 </p>
 
-## Melee DTE: RoboMan
+## Melee DTE: RoboMan (Sprint 2)
 <p align="center">
 <img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/140381186/eacdd8e1-c078-4761-b57f-712e33fe98c1">
 </p>
 
-## Final boss Guardian 
+## Final boss: Guardian (Sprint 3)
 
 <table style="width:100%"align="center" >
   <tr>
@@ -206,11 +250,10 @@ Animations for all new enemies sprites are rendered the same as the base enemy.
   </tr>
 </table>
 
-## Melee (Chain)
+## Melee PTE: Chain (Sprint 3)
 <p align="center">
 <img align="center" width="800" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/138a5af8-62c3-4e52-9598-defb6de01fc2">
 </p>
-
 
 # Future Development
 - bug fixes
