@@ -17,7 +17,8 @@ Enemies can also have two different behaviours:
 
    - **Look**: Decide on the appearance or sprite of your enemy.
    - **Name**: Choose a name for your enemy. For example:
-     - Look: [Image Sample]
+     - Look: 
+     - <img align="center" width="900" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/8d2ea541-7445-46e7-91a4-e4a68bfe7a08">
      - Name: Necromancer
 
 2. **Create Spritesheet**:
@@ -33,13 +34,18 @@ Enemies can also have two different behaviours:
    - Configure your enemy's stats, type, and behavior in the "enemy.json" file. This step defines your enemy's characteristics and abilities.
    - <img width="300" alt="Screenshot 2023-10-11 at 6 45 05 pm" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/9c301a5b-3972-4c9e-b19e-db9aebe32507">
 
+4. **Add your new enemy to the EnemyName enum for config selection**:
 
-4. **Add Atlas Path to main.json**:
+   - Add your name enum to the class constructor and the getter function for string selection of your name enum.
+
+   - <img width="300" alt="Screenshot 2023-10-11 at 7 12 19 pm" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/a8dd4b31-f4bd-48fe-bef7-47baaebd9121">
+
+5. **Add Atlas Path to main.json**:
 
    - Include the path to your enemy's atlas file in the "main.json" file for the levels where you want to spawn your enemy. For instance, if you want to add the Necromancer to the Earth level, update the relevant section in "levels/earth/main_area/main.json."
    - <img width="300" alt="Screenshot 2023-10-11 at 6 55 47 pm" src="https://github.com/UQcsse3200/2023-studio-2/assets/113686544/b150a869-236f-4d1d-aeac-a5104481aa10">
 
-5. **Spawn the Enemy via Spawner**:
+6. **Spawn the Enemy via Spawner**:
 
    - To spawn your enemy in the game, you'll use a spawner entity placed on the map. Spawners are configured in the level's configuration files.
    - Access the "spawners.json" file for the specific level where you want to spawn your enemy. In the example, the Necromancer is added to "levels/earth/main_area/entities/spawners.json."
