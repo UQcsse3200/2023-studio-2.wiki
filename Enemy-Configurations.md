@@ -22,7 +22,7 @@ This documentation outlines the types of enemies present in different map levels
 
 
 
-## Level 2: Lush
+## Level 2: Fire
 | Name      | Enemy Type         | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
 |-----------|--------------------|----------------------------|--------|-------------|-------|-------------|----------------|
 |  Ghost    | MeleePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/d5ede0fa-edce-4973-8b26-17c40f59aff3) | TBA  | TBA          | TBA   | TBA     | N/A            |  
@@ -36,7 +36,7 @@ This documentation outlines the types of enemies present in different map levels
 | RoboMan   | MeleePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/c7f4d8f4-365b-4929-809f-e812cd4b0593)  | 20  | 5          | 0.8  | TBA     | N/A            |
 | Knight| BossMelee               |![NightBorne_attack](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/b80e1cda-e33a-4a76-8020-09a61269c5de)     | TBA| TBA          | TBA   | TBA     | TBA     |
 
-## Level 4: Fire
+## Level 4: Lush
 | Name      | Enemy Type         | Sprite                     | Health | Base Attack | Speed | Sound       | Special Attack |
 |-----------|--------------------|----------------------------|--------|-------------|-------|-------------|----------------|
 | RoboMan   | MeleePTE           | ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/c7f4d8f4-365b-4929-809f-e812cd4b0593)     | 20  | 5          | 0.8  | TBA     | N/A            |
