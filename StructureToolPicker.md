@@ -2,38 +2,33 @@ See also [Components](./Components), [Tool](./Tool)
 
 The structure tool picker is a UI component which can be used to select a structure tool. When a structure tool is selected, it can perform an interaction at a given grid position within the map. Available tools are defined within the `structure_tools.json` config file and must have a corresponding class inheriting from `Tool`.
 
-Tools can be given a required level which will prevent it being shown as an option unless the `StructureToolPicker`'s level is greater than or equal to the tools level. This can be defined within the [config file](#config) and allows for progression through the game.
+Tools can be unlocked via the Upgrade Tree. This allows for progression throughout the game. See [here](../upgrade-tree) for more information about the Upgrade Tree.
 
 # User Instructions
-To use the Tool Picker in game, you must first select the hammer in the players inventory. You can do this by pressing 3.
+To use the Tool Picker in game, you must first select the hammer in the players inventory by either clicking the button on the right hand side of the screen or pressing H.
 
-Once the hammer is selected, you can then press T to show the picker UI.
+Once the hammer is selected, you should then see all your available structures and tools in the hotbar down the bottom of the screen. You can either click on the buttons or press the associated number key to select each tool.
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/a3b5a16f-282c-401c-8023-169fc9a9e536)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/1eaf4699-7f59-4721-97e6-6526d3793449)
 
-Click on one of the buttons to select the tool.
+Only the extractor and heal tool are unlocked at the beginning of the game.
 
 Once a tool has been selected you may click on a map tile to interact with it.
 
-You may upgrade the Tool Pickers level by upgrading the hammer item. This can be done at the upgrade box.
+To unlock more tools, you must navigate to the Upgrade Tree.
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/c2584478-5638-4bba-8e1f-06ad4cc575fe)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/71213cda-3213-43e5-a957-34c68a5628d0)
 
-Click on the upgrade for the hammer item.
-
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/49e9e5f4-1f16-430a-8d2b-af3bdeb9cd82)
-
-Now you will have an upgraded selection of tools.
-
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/63951256/791f5d95-536c-4694-8f87-f64dad9bb6fe)
-
-The current tools, from left to right, are:
+The list of tools available are:
+- Dirt Wall Tool which is used to place dirt walls.
 - Stone Wall Tool which is used to place stone walls.
 - Turret Tool which is used to place turrets.
-- Dirt Wall Tool which is used to place dirt walls.
-- Extractor Tool which is used to place extractors.
-- Gate Tool which is used to place gates
+- Advanced Turret Tool which is used to place advanced turrets.
+- Extractor Tool which is used to place extractors on fissures.
+- Gate Tool which is used to place gates.
 - Heal Tool which is used to heal damaged structures.
+- Landmine Tool which is used to place landmines.
+- Explosive Barrel Tool which is used to place explosive barrels.
 
 
 
