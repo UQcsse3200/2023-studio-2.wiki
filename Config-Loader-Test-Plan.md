@@ -23,36 +23,50 @@ utilsMock and fileLoaderMock need to be closed as they are mocking static classe
 # Tests
 - `loadNewValidGame()`
     - Attempts to load a non-existent game (therefore using the default game) successfully
-- `loadSavedGame()`
-    - Attempts to load a saved game successfully
+- `loadSavedGameFiles()`
+    - Attempts to load a saved game that uses all components from the save directory successfully
 - `loadInvalidGameFile()`
     - Attempts to load an invalid game file and throws the correct error
 - `loadInvalidGamestateFile()`
     - Attempts to load an invalid game (due to an invalid gamestate) and throws the correct error
 - `loadInvalidGameAssetsFile()`
     - Attempts to load an invalid game (due to an invalid assets file) and throws the correct error
+- `loadSavedGameFileWhenExists()`
+    - Attempts to load a valid game file when the rest of the files are not saved.
+- `loadSavedGameStateWhenExists()`
+    - Attempts to load a valid gamestate when the rest of the files are not saved.
+` `loadSavedAssetsWhenExists()`
+    - Attempts to load a valid assets when the rest of the files are not saved.
 - `loadNewLevel()`
     - Attempts to load a non-existent level (therefore using the default level) successfully. This test loads a mocked test level and not production levels.
 - `loadSavedLevel()`
-    - Attempts to load a saved level successfully.
-- `loadInvalidSaveLevel()`
+    - Attempts to load a saved level successfully.- `loadInvalidSaveLevel()`
     - Attempts to load an invalid saved level and throws the correct error
-- `loadNewMapDirectory()`
-    - Attempts to load a non-existent map directory (therefore using the default) successfully.
-- `loadInvalidSavedMapDirectory()`
+- `loadInvalidLevel()`
+    - Attempts to load a non-existent level (therefore using the default level) successfully. This test loads a mocked test level and not production levels.
+- `loadInvalidSavedLevel()`
+    - Attempts to load a saved level successfully.
+- `loadValidNewMapDirectory()`
+    - Attempts to load a valid map directory with the correct error.
+    - Note: not able to be tested as we were unable to mock the ConfigLoader.loadEntities.
+- `loadInvalidNewMapDirectory()`
     - Attempts to load an invalid map directory with the correct error.
+    - Note: not able to be tested as we were unable to mock the ConfigLoader.loadEntities.
 - `LoadValidSaveMapDirectory()`
     - Attempts to load a valid saved map directory successfully.
-- `LoadInvalidSaveMapDirectory()`
-    - Attempts to load an invalid saved map directory with the correct error.
+- `LoadSaveMapDirectoryInvalidFile()`
+    - Attempts to load an invalid saved map directory (due to an invalid file) with the correct error.
+- `LoadSaveMapDirectoryInvalidFile()`
+    - Attempts to load an invalid saved map directory (due to an invalid entities file) with the correct error.
 - `loadEntityFromFolder()`
     - Attempts to load an entity from a folder correctly
+    - Note: not able to be tested as we were unable to mock Gdx.files correctly
 - `loadEntitiesFromFolder()`
     - Attempts to load multiple entities correctly
+    - Note: not able to be tested as we were unable to mock Gdx.files correctly
 - `loadInvalidEntityFromFolder()`
     - Attempts to load an invalid entity from a folder with the correct error.
-- `loadInvalidEntityPath()`
-    - Attempts to load an invalid entity with an incorrect path, with the correct error.
+    - Note: not able to be tested as we were unable to mock Gdx.files correctly
 - `loadValidConfigFile()`
     - Attempts to load a valid config file of arbitrary output class and ensure valid output.
 - `loadInvalidConfigFile()`
