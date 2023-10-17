@@ -1,6 +1,6 @@
 See also [StructureToolPicker](https://github.com/UQcsse3200/2023-studio-2/wiki/StructureToolPicker).
 
-`Tool` is an abstract class which can be inherited to create a new tool for the `StructureToolPicker`. `Tool` stores the cost associated with the tool. This could be a charge per use, a charge per structure placed, or any other charge in line with the requirements of the tool. It also defined an abstract function `interact(Entity player, GridPoint2 position)` which is called by `StructureToolPicker` when the tool is selected and interacted with.
+`Tool` is an abstract class which can be inherited to create a new tool for the `StructureToolPicker`. `Tool` stores the cost associated with the tool. This could be a charge per use, a charge per structure placed, or any other charge in line with the requirements of the tool. It also defined an abstract function `interact(Entity player, GridPoint2 position)` which is called by `StructureToolPicker` when the tool is selected and interacted with. `Tool` also stores a range, which limits the range from the player entity in which interact may be called and succeed.
 
 # Usage
 To create a new tool, you should first include and inherit from `Tool`. You must implement the abstract interact function in this subclass. You must also implement a public constructor, although this can just call the parents constructor.
