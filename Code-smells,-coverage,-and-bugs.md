@@ -11,6 +11,9 @@ By analysing our Studio's codebase on Sonarcloud, we noticed that we had many po
 - This commit addressed code smells in multiple classes created by various teams in the Studio.
 - Although the purpose of this commit was primarily to address bug fixes, some code smells were inadvertently fixed during the process.
 
+[Pull #504: Minor Code smells addressed](https://github.com/UQcsse3200/2023-studio-2/pull/504/commits/80f392008599660c56893ca4f3edf32ab859fbdc):
+- This commit addressed code smells in multiple classes created by various teams in the Studio.
+
 ## Code Coverage
 
 Testing is vital to ensure all components work as expected. Our team identified bugs first hand, and also identified and addressed them through the use of Sonarcloud. This was done to ensure the final product was polished, and we are providing the user the best possible experience with the code we've produced.
