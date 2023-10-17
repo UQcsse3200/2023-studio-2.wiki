@@ -28,3 +28,7 @@ To enable the user to have a seamless experience with the end game, our team ide
 - This commit addressed 20 Sonarcloud-identified bugs over 14 classes created by multiple teams within the Studio.
 - One notable instance was when SonarCloud identified a recurring problem related to the frequent use of `new Random()` in our code. By repeatedly creating a new instance of `Random`, we inadvertently introduced potential bugs due to the nature of random number generation. Specifically, Random was used in such a way that random number-generated seeds could be deterministic - which goes against the goal of generating a random number.
 - SonarCloud flagged other minor potential bugs which were addressed within the commit, such as no/poor type casting, switch statements with no exit, and null checks
+
+### VisualVM
+
+todo
