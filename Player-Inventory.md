@@ -63,22 +63,35 @@ Displays a UI hotbar interface on the current equipped melee, ranged and buildin
 
 * updateInventory: Updates Inventory.
 
-## Future Directions
-
-* Implementation of HUD for inventory.
-
 ## Inventory Display UI
-### Initial design inspiration
+### Sprint 3:
+#### Initial design inspiration
 
 _Game: Counter Strike: Global Offensive_
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/bb905051-7524-417b-a03c-e31c5c244f8f)
 
-### Final Sprint 3 Design
+#### Final Sprint 3 Design
 
 _Note: updated as of 29/09/2023_
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/66c5aa7f-8d1b-4343-a06c-56d540cb8749)
+
+### Sprint 4:
+
+#### Unlocked items Hotbar
+
+From the Sprint 3 iteration of the Hotbar, there were found to be a few drawbacks. One of which was that the user had no clear idea of what items they had unlocked. The user was required to visit the upgrade menu to see what they currently have unlocked. Additionally, the user could only swap between items currently equipped in the respective slot. To allow the user to have a seamless experience, we adhered to UX design principles such as visibility. In collaboration with Team 7, we implemented an unlocked items hotbar, which was inspired by popular existing solutions such as Minecraft or Terraria. The Hotbar is located centrally at the bottom of the screen and allows the user to see/switch to their items as soon as they're unlocked. This was implemented with an Observer design pattern, with the concrete observer being the Hotbar UI, and the subject being the Upgrade Tree, which notifies the Hotbar of any changes (new unlocks).
+
+_Inspiration; [Minecraft hotbar](https://cdn140.picsart.com/318286813310211.png)_
+
+<img src = "https://github.com/UQcsse3200/2023-studio-2/assets/94519823/a04523c0-6521-4718-add4-38eef3b6538c" width="413">
+
+
+_Sprint 4 Implementation: Ranged weapons equipped_
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/efa31864-0f14-41bf-aa36-7bdde71741f8)
+
 
 ## Testing plan
 `PlayerInventory` and `PlayerInventoryDisplay` have been tested in accordance with the [Player Inventory Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Inventory-Testing-Plan)
