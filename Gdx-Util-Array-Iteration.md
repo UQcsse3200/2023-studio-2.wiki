@@ -18,7 +18,7 @@ Once again this all sounds very nice and helpful, however, there is a major cave
 The iterator returned by iterator() is always the same instance, allowing the Array to be used with the enhanced for-each (for( : )) syntax without creating garbage. Note however that this differs from most iterable collections! It cannot be used in nested loops, else it will cause hard to find bugs.
 `  
  
-Instantly there arises an issue. Nested iterators are now no longer implementable, sure they can be done however it will never work as intended, not every usage will cause a crash but it is very common and either way there will be unintended consequences for it.    
+Instantly there arises an issue. Nested iterators are now no longer implementable, sure they can be done however it won't work as intended, not every usage will cause a crash but it is very common and either way there will be unintended consequences for it.    
 
 If one is not careful to read the documentation correctly, or appropriately understand what they are doing, or how their code could be used it is easy to fall into this trap. In fact, the base game code given for CSSE3200 makes this very mistake.
 
