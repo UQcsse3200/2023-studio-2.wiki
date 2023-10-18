@@ -39,8 +39,9 @@ Extractors come in various models, each with its specifications, efficiency rate
 
 Players can invest collected resources into upgrading extractors, improving their performance, repair capabilities, and resource yield. Upgrades may include enhanced automation, faster repair rates, and increased resource capacity.
 
-## Extractor Design
+## Extractor Control Flow
 Extractors follow the below sequence on each update diagram, potentially spawning popup components.
+This is triggered entirely by adding the production component to the extractor, which can be found documented [Here](https://github.com/UQcsse3200/2023-studio-2/wiki/Resources).
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/20262666/7584e563-4285-420f-8082-e472c1e2aee1)
 
 
