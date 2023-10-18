@@ -2,6 +2,8 @@
 ## A guide to GDX Collections iterators, their pitfalls, and what you can do.
 **by Henry Batt**
 
+***
+
 This documentation is on Collections in the GDX framework, specifically the Array, and specifically their iterators, however it will cover the whole suite of collections.     
 
 Whilst it is written primarily with the focus on arrays this documentation will cover the core foundation, which is applicable to all Gdx Util Collections.     
@@ -158,8 +160,4 @@ I will say however that depending on which solution is used, it should be clearl
 Regardless, this bug should definitely be fixed in the base game engine used for this course as it is just a disaster waiting to happen either by using the LibGDX array as intended, regardless of how silly it might be, using a different array-based data structure, or circumventing the feature using the `allocateIterators`. 
 
 If the approach taken is one of the first 2, it should be explicitly outlined in the provided course documentation about this feature because the likelihood of students reading the LibGDX documentation themselves is low. This is especially important if the Array is still used and its implementation is just fixed, as they potentially will not realise that this standard operation of most iterables is forbidden in LibGDX. Of course, circumventing this feature will prevent this issue entirely, with the trade-off of changing the default behaviour of LibGDX.
-
-
-
-
 
