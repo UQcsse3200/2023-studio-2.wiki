@@ -82,6 +82,19 @@ The InvisibilityComponent is a class in our game that provides invisibility func
 
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/38634e6c-ea95-4c96-ba8b-1c329f6657d2
 
+#  targetComponent Class
+
+The `targetComponent` class is a component that manages the targeting and behavior of enemy NPCs within a game. It is responsible for updating the targets and behaviors of these NPCs based on the specified configuration and AI tasks.
+
+# Methods
+```java
+public void create()
+public void updateTargets()
+```
+The create method is used to initialize the targetComponent by adding an event listener to reevaluate and update the targets.
+The updateTargets method is responsible for updating the targets of the enemy NPCs. It disposes of the current AI component and retrieves a list of target entities based on their HitboxComponent. It then assigns specific behaviors to each of these target entities using the EnemyFactory.enemyBehaviourSelector method.
+
+
 ### Directional Animations (Sprint 2)
 Player position dictates the direction that the enemy is facing. This applies for chasing, attacking and standing animation. The new animation controllers loop through different sequences for both left and right motions to give the effect that the enemy is actively tracking the player. 
 <p align="center">
