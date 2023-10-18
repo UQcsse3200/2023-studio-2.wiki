@@ -1,6 +1,6 @@
-# The Gdx Utils Array
+# The Gdx Util Collections
 
-This documentation is on Collections in the GDX framework, specifically the Array, however it will cover the whole suite of collections.     
+This documentation is on Collections in the GDX framework, specifically the Array, specifically their iterators, however it will cover the whole suite of collections.     
 Whilst it is written primarily with the focus on arrays this documentation will cover the core foundation, which is applicable to all Gdx Util Collections.
 The official Gdx documentation is [here](https://libgdx.com/wiki/utils/collections) and will be referenced amongst other things.
 
