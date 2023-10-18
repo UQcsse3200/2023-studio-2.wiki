@@ -103,7 +103,9 @@ To validate the correct behavior of the `InventoryDisplayComponent` class ensuri
 
 ## **Visual Testing**
 
-### **1: Basic UI Rendering Tests**
+### Sprint 3:
+
+#### **1: Basic UI Rendering Tests**
 1. Upon launching the game, verify the hotbar visually renders all equipped weapons correctly in the UI.
 2. Ensure weapon buttons display appropriate weapon images and names.
 3. Check that the table layout and spacing between buttons are appropriate, without overlapping or misalignment.
@@ -113,7 +115,7 @@ _Example: Inventory UI showing weapon buttons_
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/d39cb39b-1b7e-4450-a8fc-078774ab88c8)
 
-### **2: Interaction and Updates**
+#### **2: Interaction and Updates**
 1. Interact (`MOUSE1`) with the weapon buttons to change the equipped weapon.
 2. Ensure that the previously white button turns grey, and the selected button turns white.
 4. Equip different weapons using another method such as keyboard inputs `1`, `2`, or `3`, then validate that the UI updates correctly.
@@ -123,3 +125,55 @@ _Example: Interacting with a weapon button_
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/b5dc780d-f3fc-492b-adec-7f48ba9df19f)
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/2cdeb509-7240-4d75-b911-310e3ce6a02b)
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/b34148b2-06a3-4e82-9d00-e6329ed5040d)
+
+### Sprint 4:
+
+#### **3: Ensure the unlocked items hotbar draws on the screen correctly**
+1. Load into the game, and ensure Test 1 passes.
+2. Ensure, and observe the unlocked items hotbar positioned centrally at the bottom of the screen displays the default `WRENCH` melee item.
+3. Click on any other slot on the right-hand side of the screen; for example, the building hammer.
+4. Observe the unlocked items hotbar is updated and correctly displays an extractor and heal tool.
+
+_Step 2 visualised_
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/510cb239-f0e8-431e-b225-081240d6130d)
+
+
+_Step 4 visualised_
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/acdfe68a-b557-4baa-b275-430b132294b4)
+
+
+#### **4: Unlocked items hotbar updates with slot change**
+1. Load into the game, select the building hammer by clicking it or pressing `H`, then select and place an extractor on the green Nebulite fissure:
+
+
+_Nebulite Fissure located to the right of spawn_
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/93014fe5-f482-4098-8f4f-17c83beaaf78)
+
+2. Open the upgrade tree by pressing `U`, and purchase a `Bluemerang` by clicking the cost button once you have 275 Nebulite from the placed extractor.
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/3f98397d-6103-48c7-ae63-7f3071d0d199)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/11de1129-f66b-489e-86fe-a7178ce603b6)
+
+3. Click the `Bluemerang` icon within the upgrade tree menu, and observe it equip in both the side hotbar, and the unlocked items hotbar at the bottom.
+ 
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/808ca97e-429a-41da-a2c1-dfad115a8a3f)
+
+#### **5: Unlocked item switching:**
+
+1. Ensure Test 4 has been completed. _OPTIONAL: Purchase more upgrades from the upgrade tree._
+2. Click between unlocked items on the bottom hotbar, and observe the right hotbar change similarly.
+
+_Step 2: Before clicking `Bluemerang` in the bottom hotbar_
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/2d0e9776-97d2-451d-a9ac-ca75cda42e60)
+
+_Step 2: After clicking `Bluemerang` in the bottom hotbar_
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/f2e5167c-1728-4f67-b869-15873e93dce0)
+
+
+3. Ensure the weapon is properly equipped by firing with `MOUSE1`:
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/5cdb5297-496b-482d-bcec-14e117491f03)
+
+
+Example: Inventory UI before and after an upgrade
