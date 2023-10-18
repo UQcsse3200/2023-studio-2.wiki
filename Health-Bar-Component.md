@@ -1,6 +1,8 @@
 First see [Components](./Components).
 
-The `HealthBarComponent` is a custom UI component used to display the current health of the entity. The health bar requires the entity to also have a `CombatStatsComponent` attached since an Entity doesn't have a health property by default.
+The `HealthBarComponent` is a custom UI component used to display the current health of the entity. The health bar requires the entity to also have a `CombatStatsComponent` attached since an Entity doesn't have a health property by default. 
+
+The health bar is only visible when the entities `health` is **not** equal to its `maxHealth`. This is to avoid cluttering the screen unnecessarily.
 
 # Constructors
 The `HealthBarComponent` can be created in two ways. The first way takes in a boolean value which indicates whether the health bar should be centred with the entity on the y axis.
