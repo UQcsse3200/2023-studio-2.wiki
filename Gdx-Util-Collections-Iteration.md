@@ -1,6 +1,6 @@
 # The Gdx Util Collections: 
 ## A guide to GDX Collections iterators, their pitfalls, and what you can do.
-**by Henry Batt**
+**by [Henry Batt](https://github.com/henrybatt)**
 
 ***
 
