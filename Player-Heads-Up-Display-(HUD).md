@@ -21,6 +21,9 @@ Numerous assets were created (by Damian Bellew using [Piskel](https://www.piskel
 * HUD element fills
 ![bar-fill](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/789eef26-b6fe-4128-8258-9f7ea2acc443)
 ![bar-fill2](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/da2e3f60-2005-4d91-ab49-66ca221806ca)
+![bar-fill3](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/11eb4d93-3539-4c1f-bc89-7bfbc3202462)
+![bar-fill4](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/3936148e-4596-43bc-a8ec-8934e7d8e5ea)
+![bar-fill5](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/40a2506f-5616-422c-8a7e-bb814e1ed68c)
 ![hearts](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/18c51d65-8542-4556-9716-941824bfb0b1)
 
 ## **HUD Actions**
@@ -35,12 +38,14 @@ The health bar is the top element of the player stats section of the HUD. It is 
 
 Each time the player's health changes, the bar width and health label change accordingly.
 
+When the player's health drops below 40%, it changes to an orange fill, to warn the player of low health. When the health drops below 20%, then the fill transitions to red.
+
 
 **Dodge Bar**
 
 The dodge bar is a blue bar which indicates the availability of the dodge move. When available, the bar is full, and a "Ready!" label is displayed. When unavailable, the bar displays a "refilling" animation, and there is not "Ready!" label.
 
-Each time the player dodges, the bar width and dodge label change accordingly.
+Each time the player dodges, the bar width and dodge label change accordingly. Additionally, the bar fill temporarily becomes a dark blue, indicating that the dodge is not yet ready.
 
 
 **Player Lives**
