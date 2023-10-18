@@ -27,6 +27,8 @@ By analysing our Studio's codebase on Sonarcloud, we noticed that we had many po
 To maintain code quality our team actively utilised Sonarcloud by linking it with an IntelliJ plugin; [SonarLint](https://plugins.jetbrains.com/plugin/7973-sonarlint), which allowed us to identify and address bugs and code smells more easily.
 To enable the user to have a seamless experience with the end game, our team identified and addressed many bugs:
 
+## Bug Fixes
+
 ### **Sonarcloud bug fixes**
 
 [Pull #485: Sonarcloud Bug fixes](https://github.com/UQcsse3200/2023-studio-2/pull/485/commits/c8db0853df123d5ec15a21834b417fe222774a5e):
