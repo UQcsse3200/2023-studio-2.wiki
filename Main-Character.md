@@ -15,13 +15,13 @@ While an initial character design was created by hand, it quickly became clear t
 
 <img width="485" alt="Screenshot 2023-09-13 at 10 08 15 am" src="https://github.com/UQcsse3200/2023-studio-2/assets/109852290/7e5f575c-2783-434d-be9e-e71525a1a559">
 
-However, it was clear that this sprite did not match the theme well. Accordingly, each frame was edited such that the sprite had an astronaut helmet on. This can be seen below:
+However, because the initial design called for a blonde sprite, the hair color was changed. Additionally, to add a level of reality to the game, each frame of the sprite sheet was edited such that the sprite had an astronaut helmet on for levels that take place on other planets. This can be seen below:
 
-<img width="475" alt="Screenshot 2023-09-13 at 10 08 28 am" src="https://github.com/UQcsse3200/2023-studio-2/assets/109852290/00612567-3acf-474e-8136-fcc667cc6baa">
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/cec0b428-16a0-4871-842b-ec12cebf974d)
 
 Full sprite sheet: 
 
-![player](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/4ed04239-adc0-4cb3-8c84-b457b643c75b)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/f0809b38-31b1-4d26-9e36-3d064519674b)
 
 
 ## ****Player Weapon (Baseball Bat)****
