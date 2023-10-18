@@ -77,7 +77,7 @@ To achieve a moving image, the animator components were set to loop through this
 ### Invisibility (Sprint 4)
 
 <p>
-The `InvisibilityComponent` is a component in our game that provides invisibility functionality to an entity. This component allows the entity to toggle between invisible and visible states, affecting its movement speed and triggering events when the invisibility state changes.
+The **InvisibilityComponent** is a class in our game that provides invisibility functionality to an enemy. This component allows the entity to toggle between invisible and visible states, affecting its movement speed and triggering events when the invisibility state changes.
 </p>
 
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/38634e6c-ea95-4c96-ba8b-1c329f6657d2
@@ -130,10 +130,11 @@ Bullets:
 
 ## Death Component
 <p>
-The `DeathComponent` is a class that is part of the game development framework and is used to handle the death and disposal of entities within a game. Typically, it is attached to killable entities. When the health of the entity reaches zero, this component orchestrates the entity's death, including playing a death animation, disposing of the entity, and potentially spawning power-up items. This wiki provides an overview of the DeathComponent class and its functionality.
+The **DeathComponent** is a class that is part of the game development framework and is used to handle the death and disposal of entities within a game. Typically, it is attached to killable entities. When the health of the entity reaches zero, this component orchestrates the entity's death, including playing a death animation, disposing of the entity, and potentially spawning power-up items. This wiki provides an overview of the DeathComponent class and its functionality.
 </p>
 
 **Class Structure**
+<br>
 The DeathComponent class is structured as follows:
 
 ```java
