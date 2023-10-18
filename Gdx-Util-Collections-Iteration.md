@@ -1,7 +1,8 @@
 # The Gdx Util Collections
 
 This documentation is on Collections in the GDX framework, specifically the Array, and specifically their iterators, however it will cover the whole suite of collections.     
-Whilst it is written primarily with the focus on arrays this documentation will cover the core foundation, which is applicable to all Gdx Util Collections.
+Whilst it is written primarily with the focus on arrays this documentation will cover the core foundation, which is applicable to all Gdx Util Collections.     
+
 The official Gdx documentation is [here](https://libgdx.com/wiki/utils/collections) and will be referenced amongst other things.
 
 **Note:** The import of this data type is `import com.badlogic.gdx.utils.Array;`
