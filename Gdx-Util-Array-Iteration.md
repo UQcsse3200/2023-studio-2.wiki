@@ -54,7 +54,7 @@ An example of this is below, implemented in the `EntityService` class.
   }
 ```
 
-**Updates EntityService code:**
+**Updated EntityService code:**
 ```java
     for (int i = 0; i < entities.size; i++) {
       entities.get(i).earlyUpdate();
