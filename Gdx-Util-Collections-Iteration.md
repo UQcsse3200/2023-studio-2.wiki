@@ -1,4 +1,4 @@
-# The Gdx Util Collections
+# The Gdx Util Collections: A guide to GDX Collections iterators, their pitfalls, and what you can do 
 
 This documentation is on Collections in the GDX framework, specifically the Array, and specifically their iterators, however it will cover the whole suite of collections.     
 
