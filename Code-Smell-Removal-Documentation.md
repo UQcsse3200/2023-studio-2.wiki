@@ -6,11 +6,10 @@ This document outlines the steps and strategies employed to reduce code smells i
 
 ## Tasks achieved 
 
-- Reduce the total line count from 1.4k to 1.2k lines.
-- Remove unused code.
-- Refactor code for improved readability and maintainability.
-- Reduce cognitive complexity, making the code more understandable.
-- Ensure that all changes are properly documented.
+- Reduced the total line count from 1.4k to 1.2k lines.
+- Removed unused code.
+- Refactored code for improved readability and maintainability.
+- Reduced cognitive complexity, making the code more understandable.
 
 ## Initial number of Codesmells present
 ![codesmells2](https://github.com/UQcsse3200/2023-studio-2/assets/140509506/ba01bb65-d050-4cba-b3b8-e0702a741391)
@@ -23,7 +22,7 @@ This document outlines the steps and strategies employed to reduce code smells i
 
 ### 1. Code Analysis
 
-Before starting the removal of code smells, we'll conduct a thorough analysis of the codebase to identify areas where code can be reduced or refactored. We'll use static code analysis tools and manual code reviews to locate potential issues.
+Before starting the removal of code smells, we conducted a thorough analysis of the codebase to identify areas where code can be reduced or refactored. We'll use static code analysis tools and manual code reviews to locate potential issues.
 
 ### 2. Identifying Unused Code
 
