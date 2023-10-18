@@ -23,13 +23,6 @@ Full sprite sheet:
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/f0809b38-31b1-4d26-9e36-3d064519674b)
 
-
-## ****Player Weapon (Baseball Bat)****
-
-For this game, team has come up with the baseball bat as a weapon which will be functional throughout the sprints. dow below is the attachment of the weapon and also its movement.
-
-<img width="361" alt="Screenshot 2023-08-25 at 2 57 21 PM" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/d9db6e87-e3f5-4142-af60-4f391045909c">
-
 ## ****Implementation****
 
 
