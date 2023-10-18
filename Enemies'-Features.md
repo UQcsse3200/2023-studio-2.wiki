@@ -154,6 +154,7 @@ public class DeathComponent extends Component {
         return isDying;
     }
 }
+```
 
 ## Tasks
 
