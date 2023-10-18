@@ -13,7 +13,7 @@ The Array is LibGDX's approach to a traditional resizable array of objects (as o
 Now whilst this is nice, a major issue is highlighted in the direct next section and is directly caused by LibGDX's approach to memory management in game engines and their philosophy of fine-grained control of resources and their lifetimes (Further outlined [here](https://libgdx.com/wiki/articles/memory-management) if interested).   
 
 ## What is wrong then?
-Once again this all sounds very nice and helpful, however, there is a major caveat on this, and that is iterators. The following section from the official collections documentation outlines this in a clear and obvious manner.   
+Once again this all sounds very nice and helpful, however, there is a major caveat on this, and that is iterators. The following section from the official collections [documentaion](https://libgdx.com/wiki/utils/collections)outlines this in what I feel is a clear and concise manner so I shall simply provide it below.   
 `
 The iterator returned by iterator() is always the same instance, allowing the Array to be used with the enhanced for-each (for( : )) syntax without creating garbage. Note however that this differs from most iterable collections! It cannot be used in nested loops, else it will cause hard to find bugs.
 `  
