@@ -83,7 +83,7 @@ Once again an example of using a Java Util ArrayList instead of a Gdx Utils Arra
     }
   }
 ```
-Or better yet
+_Or better yet_
 ```java
   public void update() {
     for (int i = 0; i < entities.size; i++) {
