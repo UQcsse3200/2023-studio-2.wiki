@@ -15,7 +15,10 @@ The MainMenuDisplay and  class is a UI component responsible for displaying the 
 [Contributors](https://github.com/UQcsse3200/2023-studio-2/wiki/MAIN-MENU-AND-SETTING-MENU-DISPLAY-CHANGES#contributors)
 
 ## The base of the main menu screen's background:
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/d0701b4e-0847-46b5-a563-e7fa8f3e968d)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/b7440442-8681-4182-bf4b-cd6f9a955649)
+
+## The base of the settings screen's background:
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/27782a0f-55aa-4c7a-ba88-800ef025f414)
 
 ## Added visual effects
 
@@ -38,13 +41,13 @@ In the SettingsMenuDisplay class, images are added to enhance the visual appeal 
 
 ## Main Menu
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/0a81ab15-4144-41b3-94ab-6b2e2e0abc20)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/65843d5f-360b-4b6b-a69f-f4a225f821fb)
 
 
 
 ## Settings Menu
 
-![Screenshot 2023-09-14 at 12 45 41 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140570495/b9b7d07e-2310-45cd-abe9-a4f039b7e2e5)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/114de05a-84ce-4138-a954-2f1679bb6238)
 
 
 ## Methods
@@ -64,7 +67,12 @@ Iterating through each of the star animation sprites via a for loop.
 
 Setting the animation style of the stars, and the area of the screen they can take up.
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/4b0b76bf-2ae0-4ecf-92c9-ecf7832cede1)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/7131fb74-e460-4fd8-8176-cd60e25e41f9)
+
+The same is done for the settings menu background. The `SettingsMenuDisplay` class, imports a class called `SettingsStarBackground`. This class is responsible for animating the settings screen.
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/fec6c2dc-92c1-412c-b153-8e1adfafd3b9)
+
 
 
 ## Dependencies
