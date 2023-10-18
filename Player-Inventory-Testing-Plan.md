@@ -174,6 +174,3 @@ _Step 2: After clicking `Bluemerang` in the bottom hotbar_
 3. Ensure the weapon is properly equipped by firing with `MOUSE1`:
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/5cdb5297-496b-482d-bcec-14e117491f03)
-
-
-Example: Inventory UI before and after an upgrade
