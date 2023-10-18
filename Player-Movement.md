@@ -22,11 +22,6 @@ Vector2Utils class:
 PlayerActions class:
 * `dodged`: Changes immunity status of the player, implemented in `triggerDodgeEvent`.
 
-## Future Directions
-
-* Implement animation of player whilst dodging (such as rolling animation)
-
-* During dodge, prohibit player from being able to attack during its time period (0.15 seconds)
 
 ## Sprint 3
 - [Code Smells](https://github.com/UQcsse3200/2023-studio-2/commit/f3e7092703b690e06c6e5ee13a3a641e3307fa33) were fixed within the `KeyboardPlayerInputComponent` to improve overall code quality.
