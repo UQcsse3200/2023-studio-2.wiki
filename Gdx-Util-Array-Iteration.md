@@ -67,7 +67,7 @@ With this simple change to calling operations on entries in an array, this probl
 ### Use something that supports iterators.
 Another option is to simply use a different data type that supports nested iteration natively.   
 
-The most obvious of these is Java Util ArrayList. It provides nested iterators in a similar framework. Of course, it is not a direct translation due to slight differences in their implementation and usage, most cases can be ported over directly, or use another base data type.
+The most obvious of these is Java Util ArrayList as it provides nested iterators in a similar framework. Of course, it is not a direct translation due to slight differences in their implementation and usage, most cases can be ported over directly, or use another base data type.
 
 Once again an example of using a Java Util ArrayList instead of a Gdx Utils Array inside the EntityService is provided below.    
 
