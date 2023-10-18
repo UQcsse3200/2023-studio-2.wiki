@@ -7,13 +7,45 @@ Weapons can be equipped by simply clicking on a weapon/buildable on the hotbar U
 ## Update Weapons
 Equipped weapons can be switched or upgraded the upgrade tree, which can be accessed through the upgrade tree UI button on screen.
 
+## Weapon Details
+Stores functional weapon details like weapon type, available ammo and attack cooldown
+
 ## Key Components
+
 `InventoryComponent` class:
 
-* cycleEquipped: Cycles through inventory when called.
-* getEquippedType: Returns the details of the equipped weapon.
+* convertSave: Converts the saved map into a map containing the item's slot, and assigned ammo.
+* getSlotTypeMap: Returns a map containing the weapon's slot, and its type
+* getConfigs: Gets weapon configs
+* getEquipped: Gets the equipped weapon's assigned slot
+* setEquipped: Changes active inventory slot to a specific slot
+* replaceSlotWithWeapon: Replaces the specified slot with a given weapon
+* getEquippedWMap: Returns a mapping of item and its respective slot
+* getEquippedWeapons: Returns the current equipped weapons represented in an array
 * changeEquipped: Updates active weapon.
-* setEquipped: Actives a specific inventory slot
+* getEquippedType: Returns the equipped weapon type
+* getCurrentAmmo: Get the currently equipped weapons current ammo
+* changeEquippedAmmo: Changes the amount of ammo in current weapon slot by change
+* getCurrentAmmoUse: Returns the amount of ammo the currently equipped weapon uses per shot
+* getCurrentMaxAmmo: Returns the amount of max ammo for the current weapon slot
+* getEquippedCooldown: Returns the remaining tick cooldown for the currently equipped weapon slot
+* setEquippedCooldown: Sets the cooldown for the currently equipped weapon slot
+* reloadWeapon: Relaods weapons after 2 seconds
+* getReloading: Return if the weapon is being reloaded
+
+`InventoryComponent.InventoryItem` class:
+
+Private class to store inventory items
+* InventoryItem: Constructor to create inventory item
+* getItem: Returns weaponType of inventory item
+* changeItem: Updates inventory items weaponType
+* getAmmo: Returns ammo count of inventory item
+* changeAmmo: Updates available ammo for inventory item
+* setMaxAmmo: Sets max ammo capacity of inventory item
+* getMaxAmmo: Returns max ammo capacity of inventory item
+* setAttackCooldown: Sets attack cooldown for inventory item
+* getAttackCooldown: Returns attack cooldown for inventory item
+* decCoolDown: Decreases attack cooldown for inventory item
 
 `InventoryDisplayComponent` class:
 
