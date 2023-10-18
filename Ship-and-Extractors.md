@@ -77,20 +77,6 @@ sequenceDiagram
     deactivate GlobalState
 ```
 
-```mermaid
-sequenceDiagram
-    PlayerActions ->>+ StructureToolPicker : interact(position)
-    StructureToolPicker ->>+ PlacementTool: boolean = interact(player, position)
-    PlacementTool ->>+ StructurePlacementService: placeStructureAt(placeableEntity, position)
-    StructurePlacementService ->>+ PlaceableEntity: willPlace()
-    StructurePlacementService ->>+ EntityService: register(placeableEntity)
-    StructurePlacementService ->>+ PlaceableEntity: placed()
-    PlayerActions ->>+ StructurePlacementService: removeStructureAt(position)
-    StructurePlacementService ->>+ PlaceableEntity: willRemove()
-    StructurePlacementService ->>+ EntityService: unregister(placeableEntity)
-    StructurePlacementService ->>+ PlaceableEntity: removed()
-```
-
 ## Future Development
 
 - **Advanced Extractor Types:** Introducing specialized extractors optimized for specific types of resources.
