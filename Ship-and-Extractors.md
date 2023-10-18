@@ -42,7 +42,7 @@ Players can invest collected resources into upgrading extractors, improving thei
 ## Extractor Design
 Extractors follow the below sequence on each update diagram, potentially spawning popup components.
 ```mermaid
-sequenceDiagram
+sequenceDiagram;
     activate GameTimer
     activate GlobalState
     Actor Entity
