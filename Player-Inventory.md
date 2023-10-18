@@ -1,14 +1,11 @@
 ## Overview
-[Player Inventory](#159) is used to switch between weapons and get details on the equipped weapon. The Player Inventory adds further levels of depth to the game by allowing the player to hold melee, ranged, and buildables in an easily accessible manner - with keyboard buttons `1`, `2`, and `3` to equip each respectively. Building from Sprint 2, an `UpgradeDisplayComponent` was created to cater to UX design principles such as ease of use. 
+The Player Inventory is used to switch between weapons and buildable items. The Player Inventory adds further levels of depth to the game by allowing the player to hold melee, ranged, and buildables in an easily accessible manner - with either button pressing on the screen or keyboard buttons `M`, `R`, and `H` to equip each slot respectively. Throughout Sprints 3 and 4, an`UpgradeDisplayComponent` was implemented and iterated upon. This provides a UI representation of the `InventoryComponent` that draws weapons and buildables in a user-friendly manner. This allows the user to clearly see which slot and item is equipped, and an intuitive method of switching between them.
 
 ## Switch Weapons
-Weapons can be equipped by simply clicking on a weapon/buildable on the hotbar UI, or by using number keys `1`, `2`, or `3` to directly switch to a weapon or building hammer.
-
-## Update Weapons
-Equipped weapons can be switched or upgraded the upgrade tree, which can be accessed through the upgrade tree UI button on screen.
+Weapons can be equipped by simply clicking on a weapon/buildable on the hotbar UI, or by using number keys `M`, `R`, or `H` to directly switch to a weapon or building hammer. The 3 buttons positioned to the right of the screen holds the current item equipped within each respective slot (melee, ranged, buildable) and can be clicked with `MOUSE1` to switch between them. Drawn centrally at the bottom of the screen is all items currently unlocked within the currently equipped slot. This hotbar allows the user to more easily switch to the item they choose, given they have unlocked it by collecting enough `Nebulite` by extracting from a green fissure.
 
 ## Weapon Details
-Stores functional weapon details like weapon type, available ammo and attack cooldown
+Stores functional weapon details like weapon type, available ammo, and attack cooldown. Weapon ammo is displayed on the top left of the screen, which can be reloaded by pressing `R`. Weapon details such as attack damage, cooldown, cost, and more can be easily viewed within the Upgrade Tree menu (`U`) by hovering over the desired item (which displays a ToolTip).
 
 ## Key Components
 
@@ -51,13 +48,13 @@ Private class to store inventory items
 
 Displays a UI hotbar interface on the current equipped melee, ranged and building hammer.
 * makeTable : Creates a table with three buttons, each button including a label and image specific to the currently equipped item in that slot.
+* makeHotbar: Creates the centrally aligned hotbar at the bottom of the screen, iterating and displaying unlocked items.
 * updateButtonTableColour : Changes each buttons colour based on whether it is equipped or not - greyed-out for unequipped, else normal.
 * equipEvent : Is a listener function which updates the table if it detects an item change in any slot.
 
 `KeyboardPlayerInputComponent` class:
 
 * triggerInventoryEvent: Updates player inventory based on user input; can cycle between weapons or equip a specific weapon.
-
 
 `PlayerActions` class:
 
