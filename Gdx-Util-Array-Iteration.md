@@ -144,7 +144,7 @@ public class Collections {
 
 }
 ```
-As such simply setting `allocateIterators` to true we can get new iterators on each call, and get our nested iterators functionality back and is probably the simplest solution as it only requires one line of code.
+As such simply setting `allocateIterators` to true we can get new iterators on each call, and thus get our nested iterators functionality back and is probably the simplest solution as it only requires one line of code.
 
 ## The Future
 All of these solutions are viable to prevent this in the future so it is simply a matter of determining which approach one wishes to use.   
