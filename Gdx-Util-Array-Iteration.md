@@ -151,9 +151,9 @@ All of these solutions are viable to prevent this in the future so it is simply 
 
 I will say however that depending on which solution is used, it should be clearly documented for students to understand in the future to ensure this does not reoccur.    
 
+Regardless, this bug should definitely be fixed in the base game engine used for this course as it is just a disaster waiting to happen either by using the LibGDX array as intended, regardless of how silly it might be, using a different array-based data structure, or circumventing the feature using the `allocateIterators`. 
 
-
-Regardless, this bug should definitely be fixed in the base game engine used for this course as it is just a disaster waiting to happen either by using the LibGDX array as intended, regardless of how silly it might be, using a different array-based data structure, or circumventing the feature using the `allocateIterators`. Which will prevent this issue entirely, of course with the trade-off of changing the default behaviour of LibGDX.
+If the approach taken is one of the first 2, it should be explicitly outlined in the provided course documentation about this feature because the likelihood of students reading the LibGDX documentation themselves is low. This is especially important if the Array is still used and its implementation is just fixed, as they potentially will not realise that this standard operation of most iterables is forbidden in LibGDX. Of course, circumventing this feature will prevent this issue entirely, with the trade-off of changing the default behaviour of LibGDX.
 
 
 
