@@ -21,8 +21,11 @@ By analysing our Studio's codebase on Sonarcloud, we noticed that we had many po
 - This commit targeted unused variable declarations, unused import statements and commented out code, in various files [Link to commit](https://github.com/UQcsse3200/2023-studio-2/pull/485/commits/1e3925e4bea56bb2c85793e722abcf04753d3bfa)
 - The following commit continued to target the previously mentioned issues to reduce the number of code smells [Link to commit](https://github.com/UQcsse3200/2023-studio-2/pull/485/commits/7c6fc696c12ddf0c0aac9c3458a5a92c3e1011de)
 
-[Pull #504: Minor Code smells addressed](https://github.com/UQcsse3200/2023-studio-2/pull/504/commits/80f392008599660c56893ca4f3edf32ab859fbdc):
+[Pull #504: Minor code smells addressed](https://github.com/UQcsse3200/2023-studio-2/pull/504/commits/80f392008599660c56893ca4f3edf32ab859fbdc):
 - This commit addressed code smells in multiple classes created by various teams in the Studio.
+
+[Pull #555: Large amount of code smells resolved](https://github.com/UQcsse3200/2023-studio-2/pull/555/commits/31cc98818fbd5a95a2fa401e184e433a3e8a0994):
+- This commit addressed code smells in a wide variety of classes, and were identified using the in-built SonarLint software in Intellij
 
 ## Bug Fixes
 
