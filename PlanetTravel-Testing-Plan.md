@@ -16,7 +16,7 @@ To ensure that the PlanetTravel behaves in the correct manner for each type of t
 * Setup the GameStateObserver service with appropriate data on the current planet, and its next planet.
 * Create a PlanetTravel instance to call.
 
-### CleanUp(BeforeEach):
+### CleanUp(AfterEach):
 * Clear the ServiceLocator after use.
 
 ### Test Case 1: testServiceSetup
