@@ -67,5 +67,6 @@ In the `remove()` function:
 Here is the [testing plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Pause-Functionality-Testing-Plan) for the Pause Game functionality.
 
 # Class interaction / UML Diagrams
+![UML Pause Functionality](https://github.com/UQcsse3200/2023-studio-2/assets/140563158/b68cf469-7db9-40d5-8e4a-0bbdab4c96ff)
 
 _To enlarge: Right click -> Open image in new tab_
