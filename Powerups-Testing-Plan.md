@@ -174,32 +174,12 @@ The test class relies on external resources such as images (images/healthpowerup
 To validate the correct behaviour of various power-up effects in the `PowerupComponent` class, ensuring:
 - The health power-up effectively sets an entity's health to full.
 - The speed power-up properly sets an entity's speed.
-- The extra life power-up properly increases the player's lives by 1, unless the player lives is 4.
+- The extra life power-up properly increases the player's lives by 1, unless the player has 4 lives.
 - The get and set operations for power-up type and duration are accurate.
 
 ## Methodology:
 
-### **Test Case 1: testApplyHealthEffect**
-
-**Objective:** To validate the effect of a health power-up on an entity's combat stats.
-
-**Steps:**
-1. Mock necessary components and services.
-2. Create a health power-up component.
-3. Apply the power-up effect on a mock player entity.
-4. Validate that the player's health is set to full (100).
-
-### **Test Case 2: testApplySpeedEffect**
-
-**Objective:** To validate the effect of a speed power-up on an entity's player actions.
-
-**Steps:**
-1. Mock necessary components and services.
-2. Create a speed power-up component.
-3. Apply the speed effect on a mock player entity.
-4. Ensure the player's speed is set to (5, 5).
-
-### **Test Case 3: testExtraLife**
+### **Test Case 1: shouldApplyExtraLife**
 
 **Objective:** To validate the effect of an extra life power-up on an entity's player lives.
 
@@ -211,8 +191,7 @@ To validate the correct behaviour of various power-up effects in the `PowerupCom
 5. Apply the extra life on the player entity.
 6. Ensure that the number of player's lives is 3.
 
-
-### **Test Case 4: testExtraLifeMaxReached**
+### **Test Case 2: testExtraLifeMaxReached**
 
 **Objective:** To validate the effect of an extra life power-up on an entity's player lives.
 
@@ -222,7 +201,61 @@ To validate the correct behaviour of various power-up effects in the `PowerupCom
 3. Apply the extra life on a player entity, with 4 lives, as defined in `CombatStatsComponent`.
 4. Ensure that the number of players' lives is still 4 since the max number of player lives has been reached.
 
-### **Test Case 5: testGetType**
+### **Test Case 3: shouldApplyHealthBoost**
+
+**Objective:** To validate the effect of a health power-up on an entity's combat stats.
+
+**Steps:**
+1. Mock necessary components and services.
+2. Create a health power-up component.
+3. Apply the power-up effect on a mock player entity.
+4. Validate that the player's health is set to full (100).
+
+### **Test Case 4: shouldApplySpeedBoost**
+
+**Objective:** To validate the effect of a speed power-up on an entity's player actions.
+
+**Steps:**
+1. Mock necessary components and services.
+2. Create a speed power-up component.
+3. Apply the speed effect on a mock player entity.
+4. Ensure the player's speed is set to (5, 5).
+
+### **Test Case 5: shouldApplyTempImmunity**
+
+**Objective:** To validate the effect of a temp immunity power-up on an entity's player actions.
+
+**Steps:**
+1. Mock necessary components and services.
+2. Create a temp immunity power-up component.
+3. Apply the temp immunity effect on a mock player entity.
+4. Ensure the player and companion are immune.
+5. Ensure the player and companion are not immune after 7 seconds.
+
+### **Test Case 6: shouldApplyDoubleDamage**
+
+**Objective:** To validate the effect of a double damage power-up on an entity's player actions.
+
+**Steps:**
+1. Mock necessary components and services.
+2. Create a double damage power-up component.
+3. Apply the double damage effect on a mock player entity.
+4. Ensure the player has an attack multiplier of 2.
+5. Ensure the attack multiplier is reset.
+
+### **Test Case 7: shouldApplySnap**
+
+**Objective:** To validate the effect of a snap power-up on an entity's player actions.
+
+**Steps:**
+1. Mock necessary components and services.
+2. Mock two enemies.
+3. Create a snap power-up component.
+4. Apply the snap effect on a mock player entity.
+5. Ensure that the size of the enemies list is 1.
+
+
+### **Test Case 8: testGetType**
 
 **Objective:** To validate the retrieval of the type of power-up component.
 
@@ -230,7 +263,7 @@ To validate the correct behaviour of various power-up effects in the `PowerupCom
 1. Create health and speed power-up components.
 2. Validate that the type retrieved from each component is accurate.
 
-### **Test Case 6: testSetType**
+### **Test Case 9: testSetType**
 
 **Objective:** To validate the ability to change the type of a power-up component.
 
@@ -239,7 +272,7 @@ To validate the correct behaviour of various power-up effects in the `PowerupCom
 2. Set a new type for each component.
 3. Validate that the newly set type is retrieved accurately.
 
-### **Test Case 7: testSetDuration**
+### **Test Case 10: testSetDuration**
 
 **Objective:** To validate the ability to set the duration of the power-up effect.
 
@@ -248,7 +281,7 @@ To validate the correct behaviour of various power-up effects in the `PowerupCom
 2. Set different durations for the power-up effect.
 3. Ensure that the set duration matches the retrieved value.
 
-### **Test Case 8: testGetDuration**
+### **Test Case 11: testGetDuration**
 
 **Objective:** To validate the retrieval of the duration of the power-up effect.
 
