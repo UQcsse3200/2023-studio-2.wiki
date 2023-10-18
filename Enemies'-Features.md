@@ -124,6 +124,36 @@ Bullets:
 
 ## Audio
 
+## Death Component
+<p>
+The `DeathComponent` is a class that is part of the game development framework and is used to handle the death and disposal of entities within a game. Typically, it is attached to killable entities. When the health of the entity reaches zero, this component orchestrates the entity's death, including playing a death animation, disposing of the entity, and potentially spawning power-up items. This wiki provides an overview of the DeathComponent class and its functionality.
+</p>
+## Class Structure
+The **DeathComponent** class is structured as follows:
+
+```java
+package com.csse3200.game.components;
+
+// Import statements...
+
+public class DeathComponent extends Component {
+    private CombatStatsComponent combatStats;
+    private Boolean notkilled;
+    private boolean isDying = false;
+
+    @Override
+    public void create() {
+        // Initialization and event listener setup...
+    }
+
+    public void kill(int health) {
+        // Handling the death process...
+    }
+
+    public boolean getIsDying() {
+        return isDying;
+    }
+}
 
 ## Tasks
 
