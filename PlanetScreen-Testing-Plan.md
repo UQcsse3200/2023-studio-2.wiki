@@ -24,7 +24,7 @@ To ensure that when "Earth" is created, it gets its name and config set correctl
 **Steps:**
 * Verify that the name of the planet and subsequent config file is correct.
 
-### Test Case 2 testNextPlanetName: 
+### Test Case 2 testNextPlanet: 
 
 **Objective:** 
 To ensure the the next planet after "Earth" is correctly set and applied. 
