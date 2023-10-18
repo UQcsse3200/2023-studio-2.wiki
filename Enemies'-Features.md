@@ -76,6 +76,10 @@ To achieve a moving image, the animator components were set to loop through this
 
 ### Invisibility (Sprint 4)
 
+<p>
+The `InvisibilityComponent` is a component in our game that provides invisibility functionality to an entity. This component allows the entity to toggle between invisible and visible states, affecting its movement speed and triggering events when the invisibility state changes.
+</p>
+
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/38634e6c-ea95-4c96-ba8b-1c329f6657d2
 
 ### Directional Animations (Sprint 2)
