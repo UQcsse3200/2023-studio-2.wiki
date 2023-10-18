@@ -23,7 +23,7 @@ Instantly there arises an issue. Nested iterators are now no longer implementabl
 If one is not careful to read the documentation correctly, or appropriately understand what they are doing, or how their code could be used it is easy to fall into this trap. In fact, the base game code given for CSSE3200 makes this very mistake.
 
 ## What can we do?
-of course not all hope is lost there are multiple ways to prevent this 3 of which are outlined below
+Now of course not all hope is lost, there are multiple ways to prevent this three of which are outlined below
 
 ### Just don't use iterators
 This one is pretty self-explanatory, whilst iterators might be nice they aren't required (usually) so its simply smart to avoid all potential errors and just not use them. The easiest way is to use use an index and lookup for each entry.
