@@ -67,5 +67,5 @@ To ensure that moving to a planet ends up in the correct.
 
 
 ## Dependencies:
-* The PlanetTravel testis dependent on the config files for the Planet "Earth" existing.
+* The PlanetTravel test is dependent on the config files for the Planet "Earth" existing.
 
