@@ -43,25 +43,22 @@ Players can invest collected resources into upgrading extractors, improving thei
 Extractors follow the below sequence on each update diagram, potentially spawning popup components.
 ```mermaid
 sequenceDiagram
-    activate GameTimer
-    activate GlobalState
-    Actor Entity
+    activate Entity
     Entity ->> ProductionComponent: Update 
-            activate ProductionComponent
-
-    ProductionComponent ->> GameTimer: getTimePasssed
+    activate ProductionComponent
+    ProductionComponent ->> GameTimer: getTimePassed
     GameTimer -->> ProductionComponent: timePassed
     alt timePassed > tickRate
         ProductionComponent ->> GameTimer: resetTimePassed
         ProductionComponent ->> GlobalState: addResource(self.resource, self.tickSize)
-        create participant PopupComponent
+        create Participant PopupComponent
         ProductionComponent ->> PopupComponent: spawnPopupComponent
         ProductionComponent -->> Entity: void
         deactivate ProductionComponent
         Entity ->> PopupComponent: Update
         activate PopupComponent
         PopupComponent ->> GameTimer: getTimePassed
-        GameTimer ->> PopupComponent: timePassed
+        GameTimer -->> PopupComponent: timePassed
         alt timePassed > lifeTime
             PopupComponent ->> PopupComponent: Dispose
         else
@@ -73,8 +70,8 @@ sequenceDiagram
         ProductionComponent -->> Entity: void
         deactivate ProductionComponent
     end
-    deactivate GameTimer
-    deactivate GlobalState
+    deactivate Entity
+
 ```
 
 ## Future Development
