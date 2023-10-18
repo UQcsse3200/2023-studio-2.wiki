@@ -82,7 +82,7 @@ The InvisibilityComponent is a class in our game that provides invisibility func
 
 https://github.com/UQcsse3200/2023-studio-2/assets/138426092/38634e6c-ea95-4c96-ba8b-1c329f6657d2
 
-#  targetComponent Class
+###  targetComponent Class
 
 The `targetComponent` class is a component that manages the targeting and behavior of enemy NPCs within a game. It is responsible for updating the targets and behaviors of these NPCs based on the specified configuration and AI tasks.
 
