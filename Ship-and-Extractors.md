@@ -68,7 +68,6 @@ sequenceDiagram
             PopupComponent ->> PopupComponent: updatePosition
         end
         deactivate PopupComponent
-        destroy PopupComponent
     else
         activate ProductionComponent
         ProductionComponent -->> Entity: void
