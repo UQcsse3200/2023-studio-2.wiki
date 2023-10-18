@@ -20,10 +20,10 @@ Numerous assets were created (by Damian Bellew using [Piskel](https://www.piskel
 
 * HUD element fills
 ![bar-fill](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/789eef26-b6fe-4128-8258-9f7ea2acc443)
-![bar-fill2](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/da2e3f60-2005-4d91-ab49-66ca221806ca)
-![bar-fill3](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/11eb4d93-3539-4c1f-bc89-7bfbc3202462)
 ![bar-fill4](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/3936148e-4596-43bc-a8ec-8934e7d8e5ea)
 ![bar-fill5](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/40a2506f-5616-422c-8a7e-bb814e1ed68c)
+![bar-fill2](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/da2e3f60-2005-4d91-ab49-66ca221806ca)
+![bar-fill3](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/11eb4d93-3539-4c1f-bc89-7bfbc3202462)
 ![hearts](https://github.com/UQcsse3200/2023-studio-2/assets/109852290/18c51d65-8542-4556-9716-941824bfb0b1)
 
 ## **HUD Actions**
