@@ -41,38 +41,40 @@ Players can invest collected resources into upgrading extractors, improving thei
 
 ## Extractor Design
 Extractors follow the below sequence on each update diagram, potentially spawning popup components.
-```mermaid
-sequenceDiagram
-    activate Entity
-    Entity ->> ProductionComponent: Update 
-    activate ProductionComponent
-    ProductionComponent ->> GameTimer: getTimePassed
-    GameTimer -->> ProductionComponent: timePassed
-    alt timePassed > tickRate
-        ProductionComponent ->> GameTimer: resetTimePassed
-        ProductionComponent ->> GlobalState: addResource(self.resource, self.tickSize)
-        create Participant PopupComponent
-        ProductionComponent ->> PopupComponent: spawnPopupComponent
-        ProductionComponent -->> Entity: void
-        deactivate ProductionComponent
-        Entity ->> PopupComponent: Update
-        activate PopupComponent
-        PopupComponent ->> GameTimer: getTimePassed
-        GameTimer -->> PopupComponent: timePassed
-        alt timePassed > lifeTime
-            PopupComponent ->> PopupComponent: Dispose
-        else
-            PopupComponent ->> PopupComponent: updatePosition
-        end
-        deactivate PopupComponent
-    else
-        activate ProductionComponent
-        ProductionComponent -->> Entity: void
-        deactivate ProductionComponent
-    end
-    deactivate Entity
+%```mermaid
+%sequenceDiagram
+%    activate Entity
+%    Entity ->> ProductionComponent: Update 
+%    activate ProductionComponent
+%    ProductionComponent ->> GameTimer: getTimePassed
+%    GameTimer -->> ProductionComponent: timePassed
+%    alt timePassed > tickRate
+%        ProductionComponent ->> GameTimer: resetTimePassed
+%        ProductionComponent ->> GlobalState: addResource(self.resource, self.tickSize)
+%        create Participant PopupComponent
+%        ProductionComponent ->> PopupComponent: spawnPopupComponent
+%        ProductionComponent -->> Entity: void
+%        deactivate ProductionComponent
+%        Entity ->> PopupComponent: Update
+%        activate PopupComponent
+%        PopupComponent ->> GameTimer: getTimePassed
+%        GameTimer -->> PopupComponent: timePassed
+%        alt timePassed > lifeTime
+%            PopupComponent ->> PopupComponent: Dispose
+%        else
+%            PopupComponent ->> PopupComponent: updatePosition
+%        end
+%        deactivate PopupComponent
+%    else
+%        activate ProductionComponent
+%        ProductionComponent -->> Entity: void
+%        deactivate ProductionComponent
+%    end
+%    deactivate Entity
+%
+%```
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/20262666/7584e563-4285-420f-8082-e472c1e2aee1)
 
-```
 
 ## Future Development
 
