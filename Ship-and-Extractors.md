@@ -39,6 +39,45 @@ Extractors come in various models, each with its specifications, efficiency rate
 
 Players can invest collected resources into upgrading extractors, improving their performance, repair capabilities, and resource yield. Upgrades may include enhanced automation, faster repair rates, and increased resource capacity.
 
+## Extractor Design
+Extractors follow the below sequence on each update diagram, potentially spawning popup components.
+```mermaid
+sequenceDiagram
+    activate GameTimer
+    activate GlobalState
+    Actor Entity
+    Entity ->> ProductionComponent: Update 
+            activate ProductionComponent
+
+    ProductionComponent ->> GameTimer: getTimePasssed
+    GameTimer -->> ProductionComponent: timePassed
+    alt timePassed > tickRate
+        ProductionComponent ->> GameTimer: resetTimePassed
+        ProductionComponent ->> GlobalState: addResource(self.resource, self.tickSize)
+        create participant PopupComponent
+        ProductionComponent ->> PopupComponent: spawnPopupComponent
+        ProductionComponent -->> Entity: void
+        deactivate ProductionComponent
+        Entity ->> PopupComponent: Update
+        activate PopupComponent
+        PopupComponent ->> GameTimer: getTimePassed
+        GameTimer ->> PopupComponent: timePassed
+        alt timePassed > lifeTime
+            PopupComponent ->> PopupComponent: Dispose
+        else
+            PopupComponent ->> PopupComponent: updatePosition
+        end
+        deactivate PopupComponent
+        destroy PopupComponent
+    else
+        activate ProductionComponent
+        ProductionComponent -->> Entity: void
+        deactivate ProductionComponent
+    end
+    deactivate GameTimer
+    deactivate GlobalState
+```
+
 ## Future Development
 
 - **Advanced Extractor Types:** Introducing specialized extractors optimized for specific types of resources.
