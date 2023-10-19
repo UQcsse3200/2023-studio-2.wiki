@@ -181,7 +181,7 @@ public class TutorialGameArea extends MapGameArea {
     
 }
 ```
-All code implementation can be found in ControlsScreen and ControlGameArea
+All code implementation can be found in `TutorialScreen` and `TutorialGameArea`.
 
 ## Contributors
 
