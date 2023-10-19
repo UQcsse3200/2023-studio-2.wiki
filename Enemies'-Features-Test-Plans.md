@@ -125,3 +125,13 @@ For all Boss Functionality Demonstration, Please [click here](Enemy Wiki) and ch
   - Mock a GdxGame
   - Create target entity and set its position within game.
   - Create a new entity, and add the AITaskComponent with a new SpawnAttackTask which has the maximum number of entities spawned as 0.
+  - Assert that the priority is less than 0
+
+**Test 2**
+
+**Objective:** Task should be active when it needs to spawn enemies.
+- **Methodology:** Test through J unit testing.
+  - Mock a GdxGame
+  - Create target entity and set its position within game.
+  - Create a new entity, and add the AITaskComponent with a new SpawnAttackTask which has the maximum number of entities spawned as 10 and priority of 10.
+  - Assert that the priority is equal to 10.
