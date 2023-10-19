@@ -89,6 +89,9 @@ _Sprint 4 Implementation: Ranged weapons equipped_
 
 
 ## Testing plan
+
+_Updated for Sprint 4_
+
 `PlayerInventory` and `PlayerInventoryDisplay` have been tested in accordance with the [Player Inventory Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Inventory-Testing-Plan)
 
 ## UML Class Diagram
