@@ -56,3 +56,7 @@ This [video](https://www.youtube.com/watch?v=Yc_O2ayP0Yw&ab_channel=rach) provid
 
 ## **Player's Weapon Upgrade Sound Testing**
 This [video](https://www.youtube.com/watch?v=fdk6DP8cwzY&ab_channel=rach) provides manual testing of the player's weapon upgrade sound effect.
+
+## **UpgradeTree close Button Sound Effects**
+
+## **Weapon's Functionality Sound Effects **
