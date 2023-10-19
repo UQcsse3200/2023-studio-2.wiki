@@ -65,7 +65,7 @@ Expected Output: The calculated rotation angle should be approximately -135 degr
 
 `EntityPlacementService mockEntityPlacementService = mock(EntityPlacementService.class);`
 
-`CompanionWeaponType mockWeaponType = CompanionWeaponType.DEATH_POTION;` // Use the desired weapon type for testing
+`CompanionWeaponType mockWeaponType = CompanionWeaponType.DEATH_POTION;` // Use the desired potion type for testing
 
 # Contributors 
 
