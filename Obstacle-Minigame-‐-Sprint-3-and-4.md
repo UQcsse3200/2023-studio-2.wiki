@@ -68,7 +68,14 @@ has to be set to PhyiscsLayer.SHIP while the float number 0.5 is used to specify
 
 * The retry button is on the top right. Once clicked, the minigame will restart with a new map
 (mainly new distribution for asteroids, enemies and exit goal)
-* 
+
+
+* The button is created in components/maingame/ReturnToPlanetDisplay addActors() method
+
+<img width="661" alt="retryobsta" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/c9114749-a229-4e1e-a8bf-eb64a522a1df">
+
+* Once "restart" is triggered, it will call the ObstacleMiniGameActions restartGame() method
+
 
 
 ## Access Minigame Through SpaceNavigationScreen
