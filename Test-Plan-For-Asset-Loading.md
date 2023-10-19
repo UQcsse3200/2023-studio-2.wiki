@@ -9,7 +9,7 @@ The classes that run the Test For Asset Loading are :
 - SettingsScreenTest.java
 - InitialScreenDisplayTest.java
 - ReturntoPlanetDisplayTest.java
-- 
+- TutorialScreen
 
 ### Test Setup
 
