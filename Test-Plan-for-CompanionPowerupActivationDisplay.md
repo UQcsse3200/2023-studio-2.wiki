@@ -34,7 +34,7 @@ The test plan for the `CompanionPowerupActivationDisplay` component has been des
 
 
 
-# Contributers
+# Contributors
 
 - Gaurika Diwan [@gaurikadiwan](https://github.com/gaurikadiwan)
 
