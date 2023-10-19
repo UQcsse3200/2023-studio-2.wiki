@@ -52,4 +52,6 @@ The class provides several methods:
 
 In conclusion, the `PauseWindow` class enhances our game's user experience by providing an elegant and functional pause menu. It ensures players can smoothly return to the game, access controls, or exit to the main menu during gameplay.
 
+## Contributors
 
+- Rachit Chaurasia [@rachitchaurasia](www.github.com/rachitchaurasia)
