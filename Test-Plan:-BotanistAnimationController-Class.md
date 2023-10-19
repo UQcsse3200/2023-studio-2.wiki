@@ -4,54 +4,67 @@ This wiki provides documentation for the BotanistAnimationControllerTest class, 
 # Table of Contents
 [Introduction](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#introduction)
 
-[Test Setup](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#test-setup)
-
-[Test Cases](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#test-cases)
-
-[Test Case 1: animateWander](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Classtest-case-1-animatewander)
-
-[Test Case 2: animateIdle](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Classtest-case-2-animateidle)
-
-[Test Case 3: setDirection](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#test-case-3-setdirection)
-
-[Mock Entity Class](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#mock-entity-class)
+[Mock Entity Class](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#Class-Overview)
 
 [Conclusion](https://github.com/UQcsse3200/2023-studio-2/wiki/Test-Plan:-BotanistAnimationController-Class#conclusion)
 
-# Introduction
-The BotanistAnimationController is a component responsible for controlling the animation of a botanist NPC entity. It listens to relevant events and triggers animations accordingly. The purpose of this test class is to verify that the animation controller behaves as expected when handling events.
+## Introduction
 
-# Test Setup
-Before running the test cases, we set up the necessary objects and initialize the BotanistAnimationController and a mock AnimationRenderComponent.
+The `BotanistAnimationController` is essential for handling and controlling animations for the Botanist character in the game. It ensures the Botanist's animations are displayed accurately during gameplay.
 
-<img width="378" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/4c3a395c-3a07-4059-a6ee-1abe814303fe">
+## Class Overview
 
-Here, we create a mock AnimationRenderComponent and associate it with the BotanistAnimationController. We then call the create() method to initialize the animation controller.
+### Methods
 
-# Test Cases
-## Test Case 1: animateWander
-This test case verifies that the animateWander method correctly triggers the wander animation.
+#### `create()`
 
-<img width="464" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/44cbc1b9-04bc-42d4-937e-45b1bbdfc787">
+- **Description:** Initializes the animation controller for the Botanist entity and triggers the initial animation based on the animation duration.
 
-We use Mockito to verify that the startAnimation method of the mock AnimationRenderComponent is called with the expected animation key.
+#### `update()`
 
-## Test Case 2: animateIdle
-This test case ensures that the animateIdle method correctly triggers the idle animation.
+- **Description:** Updates the animation state for the Botanist based on the animation duration and the current animation.
 
-<img width="418" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/fd2fa0b2-5a6b-45f9-8521-562f37bbaac8">
+## Test Class: BotanistAnimationControllerTest
 
-Similar to the previous test case, we verify that the startAnimation method is called with the correct animation key.
+The `BotanistAnimationControllerTest` class is responsible for testing the methods of the `BotanistAnimationController` class to ensure proper functionality.
 
-## Test Case 3: setDirection
-This test case checks whether the setDirection method properly updates the animation direction.
+### Mock Objects:
 
-<img width="440" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/592d50a0-561e-489f-818b-b7ff66f91fe4">
+- `AnimationRenderComponent` (Mock): Used to simulate rendering animations for testing.
 
-We set the direction to "left," trigger the wander animation, and verify that the correct animation key is used based on the updated direction.
+The `BotanistAnimationController` will be initialized with the mock object for testing purposes.
 
-# Mock Entity Class
-To simulate the entity for testing purposes, we create a mock class EntityMock that extends Entity. This mock class allows us to return the mock AnimationRenderComponent when the getComponent method is called.
+### Test Setup
 
-# Conclusion
-The BotanistAnimationControllerTest class provides thorough testing of the BotanistAnimationController component. By using Mockito and a mock entity class, we ensure that the animation controller functions correctly, triggering the appropriate animations in response to events. This testing helps maintain the integrity of the game's NPC animation system.
+Before running the test cases, the necessary mock objects and dependencies are set up for testing. The `BotanistAnimationController` is initialized with the mock object for testing purposes.
+
+### Test Cases
+
+#### Test Case 1: `create()` Method
+
+**Objective:** Verify that the `create` method correctly initializes the animation controller for the Botanist entity and triggers the initial animation.
+
+**Test Steps:**
+
+1. Call the `create` method of the `BotanistAnimationController`.
+2. Mock the `startAnimation` method of the mock `AnimationRenderComponent` to return a specific animation key (e.g., "idle").
+3. Verify that the `startAnimation` method of the mock `AnimationRenderComponent` is called with the expected animation key ("idle").
+
+#### Test Case 2: `update()` Method
+
+**Objective:** Ensure that the `update` method of the `BotanistAnimationController` correctly updates the animation state based on the animation duration and the current animation.
+
+**Test Steps:**
+
+1. Set the `animationDuration` property of the controller to a specific value (e.g., 10f).
+2. Mock the `getCurrentAnimation` method of the mock `AnimationRenderComponent` to return a specific animation key (e.g., "walking").
+3. Call the `update` method of the `BotanistAnimationController`.
+4. Verify that the animation state is updated correctly based on the animation duration and the current animation.
+
+### Test Case 3: Additional Test Cases
+
+Additional test cases can be added to cover specific animation scenarios and edge cases relevant to the Botanist entity. These cases may include testing various animations and transitions based on different game conditions.
+
+## Conclusion
+
+This test plan outlines the objectives and test cases for the `BotanistAnimationController` class and its associated test class, `BotanistAnimationControllerTest`. By using test cases and mock objects, we ensure that the animation controller functions correctly and can be reliably tested to maintain the reliability and correctness of the Botanist's animation system in the game.
