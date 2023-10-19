@@ -51,6 +51,7 @@ The above method in the given code snippet has been implemented in `UpgradeTree`
 ### **Player Weapon's functionality **
 
 Weapon's functionality is to attack the surrounded enemies in the game. The sound effect enhance the functionality of each weapon, and makes the player's experience more interactive. There are different levels of sound effects placed for individual weapons.
+
 <img width="535" alt="Screenshot 2023-10-19 at 12 31 04" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/ef0417a2-c29b-40be-b3b0-879eac9d71bc">.
 
 The above code snippet describes the placement and working of sound effects. `start` in the code snippets define the sound placed for the `melee weapons`, it will only play once in every attack. and `mid`  in the code snippet define the sound placed for the `Ranged Weapons`, it will play in a loop of every attack.
@@ -65,6 +66,14 @@ Weapon Upgrade sound of the player is trigger when player press `mouse click` to
 
 `upgradeWeapon` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files.
 
+
+## **Structure Place Sound**
+
+Sound effect has been implemented for placing structure. This is how sound is been triggered for structure placement in the given code Snippet.
+
+<img width="634" alt="Screenshot 2023-10-19 at 12 47 38" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/8fb71472-c5c8-4cf7-84d6-6ce83efc6991">.
+
+`structurePlace` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files.
 
 
 ## **Testing Plan**
