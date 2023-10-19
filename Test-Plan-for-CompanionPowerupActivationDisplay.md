@@ -9,7 +9,6 @@ Verify that the UI component initialises correctly and sets up its components pr
 1. Powerup Activation with the Available Powerup. 
 2. Set the powerup inventory to be empty and verify the behavior of the UI component.
 3. Trigger the `powerupInventoryChange `event and verify that the UI updates in response to the event.
-4. Test the behavior of the UI component when the index reaches the start or end of the powerup list.
 
 # Test Cases
 1. Trigger the `powerupInventoryChange` event and verify that the UI updates in response to the event.
