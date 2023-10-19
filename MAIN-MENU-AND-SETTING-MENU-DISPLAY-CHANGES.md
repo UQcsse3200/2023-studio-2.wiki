@@ -47,7 +47,7 @@ In the SettingsMenuDisplay class, images are added to enhance the visual appeal 
 
 ## Settings Menu
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/114de05a-84ce-4138-a954-2f1679bb6238)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/3c46c74d-06c8-41ec-be02-0e28022f9970)
 
 
 ## Methods
