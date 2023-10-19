@@ -10,7 +10,8 @@ The spawner entity is created like any other structural entity in the `Structure
 
 To adjust the amount of enemies to spawn, it is required to change the quantities in the `spawner.json` file on each level config, where each wave has three spawning types. The spawner will spawn these enemies in the order of the numbers in the json list every tick rate. An example of the json file can be seen below:
 
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/113686544/7299188f-e46b-4941-9991-88911f6bf64d)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/7c867357-8cad-4843-ab3e-a480667d8664)
+
 
 ## Usage
 
