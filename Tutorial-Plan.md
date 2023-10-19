@@ -1,5 +1,5 @@
 # Overview
-The `tutorial` is responsible for providing the player with the required information about the game controls and making the player go through the entire game controls/ features one at a time.
+The `tutorial` was going to be responsible for providing the player with the required information about the game controls and making the player go through the entire game controls/ features one at a time. Unfortunately, it was deemed that it would be too time consuming to implement in time for the final sprint. You can find the original plan for the tutorial below.
 
 ## Usage
 
