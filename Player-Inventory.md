@@ -93,9 +93,6 @@ _Sprint 4 Implementation: Ranged weapons equipped_
 
 ## UML Class Diagram
 
-```mermaid
-## UML Diagram
-
 _Note: Interactive, pan and zoom with the buttons located in the bottom right:_
 
 ```mermaid
