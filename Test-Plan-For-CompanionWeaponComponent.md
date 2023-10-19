@@ -58,7 +58,9 @@ Expected Output: The calculated rotation angle should be approximately -135 degr
 # Mock Objects
 
 `Entity mockCompanionEntity = mock(Entity.class);`
-`when(mockCompanionEntity.getPosition()).thenReturn(new Vector2(0, 0)); 
+
+`when(mockCompanionEntity.getPosition()).thenReturn(new Vector2(0, 0)); `
+
 `when(mockCompanionEntity.getScale()).thenReturn(new Vector2(1, 1));`
 
 `EntityPlacementService mockEntityPlacementService = mock(EntityPlacementService.class);`
