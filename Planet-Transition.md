@@ -6,6 +6,9 @@ In planetary transitioning, there are 2 major ways of causing this. Using a pre-
 
 *Note:* Please note that the registering of the `GameStateObserver` into `ServiceLocator` and the creation of a `GdxGame` is included here in the example code for completeness but in most usage instances the Observer will already be registered, and the game will be parsed in as a parameter or attribute and as such are not required.
 
+# UML
+<img width="531" alt="Screenshot 2023-10-19 at 2 25 20 AM" src="https://github.com/UQcsse3200/2023-studio-2/assets/101665084/772137d8-691b-4396-9fae-2e116546534c">
+
 # Pre-existing transition methods:
 
 ## Space Map:
