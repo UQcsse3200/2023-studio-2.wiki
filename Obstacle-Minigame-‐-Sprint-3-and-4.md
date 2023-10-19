@@ -82,5 +82,12 @@ has to be set to PhyiscsLayer.SHIP while the float number 0.5 is used to specify
 
 ## Access Minigame Through SpaceNavigationScreen
 * A button on the top left right corner can open the space minigame. The first idea about this implementation of this is spawning the minigame right after the use decide to move to next planet. However, the minigame was too laggy with this implementation and hard to control the ship. Therefore this was fixed into an optional mechanism, if player want to play the minigame they can click on the button. Complete the minigame will help players to move on the next planet. 
+
+<img width="1252" alt="ship button press" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/a1de26b0-227e-463a-b510-0d40c5448418">
+
+1. First, press "F" key on keyboard near the ship
+
+
+
 ## Assets
 * Assets moved to assets/levels/obstacleGameAssets.json, which can be accessed by FileLoader loading into game/areas/map_config/MiniGameAssetsConfig.java
