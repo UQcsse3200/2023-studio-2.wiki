@@ -34,11 +34,15 @@ All proposed changes were implemented, with some minor additions including a red
 
 ## Sprint 4:
 
-New weapons and tools were added in Sprint 4, which required the Upgrade Tree to be updated. Each item was placed in its respective slot (melee, ranged, buildable) within the tree. The layout of the tree was also updated, as nodes were beginning to collide as increased amount of items were added. This was done by restructuring the tree, and slightly modifying node X,Y spacing, as well as the overall window size to give the user a more visually pleasing display. Costs for nodes were also updated to reflect their effectiveness in terms of damage for weapons, or total build cost for buildables. This balances upgrades so that the most expensive items within the tree are based on their node depth, as well as the aforementioned item-specific metrics. Overall, this was to ensure progression made sense, and so that the user feels a sense of achievement when unlocking a high-level item as they take much longer to acquire.
+New weapons and tools were added in Sprint 4, which required the Upgrade Tree to be updated. Each item was placed in its respective slot (melee, ranged, buildable) within the tree. The layout of the tree was also updated, as nodes were beginning to collide as increased amount of items were added. This was done by restructuring the tree, and slightly modifying node X, Y spacing, as well as the overall window size to give the user a more visually pleasing display. Costs for nodes were also updated to reflect their effectiveness in terms of damage for weapons, or total build cost for buildables. This balances upgrades so that the most expensive items within the tree are based on their node depth, as well as the aforementioned item-specific metrics. Overall, this was to ensure progression made sense, and so that the user feels a sense of achievement when unlocking a high-level item as they take much longer to acquire.
 
 **Final Implementation**:
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/53aca063-23ca-4ed7-b982-71912c960d22)
+
+_Tooltips updated to reflect ammo cost_
+
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/67e20195-78d1-473d-963c-dedb7cd763ca)
 
 
 # How to use it
