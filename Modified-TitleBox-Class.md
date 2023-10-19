@@ -130,6 +130,11 @@ To use the `TitleBox` class in your LibGDX game, follow these steps:
 
 The full code implementation can be found in `TitleBox.java`.
 
+## UML Diagram
+
+<img width="475" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/104201585/86a70ea0-7d8d-40a9-96b6-6ea424e172a9">
+
+
 ## Contributors
 
 - Yash Mittal (@YashMitttal} (s4823869)
