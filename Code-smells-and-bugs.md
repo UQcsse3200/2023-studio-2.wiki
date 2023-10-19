@@ -19,7 +19,7 @@ By analysing our Studio's codebase on Sonarcloud, we noticed that we had many po
 - This commit addressed all code smells within the player components.
 - The intention of this commit was only to remove code smells
 
-[Pull #485: Numerous more commits addressing the removal of code smells]():
+[Pull #485: Numerous more commits addressing the removal of code smells](https://github.com/UQcsse3200/2023-studio-2/pull/485/):
 - The following commit addressed some of the code smells present in game/components/companion/. [Link to commit](https://github.com/UQcsse3200/2023-studio-2/pull/485/commits/0c05ad550799169ea6471816bb330dbc3881bb41)
 - The following commit also addressed companion related code smells (including companion, companion weapons, companion configs and companion factories) [Link to commit](https://github.com/UQcsse3200/2023-studio-2/pull/485/commits/6218de07ed23a93b28f71f566ca80202f68b4444)
 - This commit targeted unused variable declarations, unused import statements and commented out code, in various files [Link to commit](https://github.com/UQcsse3200/2023-studio-2/pull/485/commits/1e3925e4bea56bb2c85793e722abcf04753d3bfa)
