@@ -70,8 +70,6 @@ _Game: Counter Strike: Global Offensive_
 
 #### Final Sprint 3 Design
 
-_Note: updated as of 29/09/2023_
-
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/66c5aa7f-8d1b-4343-a06c-56d540cb8749)
 
 ### Sprint 4:
