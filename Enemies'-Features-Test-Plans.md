@@ -135,3 +135,35 @@ For all Boss Functionality Demonstration, Please [click here](Enemy Wiki) and ch
   - Create target entity and set its position within game.
   - Create a new entity, and add the AITaskComponent with a new SpawnAttackTask which has the maximum number of entities spawned as 10 and priority of 10.
   - Assert that the priority is equal to 10.
+
+**Test 3**
+
+**Objective:** Ensure that enemies are not spawned outside of the game area.
+- **Methodology:** Test through user testing.
+  - Start GdxGame
+  - Walk to necromancer enemy which has SpawnAttackTask and make it run to edge of game area.
+  - Wait for the necromancer to spawn entities.
+  - Ensure that entities are only spawned within game area and game does not crash.
+  - Repeat steps 2-4 on each side of game area.
+
+**Test 4**
+
+**Objective:** Ensure that enemies are not spawned outside of the game area.
+- **Methodology:** Test through user testing.
+  - Start GdxGame
+  - Walk to necromancer enemy which has SpawnAttackTask and make it run to edge of game area.
+  - Wait for the necromancer to spawn entities.
+  - Ensure that only 5 enemies are spawned.
+  - Kill 1 enemy.
+  - Ensure necromancer only spawns 1 enemy.
+  - Repeat steps 5 and 6 four times, increasing the number of enemies killed by 1 each cycle.
+
+**Test 5**
+
+**Objective:** Ensure enemies are spawned by necromancer enemies with correct positioning.
+- **Methodology:** Test through user testing.
+  - Start GdxGame
+  - Walk to necromancer enemy.
+  - Position yourself randomly within range of enemy.
+  - Ensure that if the y distance between player and enemy is greater than the x distance, that enemies are spawned to the left or right of necromancer. Otherwise, they should be spawned above and below.
+  - Repeat steps 3 and 4.
