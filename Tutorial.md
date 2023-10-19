@@ -14,7 +14,7 @@ To access the tutorial, players can click the **tutorial** button on the main me
 This section will introduce players to basic movement controls.
 
 ### Actions
-1. **Walking**: Use the W, A, S, and D keys to move your character. Watch the video below for a visual demonstration of character movement.
+1. **Player Movement**: Use the W, A, S, and D keys to move your character. Watch the video below for a visual demonstration of character movement.
 
 
 https://github.com/UQcsse3200/2023-studio-2/assets/78434240/4d283d4c-5963-4b1b-82a6-1816f819b679
@@ -66,18 +66,18 @@ Once you've mastered attacking, move on to the Structure Section.
 This section guides players on placing, picking up, and healing structures.
 
 ### Actions
-1. **Select Hammer**: Choose the hammer with the 3 key.
+1. **Select Hammer**: Choose the hammer by selecting key "3" on your keyboard.
 
 
 https://github.com/UQcsse3200/2023-studio-2/assets/78434240/69144f3b-cd05-4c6e-ba71-dd167d0874e4
 
 
-2. **Select and Place Dirt Wall**: Choose the dirt wall from the menu and place the dirt wall by clicking the left mouse button.
+2. **Select and Place Dirt Wall**: Select the dirt wall from the menu and place the dirt wall by clicking the left mouse button.
 
 https://github.com/UQcsse3200/2023-studio-2/assets/78434240/44631fc7-9f13-47a2-a9bd-f05e6db76bee
 
 
-3. **Upgrade Wall**: Upgrade the wall to stone wall, select the stone wall from Structure Picker and click on the dirt wall to upgrade it.
+3. **Upgrade Wall**: Upgrade the wall to a stone wall, select the stone wall from Structure Picker and click on the dirt wall to upgrade it.
 
 
 https://github.com/UQcsse3200/2023-studio-2/assets/78434240/79aa3dc1-3472-4f22-a961-2984b5a0e05d
@@ -106,7 +106,7 @@ Once you are confident with structure interactions, proceed to the Resource Sect
 This section covers resource management and resource usage.
 
 ### Actions
-1. **Select and Place Extractor**: Choose the extractor through the structure menu and place the extractor on the ore deposit.
+1. **Select and Place Extractor**: Select the extractor through the structure menu and place the extractor on the ore deposit.
 
 
 https://github.com/UQcsse3200/2023-studio-2/assets/78434240/e2c48770-bf4f-4cf5-9958-c23bf2cb4128
