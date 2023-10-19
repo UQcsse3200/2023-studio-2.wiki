@@ -59,4 +59,4 @@ This [video](https://www.youtube.com/watch?v=fdk6DP8cwzY&ab_channel=rach) provid
 
 ## **UpgradeTree close Button Sound Effects**
 
-## **Weapon's Functionality Sound Effects **
+## **Weapon's Functionality Sound Effects**
