@@ -38,6 +38,8 @@ New weapons and tools were added in Sprint 4, which required the Upgrade Tree to
 
 **Final Implementation**:
 
+_Note, all ranged weapons and Dirt Wall are unlocked_
+
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/94519823/53aca063-23ca-4ed7-b982-71912c960d22)
 
 _Tooltips updated to reflect ammo cost_
