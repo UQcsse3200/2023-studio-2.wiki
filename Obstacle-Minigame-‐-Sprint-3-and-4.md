@@ -10,6 +10,7 @@ once health goes below or equal to 0
 Additional stuff added in Sprint 4:
 1. Retry button
 2. Access minigame through SpaceNavigationScreen
+3. Assets moved to assets/levels/obstacleGameAssets.json
 
 # Description
 Stats such as fuel and health are modified in the ShipActions class. Here, they are initialized to be fuel=20 and health=1 for 
@@ -65,3 +66,6 @@ has to be set to PhyiscsLayer.SHIP while the float number 0.5 is used to specify
 ## Retry Button
 
 ## Access Minigame Through SpaceNavigationScreen
+
+## Assets
+* Assets moved to assets/levels/obstacleGameAssets.json, which can be accessed by FileLoader loading into game/areas/map_config/MiniGameAssetsConfig.java
