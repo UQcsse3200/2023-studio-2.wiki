@@ -1,4 +1,4 @@
-# Objectives
+# Overview
 
 The test plan for the` CompanionPowerupActivationDisplay` component is designed to ensure the correct functionality and reliability of the UI element responsible for displaying and activating powerups in a game. The component interacts with the `powerup inventory` and offers a user-friendly interface for powerup selection.
 
@@ -27,6 +27,12 @@ Verify that the UI component initialises correctly and sets up its components pr
 # Mock Objects 
 `@Mock`
 `private CompanionPowerupInventoryComponent powerupInventory;`
+
+# Conclusion
+
+The test plan for the `CompanionPowerupActivationDisplay` component has been designed to comprehensively assess the functionality and reliability of the user interface (UI) element responsible for displaying and activating powerups in the game. The testing process covered various aspects, including initialization, powerup activation, event handling, boundary cases, performance, exception handling, usability, and documentation.
+
+
 
 # Contributers
 
