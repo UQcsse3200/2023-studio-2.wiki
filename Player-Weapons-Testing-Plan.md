@@ -71,4 +71,4 @@ This was done to test:
  - Animation and sprite directionality for each weapon
  - Movement of the animation makes sense in the context of the weapon
 
-A video of this manual testing can be seen [here]https://www.youtube.com/watch?v=to5noU7FdmY.
+A video of this manual testing can be seen [here](https://www.youtube.com/watch?v=to5noU7FdmY).
