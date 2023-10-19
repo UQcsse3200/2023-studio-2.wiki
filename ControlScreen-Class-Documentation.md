@@ -8,7 +8,7 @@
 4. [Usage](#usage)
 5. [Methods](#methods)
 6. [Example](#example)
-7. [Contributing](#contributing)
+7. [Contributors](#contributors)
 
 ## Introduction
 
@@ -193,3 +193,5 @@ The implementation for this can be found in `ControlGameArea` and `ControlsScree
 
 ## Contributors
 
+- Yash Mittal (@YashMitttal} (s4823869)
+- Dev Gupta (@DRG31) (xdrgx)
