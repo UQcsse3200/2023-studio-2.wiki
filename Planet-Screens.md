@@ -87,7 +87,8 @@ Below is an example of two new planets with the name `"Mars"` and `"Jupiter"` wh
   ]
 }
 ```
-
+## UML 
+![Image 19-10-23 at 2 02 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140509506/6eba7668-b94e-461c-bc79-570054b5e0fa)
 
 ## Changing displayed game area
 The switching of the current displayed GameArea is a simple feat merely requiring a method call to the new areas name on the PlanetScreen. This name is the name given in the `level.json` config file and can be used anywhere that has access to the `GdxGame`.
@@ -115,5 +116,4 @@ game.getScreen().setCurrentArea("caves");
 
 # Transitioning between planets either using the Space Map, return button, or manually whilst storing their state is outlined [here](Planet-Transition).
 
-# UML 
-![Image 19-10-23 at 2 02 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140509506/6eba7668-b94e-461c-bc79-570054b5e0fa)
+
