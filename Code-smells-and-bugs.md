@@ -11,6 +11,10 @@ By analysing our Studio's codebase on Sonarcloud, we noticed that we had many po
 - This commit addressed code smells in multiple classes created by various teams in the Studio.
 - Although the purpose of this commit was primarily to address bug fixes, some code smells were inadvertently fixed during the process.
 
+[Pull #485: Large number of code smells addressed](https://github.com/UQcsse3200/2023-studio-2/pull/485/commits/6b108b4bb9a1903202aca64872f994ad71c062a2):
+- This commit used SonarLint add on in IntelliJ to identify and eliminate code smells in a wide variety of classes.
+
+
 [Pull #485: Removed all code smells from game/components/player/.](https://github.com/UQcsse3200/2023-studio-2/pull/485/commits/48aff6e18b5eddf821f428d606799732c30408aa):
 - This commit addressed all code smells within the player components.
 - The intention of this commit was only to remove code smells
