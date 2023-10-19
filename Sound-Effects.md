@@ -30,7 +30,7 @@ Dodging sound of the player is trigger when player press `SPACEBAR` to Dodge and
 
 
 
-### **Upgrade Tree Button**
+### **UpgradeTree Button**
 
 Upgrade Tree is a Button on `Planet` screen plays the sound when player press `mouse click` on it. This button when click will open the weapon upgrade window to upgrade weapons. This is how sound is been triggered for Upgrade Tree button selection in the given code Snippet.
 
@@ -38,6 +38,15 @@ Upgrade Tree is a Button on `Planet` screen plays the sound when player press `m
 
 `upgradeTree` in given above code snippet is way of mentioning the audio file which is been implemented in .json file and `playSound` is a way of calling _**Sound Component**_ which handles the audio files.
 
+
+### **UpgradeTree close Button**
+
+UpgradeTree close button is inside of UpgradeTree Button on `Planet` screen which plays the sound when player press `mouse click` on it. This button when click will close the weapon upgradeTree window. This is how sound is been triggered for Upgrade Tree button selection in the given code Snippet.
+<img width="563" alt="Screenshot 2023-10-19 at 12 20 28" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/7fab271c-5f68-49dc-b03c-2251e3064ba7">.
+
+The above method in the given code snippet has been implemented in `UpgradeTree` class which triggers the sound when called in `UpgradeDisplay` class. below code snippet defines the methods call.
+
+<img width="484" alt="Screenshot 2023-10-19 at 12 19 37" src="https://github.com/UQcsse3200/2023-studio-2/assets/85483796/7dad4240-6fa8-463c-822d-86cc1450f5f2">.
 
 
 
