@@ -87,30 +87,36 @@ Here is an example config file.
 {
   "toolConfigs": {
     "com.csse3200.game.components.structures.tools.BasicWallTool": {
-      "level": 0,
       "name": "Dirt Wall",
+      "description": "A sturdy wall made of dirt for basic protection!",
       "cost": {
         "Durasteel": 25
       },
-      "texture": "images/structure-icons/wall.png"
+      "texture": "images/structure-icons/wall.png",
+      "ordering": 2,
+      "range": 8.0
     },
     "com.csse3200.game.components.structures.tools.IntermediateWallTool": {
-      "level": 0,
       "name": "Stone Wall",
+      "description": "Upgrade to stone for enhanced durability against attacks!",
       "cost": {
         "Durasteel": 50
       },
-      "texture": "images/structure-icons/stone_wall.png"
+      "texture": "images/structure-icons/stone_wall.png".
+      "ordering": 2,
+      "range": 8.0
     }
   }
 }
 ```
 ## Properties
 The key for each entry (e.g. `com.csse3200.game.components.structures.tools.BasicWallTool`) must point to a class inheriting from `Tool`. The values following the class name contain the properties for that particular tool. You must define:
-- level - this specifies what level the StructureToolPicker must be in order to show the tool as an option.
 - name - this specified the display name to use for the tool.
+- description - the description for the tool used in the unlock menu.
 - cost - this specifies the cost associated with the tool. This may be per use, per structure placed, or used another way as defined in the specified `Tool` class.
 - texture - this points to a png file containing the icon to use for this tool.
+- ordering - the order the tool should appear in the hotbar.
+- range - how far away the tool can be used.
 
 ## Adding your own
 To add your own tool to the StructureToolPicker, you must first create a `Tool` ([see here](./Tool)). Once a `Tool` is created, you can then add a new entry to the config by creating a new key value entry within `toolConfigs`, where the key is the long name of your new `Tool` class, and the value is an object containing the properties [here](#properties).
