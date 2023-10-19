@@ -64,6 +64,12 @@ has to be set to PhyiscsLayer.SHIP while the float number 0.5 is used to specify
 
 # Additional Stuff added in Sprint 4
 ## Retry Button
+<img width="1252" alt="retry1" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/4fc9b468-187c-455f-a90e-04792e46f4a1">
+
+* The retry button is on the top right. Once clicked, the minigame will restart with a new map
+(mainly new distribution for asteroids, enemies and exit goal)
+* 
+
 
 ## Access Minigame Through SpaceNavigationScreen
 
