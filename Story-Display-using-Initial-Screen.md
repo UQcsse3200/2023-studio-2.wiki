@@ -55,8 +55,8 @@ One of the key features of the `InitialScreenDisplay` class is the text animatio
 
 ### Final Output 
 
-![Screenshot 2023-09-14 at 12 51 05 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140570495/748954da-2cbe-4159-bd86-268fa8da5490)
-![Screenshot 2023-09-14 at 12 50 30 PM](https://github.com/UQcsse3200/2023-studio-2/assets/140570495/bb72d393-afe6-4b75-bdf9-88d1bd4318f5)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/c73ef32c-add7-498a-a71a-f5d0629d819f)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/c997d978-0ef9-4dcc-ab4d-0255a1cfa5da)
 
 
 ## Dependencies
