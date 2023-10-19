@@ -7,6 +7,9 @@
 5. There are no Game Over scenario yet for debugging purposes, the label on the top left will simply show current health and additional text
 once health goes below or equal to 0
 6. All space obstacle minigame entity creation moved to MinigameObjectFactory from ObstacleFactory in entities/factories.
+Additional stuff added in Sprint 4:
+1. Retry button
+2. Access minigame through SpaceNavigationScreen
 
 # Description
 Stats such as fuel and health are modified in the ShipActions class. Here, they are initialized to be fuel=20 and health=1 for 
@@ -56,3 +59,9 @@ has to be set to PhyiscsLayer.SHIP while the float number 0.5 is used to specify
 
 1. Calling the ship entity's ShipActions hit() method
 2. Apply a knockback force on the ship
+
+
+# Additional Stuff added in Sprint 4
+## Retry Button
+
+## Access Minigame Through SpaceNavigationScreen
