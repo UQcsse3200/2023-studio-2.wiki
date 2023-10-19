@@ -91,6 +91,10 @@ has to be set to PhyiscsLayer.SHIP while the float number 0.5 is used to specify
 
 2. Enter the space navigation screen, the top right will be the space minigame button. Press it and play the space minigame
 
+<img width="1251" alt="ship exit" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/c76a467b-041b-477a-858b-e0e0d016dac6">
+
+3. Find the exit goal (by distance indicator on the bottom of screen), enter the exit goal to complete the minigame
+
 
 
 ## Assets
