@@ -9,9 +9,7 @@ The spawner can be further configured to adjust the wave delay and the spawn rat
 The spawner entity is created like any other structural entity in the `StructureFactory`. The entity is created with a component called `SpawnerComponent`, which allows the component to access the game time and update the spawner by placing the enemy onto the gameArea via the `ServiceLocator`.
 
 To adjust the amount of enemies to spawn, it is required to change the quantities in the `spawner.json` file on each level config, where each wave has three spawning types. The spawner will spawn these enemies in the order of the numbers in the json list every tick rate. An example of the json file can be seen below:
-
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/7c867357-8cad-4843-ab3e-a480667d8664)
-
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/138426092/0cb8ca60-add6-4ddd-912f-7f14c881e14b)
 
 ## Usage
 
