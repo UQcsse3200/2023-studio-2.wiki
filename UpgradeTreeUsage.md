@@ -76,6 +76,7 @@ Therefore, for Sprint 4 as detailed in future directions, spacing nodes without 
 
 _Note: Interactive, pan and zoom with the buttons located in the bottom right:_
 
+```mermaid
 classDiagram
     
     UpgradeDisplay --|> Window
@@ -172,3 +173,5 @@ classDiagram
     Entity "*" *-- "1" UpgradeTree: has
     Component <|-- InventoryComponent
     Component <|-- UpgradeTree
+
+```
