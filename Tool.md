@@ -246,3 +246,128 @@ To utilise the class, you must extend it and implement the `createStructure` met
 ```
 
 ## Current Tools
+Below is a UML class diagram showing all the different tools in the game and how they all relate to eachother.
+```mermaid
+classDiagram
+    class Comparable {
+        <<interface>>
+    }
+
+    class Tool {
+        <<abstract>>
+        cost : ObjectMap
+        -ordering : int
+        -range : float
+        -texture : String
+        Tool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        + interact(player : Entity, position : GridPoint2)
+        performInteraction(player : Entity, position : GridPoint2)
+        canInteract(player : Entity, position : GridPoint2) ToolResponse
+        + getCost() ObjectMap
+        + getTexture() String
+        + getOrdering() int
+        + equals(obj : Object) boolean
+        + compareTo(o : Tool) int
+    }
+
+    Comparable <|.. Tool
+
+    class PlacementTool {
+        <<abstract>>
+        snapX : int
+        snapY : int
+        PlacementTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        + interact(player : Entity, position : GridPoint2)
+        performInteraction(player : Entity, position : GridPoint2)
+        canInteract(player : Entity, position : GridPoint2) ToolResponse
+        createStructure(player : Entity) PlaceableEntity
+        + getSnapPosition(position : GridPoint2) GridPoint2
+        + isPositionValid(position : GridPoint2) ToolResponse
+        + hasEnoughResources() ToolResponse
+    }
+
+    Tool <|-- PlacementTool
+
+    class HealTool {
+        +HealTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        performInteraction(player : Entity, position : GridPoint2)
+        canInteract(player : Entity, position : GridPoint2) ToolResponse
+        - playerHasEnoughResources(requiredResources : Map) boolean
+        - deductResources(requiredResources : map)
+    }
+
+    Tool <|-- HealTool
+
+    class ReplacementTool {
+        <<abstract>>
+        -mustReplace : boolean
+        ReplacementTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        ReplacementTool(cost : ObjectMap, range : float, texture : String, ordering : int, mustReplace : boolean)
+        performInteraction(player : Entity, position : GridPoint2)
+        canInteract(player : Entity, position : GridPoint2) ToolResponse
+        createStructure(player : Entity) PlaceableEntity
+        + isPositionValid(position : GridPoint2) ToolResponse
+    }
+
+    PlacementTool <|-- ReplacementTool
+
+    class BasicWallTool {
+        +BasicWallTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        +createStructure(player : Entity) PlaceableEntity
+    }
+
+    PlacementTool <|-- BasicWallTool
+
+    class GateTool {
+        +GateTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        +createStructure(player : Entity) PlaceableEntity
+    }
+
+    PlacementTool <|-- GateTool
+
+    class TurretTool {
+        +TurretTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        +createStructure(player : Entity) PlaceableEntity
+    }
+
+    PlacementTool <|-- TurretTool
+    
+    class AdvTurretTool {
+        +AdvTurretTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        +createStructure(player : Entity) PlaceableEntity
+    }
+
+    PlacementTool <|-- AdvTurretTool
+    
+    class LandmineTool {
+        +AdvTurretTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        +createStructure(player : Entity) PlaceableEntity
+    }
+
+    PlacementTool <|-- LandmineTool
+    
+    class ExplosiveBarrelTool {
+        +AdvTurretTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        +createStructure(player : Entity) PlaceableEntity
+    }
+
+    PlacementTool <|-- ExplosiveBarrelTool
+
+    class IntermediateWallTool {
+        +IntermediateWallTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        +createStructure(player : Entity) PlaceableEntity
+        + isPositionValid(position : GridPoint2) ToolResponse
+    }
+
+    ReplacementTool <|-- IntermediateWallTool
+
+    class ExtractorTool {
+        +IntermediateWallTool(cost : ObjectMap, range : float, texture : String, ordering : int)
+        +createStructure(player : Entity) PlaceableEntity
+        + isPositionValid(position : GridPoint2) ToolResponse
+    }
+
+    ReplacementTool <|-- ExtractorTool
+```
+
+From this diagram, you can see the root `Tool` class being inherited by every other tool, and then the specialisation classes also being inherited by a subset of tools.
