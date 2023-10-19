@@ -17,4 +17,4 @@ The contents of the spawner can only be changed in the spawner component. So to 
 
 ## Future development
 
-In Sprint 4 the spawner will look to have the ability of adjusting its enemies to spawn and the spawn delay by accessing a config. Which will make it easier for the game dev to change the game difficulties depending on the map configurations. And since the spawner contents determine the difficulty of the stages, it will be better for the game dev to adjust the map configs and the spawner to read the configs and spawn the enemies that correspond to the configurations.
+For future development past Sprint 4, the Spawner could be extended so that an arbitrary number of waves and types of enemies could be summoned as wished. More than 3 types of enemies would be able to be spawned within a single waves, and waves could surpass 3 waves, perhaps extend to 10 waves. Durations of waves could be increased or decreased depending on what the developer requires, to change the pacing of the game.
