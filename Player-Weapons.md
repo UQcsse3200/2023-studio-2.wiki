@@ -3,6 +3,7 @@ Player Weapons allow the player to deal damage, the player uses weapons be press
 Each weapon has a type either Melee or ranged and this determines which slot the weapon is used in.
 Each slot has its own ammo with melee having a maximum of 30 and ranged a maximum of 10 these can be reloaded by pressing Q.
 
+Weapons Testing is done according to the [weapon test plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Weapons-Testing-Plan).
 
 # Implementation
 ## Config implementation:
@@ -25,7 +26,6 @@ Each time the player attacks an array of Entity integer pairs are generated from
 
 Weapon ammo is implemented in the players inventory component which holds a max ammo, current ammo and a cooldown for each slot. With ammo usage for an attack being defined in a config file. The player is unable to use an attack if it would make their ammo negative or if their cool down has not fully reset for the current weapon. A cool down for a slot is only decreased if the player has that slot equipped.
 
-
 # Weapons in the Game:
 
 There are currently 5 functional melee weapons implemented, this consists of three swing attacks
@@ -42,7 +42,7 @@ The Next available is the katana which is similar to the wrench but does more da
 The player then has two options, this first is the bee string weapon which is a burst of swords in the attack direction.
 
 ![image](https://github.com/UQcsse3200/2023-studio-2/assets/133844906/580640e8-8789-4687-bb3d-411ece324185)
-![image](https://github.com/UQcsse3200/2023-studio-2/assets/133844906/a6a3fc4b-c3ef-47ff-9a32-ee803b117ed3)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/133844906/46f8f092-90f0-4622-8f1c-c493e56481a9)
 
 And the second option is a laser sword which has a short charging animation before a quick swing
 
