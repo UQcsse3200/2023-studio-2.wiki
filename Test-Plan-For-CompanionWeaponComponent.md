@@ -69,7 +69,7 @@ Expected Output: The calculated rotation angle should be approximately -135 degr
 
 # Contributors 
 
-Gaurika Diwan (@gaurikadiwan)[@gaurikadiwan](https://github.com/gaurikadiwan)
+Gaurika Diwan [@gaurikadiwan](https://github.com/gaurikadiwan)
 
 
 
