@@ -90,3 +90,80 @@ _Sprint 4 Implementation: Ranged weapons equipped_
 
 ## Testing plan
 `PlayerInventory` and `PlayerInventoryDisplay` have been tested in accordance with the [Player Inventory Testing Plan](https://github.com/UQcsse3200/2023-studio-2/wiki/Player-Inventory-Testing-Plan)
+
+## UML Class Diagram
+
+```mermaid
+## UML Diagram
+
+_Note: Interactive, pan and zoom with the buttons located in the bottom right:_
+
+```mermaid
+classDiagram
+
+
+    InventoryDisplayComponent --|> UIComponent : extends
+    UIComponent --|> RenderComponent : extends
+    InventoryDisplayComponent o-- StructureToolPicker : uses
+    
+    Entity "*" *-- "1" InventoryComponent: has
+    Entity "*" *-- "1" UpgradeTree: has
+    Component <|-- InventoryComponent
+    Component <|-- UpgradeTree
+
+    InventoryDisplayComponent ..> Observer 
+    Observer "observes" --* Subject
+    Subject <-- InventoryComponent
+    InventoryDisplayComponent --> InventoryComponent
+
+    class InventoryDisplayComponent {
+        +makeTable(): void
+        +makeHotbar(): void
+        +updateButtonColor(Button, WeaponType): void
+        +equipEvent(): void
+        +selectIndex(int): void
+        +show(): void
+        +hide(): void
+        +create(): void
+    }
+
+    class UpgradeTree {
+        +getUnlockedWeaponsConfigs(): List<WeaponConfig>
+    }
+
+    class InventoryComponent {
+        +getEquippedWeapons(): List<WeaponType>
+        +getConfigs(): WeaponConfigs
+        +replaceSlotWithWeapon(String, WeaponType): void
+        +changeEquipped(WeaponType): void
+    }
+
+    class Entity {
+        +getComponent(Class<T>): T
+        +getEvents(): EventSystem
+    }
+
+    class RenderComponent {
+
+    }
+
+    class UIComponent {
+        +create(): void
+    }
+
+    class Component {
+
+    }
+
+    class Observer {
+        <<interface>>
+        +update()
+    }
+
+    class Subject {
+        +attach(Observer)
+        +detach(Observer)
+        +notifyObservers()
+    }
+
+```
