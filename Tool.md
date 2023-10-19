@@ -9,14 +9,29 @@ To create a new tool, you should first include and inherit from `Tool`. You must
 include com.csse3200.game.components.structures.tools.Tool;
 
 public class ExampleTool extends Tool {
-    public Tool(ObjectMap<String, Integer> cost) {
-        super(cost);
+    protected ExampleTool(ObjectMap<String, Integer> cost, float range, String texture, int ordering) {
+        super(cost, range, texture, ordering);
     }
 
+     /**
+     * Returns whether the player can interact at the given position.
+     * @param player - the player attempting to interact.
+     * @param position - the position to interact.
+     * @return whether the player can interact at the position.
+     */
+    protected ToolResponse canInteract(Entity player, GridPoint2 position) {
+       // implement conditional logic here
+       return ToolResponse.valid();
+    }
+
+    /**
+     * Peforms the tools interaction at the given position.
+     * @param player - the player using the tool.
+     * @param position - the position to use the tool.
+     */
     @Override
-    public boolean interact(Entity player, GridPoint2 position) {
+    protected abstract void performInteraction(Entity player, GridPoint2 position);
         // implement interact logic here
-        return true;
     }
 }
 ```
@@ -26,64 +41,206 @@ Once a new tool has been implemented, you must add it to the `structure_tools.js
 Here is an example of a tool within the game. The HealTool is used to heal entities.
 ```java
 public class HealTool extends Tool {
-    public HealTool(ObjectMap<String, Integer> cost) {
-        super(cost);
+    
+    ...
+
+    public HealTool(ObjectMap<String, Integer> cost, float range, String texture, int ordering) {
+        super(cost, range, texture, ordering);
     }
 
     @Override
-    public boolean interact(Entity player, GridPoint2 position) {
+    protected ToolResponse canInteract(Entity player, GridPoint2 position) {
+        var validity = super.canInteract(player, position);
+
+        if (!validity.isValid()) {
+            return validity;
+        }
+
         // For checking whether the player has clicked on an entity
         Entity clickedEntity = determineSelectedEntity(position);
-
+        // If no entity is clicked, return false
         if (clickedEntity == null) {
-            return false;
+            return new ToolResponse(PlacementValidity.INVALID, "No structure to heal");
         }
 
         // For checking whether the clicked entity has a CombatStatsComponent
         CombatStatsComponent combatStats = clickedEntity.getComponent(CombatStatsComponent.class);
-
-        if (combatStats == null) {
-            return false;
+        // If the clicked entity does not have a CombatStatsComponent, return false
+        if (combatStats == null || combatStats.getMaxHealth() == 0) {
+            return new ToolResponse(PlacementValidity.INVALID, "Cannot be healed");
         }
 
-        // For setting the health of the clicked entity to 100
-        combatStats.setHealth(combatStats.getMaxHealth());
-        return true;
+        int healAmount = combatStats.getMaxHealth() - combatStats.getHealth();
+
+        float healPercent = (float) healAmount / combatStats.getMaxHealth();
+
+        if (healPercent == 0) {
+            return new ToolResponse(PlacementValidity.INVALID, "Already full health");
+        }
+
+        // Calculate the healing cost based on the current health deficit'
+        requiredResources = new HashMap<>();
+
+        // retrieve cost of component
+        var costComponent = clickedEntity.getComponent(CostComponent.class);
+
+        // if placed with tool, this should never evaluate to true, however better safe than sorry ;)
+        if (costComponent == null) {
+            return new ToolResponse(PlacementValidity.INVALID, "Cannot be healed");
+        }
+
+        for (var costEntry : costComponent.getCost()) {
+            requiredResources.put(Resource.valueOf(costEntry.key), (int)Math.ceil(costEntry.value * healPercent));
+        }
+
+        // Check if the player has enough resources for healing
+        if (!playerHasEnoughResources(requiredResources)) {
+            return new ToolResponse(PlacementValidity.INVALID, "Not enough resources");
+        }
+
+        return ToolResponse.valid();
     }
 
-    private Entity determineSelectedEntity(GridPoint2 position) {
-        return ServiceLocator.getStructurePlacementService().getStructureAt(position);
+    @Override
+    protected void performInteraction(Entity player, GridPoint2 position) {// Deduct the required resources
+        deductResources(requiredResources);
+
+        Entity clickedEntity = determineSelectedEntity(position);
+
+        CombatStatsComponent combatStats = clickedEntity.getComponent(CombatStatsComponent.class);
+        // For setting the health of the clicked entity to 100
+        combatStats.setHealth(combatStats.getMaxHealth());
     }
+
+    ...
+
 }
 ```
 # Specialised Abstract Classes
-Currently there exists one specialised abstract class which you can implement instead to provide some additional base functionality. This is the `PlacementTool`.
+Some additional abstract classes inheriting from Tool have been implemented to implement repeated logic across multiple tools.
 ## PlacementTool
-`PlacementTool` is an abstract `Tool` class which implements the interact method to place a structure at the interacted position.
+`PlacementTool` is an abstract `Tool` class which implements the `performInteraction` and `canInteract` methods to place a structure at the interacted position.
 ```java
+    /**
+     * Places the structure returned by createStructure() at the given position.
+     *
+     * @param player - the player interacting with the tool.
+     * @param position - the position to place the structure.
+     */
     @Override
-    public boolean interact(Entity player, GridPoint2 position) {
-        if (!isPositionValid(position)) {
-            return false;
-        }
-
-        if (!hasEnoughResources()) {
-            return false;
-        }
-
+    protected void performInteraction(Entity player, GridPoint2 position) {
         PlaceableEntity newStructure = createStructure(player);
         newStructure.addComponent(new CostComponent(cost));
 
-        ServiceLocator.getStructurePlacementService().placeStructureAt(newStructure, position, false, false);
+        ServiceLocator.getStructurePlacementService().placeStructureAt(newStructure, position);
+    }
 
-        return true;
+    /**
+     * Returns ToolResponse.valid() if the position is not occupied and the player
+     * has insufficient resources, otherwise returns an invalid response.
+     *
+     * @param player - the player attempting to interact.
+     * @param position - the position to interact.
+     * @return whether the position can be interacted with.
+     */
+    @Override
+    protected ToolResponse canInteract(Entity player, GridPoint2 position) {
+        var validity = super.canInteract(player, position);
+
+        if (!validity.isValid()) {
+            return validity;
+        }
+
+        var positionValidity = isPositionValid(position);
+        if (!positionValidity.isValid()) {
+            return positionValidity;
+        }
+
+        var resourceValidity = hasEnoughResources();
+        if (!resourceValidity.isValid()) {
+            return resourceValidity;
+        }
+
+        var entity = createStructure(player);
+
+        var component = entity.getComponent(JoinableComponent.class);
+
+        if (component != null) {
+            var canPlace = component.canPlaceAt(position);
+
+            if (!canPlace) {
+                return new ToolResponse(PlacementValidity.INVALID_POSITION, "Invalid structure join");
+            }
+        }
+
+        return ToolResponse.valid();
     }
 ```
 
-In turn, it instead requires you to implement the abstract method `createEntity(Entity player)` in a base class. This method should return a new instance of the structure to place. See this implementation in the BasicWallTool as an example.
+In turn, it instead requires you to implement the abstract method `createStructure(Entity player)` in a base class. This method should return a new instance of the structure to place. See this implementation in the BasicWallTool as an example.
 ```java
     @Override
     public PlaceableEntity createStructure(Entity player) {
         return BuildablesFactory.createWall(WallType.basic, player);
     }
+```
+### ReplacementTool
+`PlacementTool` is an abstract `PlacementTool` class which override the `performInteraction` and `isPositionValid` methods to place a structure at the interacted position.
+```java
+    /**
+     * If a structure exists at the given position, replaces it, otherwise if the tool
+     * is configured to allow structures to be placed without replacement,
+     * places the new structure at the given position.
+     *
+     * @param player - the player interacting with the tool.
+     * @param position - the position to place the structure.
+     */
+    @Override
+    public void performInteraction(Entity player, GridPoint2 position) {
+        PlaceableEntity newStructure = createStructure(player);
+        newStructure.addComponent(new CostComponent(cost));
+
+        // get the left-most and bottom-most position of the structure to replace
+        var existingStructure = structurePlacementService.getStructureAt(position);
+
+        if (existingStructure != null) {
+            var placePosition = structurePlacementService.getStructurePosition(existingStructure);
+
+            ServiceLocator.getStructurePlacementService().replaceStructureAt(newStructure, placePosition);
+        } else if (!mustReplace) {
+            ServiceLocator.getStructurePlacementService().placeStructureAt(newStructure, position);
+        }
+    }
+
+    /**
+     * Checks whether the structure can be placed at the given position.
+     * This only returns an invalid ToolResponse if the tool is configured to
+     * require a structure to replace.
+     *
+     * @param position - the position the structure is trying to be placed at.
+     * @return whether the structure can be placed at the given position.
+     */
+    @Override
+    public ToolResponse isPositionValid(GridPoint2 position) {
+        if (!mustReplace) {
+            return ToolResponse.valid();
+        }
+
+        // can only place if clicked on a structure
+        var existingStructure = structurePlacementService.getStructureAt(position);
+
+        return existingStructure != null ? ToolResponse.valid()
+                : new ToolResponse(PlacementValidity.INVALID_POSITION, "No structure to replace");
+    }
+```
+
+To utilise the class, you must extend it and implement the `createStructure` method.
+```java
+    /**
+     * Creates the structure to be placed. This must be implemented in subclasses to function.
+     *
+     * @param player - the player placing the structure.
+     * @return the structure to be placed.
+     */
+    public abstract PlaceableEntity createStructure(Entity player);
 ```
