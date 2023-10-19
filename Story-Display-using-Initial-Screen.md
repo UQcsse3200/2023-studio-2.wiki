@@ -73,3 +73,5 @@ One of the key features of the `InitialScreenDisplay` class is the text animatio
 
 - Aniket Gupta [@aniketgupta17](https://github.com/aniketgupta17)
 
+- Neil Barigye [@neil-nb](https://github.com/neil-nb)
+
