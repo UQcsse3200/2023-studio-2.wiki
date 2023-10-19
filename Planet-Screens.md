@@ -114,3 +114,6 @@ game.getScreen().setCurrentArea("caves");
 ```
 
 # Transitioning between planets either using the Space Map, return button, or manually whilst storing their state is outlined [here](Planet-Transition).
+
+# UML 
+![Image 19-10-23 at 2 02 AM](https://github.com/UQcsse3200/2023-studio-2/assets/140509506/6eba7668-b94e-461c-bc79-570054b5e0fa)
