@@ -87,6 +87,10 @@ has to be set to PhyiscsLayer.SHIP while the float number 0.5 is used to specify
 
 1. First, press "F" key on keyboard near the ship
 
+<img width="1188" alt="ship nav button" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/f465c592-70e9-4ad2-9b95-53f27e52355c">
+
+2. Enter the space navigation screen, the top right will be the space minigame button. Press it and play the space minigame
+
 
 
 ## Assets
