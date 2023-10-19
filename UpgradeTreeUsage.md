@@ -78,99 +78,70 @@ _Note: Interactive, pan and zoom with the buttons located in the bottom right:_
 
 ```mermaid
 classDiagram
+
+
+    InventoryDisplayComponent --|> UIComponent : extends
+    UIComponent --|> RenderComponent : extends
+    InventoryDisplayComponent o-- StructureToolPicker : uses
     
-    UpgradeDisplay --|> Window
-
-    class UpgradeDisplay {
-        -WINDOW_WIDTH_SCALE: float
-        -WINDOW_HEIGHT_SCALE: float
-        -SIZE: float
-        -MATERIALS_FORMAT: String
-        -inputOverrideComponent: InputOverrideComponent
-        -upgradeBench: Entity
-        -materialsLabel: Label
-        -weaponConfigs: WeaponConfigs
-        -player: Entity
-        -skin: Skin
-        -structureTools: ToolsConfig
-        -structurePicker: StructureToolPicker
-        -trees: List<UpgradeNode>
-        -shapeRenderer: ShapeRenderer
-        -nodeYSpacing: float
-        -nodeXSpacing: float
-        +createUpgradeDisplay(): UpgradeDisplay
-        -buildTrees(): void
-        -createTitleTable(): Table
-        -createUpgradeButtons(): Group
-        -createAndPositionNodes(UpgradeNode, float, float, Group, int): void
-        -drawBoxBackground(UpgradeNode): void
-        -drawLines(UpgradeNode): void
-        -setupWindowDimensions(): void
-        -createTextureRegionDrawable(String, float): TextureRegionDrawable
-        -createExitButton(): Table
-        -createMaterialsLabel(): Table
-        -createTooltipLabel(Table, String, String): void
-        -createTooltip(UpgradeNode): Tooltip<Table>
-        -createWeaponTooltip(Table, UpgradeNode): void
-        -createToolTooltip(Table, UpgradeNode): void
-        -createWeaponButtons(UpgradeNode, float, float): ImageButton
-        -createCostButtons(UpgradeNode, ImageButton): TextButton
-        -lockItem(UpgradeNode, UpgradeTree, ImageButton): Image
-        -equipItem(UpgradeNode): ChangeListener
-        -unlockWeapon(UpgradeNode, UpgradeTree, ImageButton, Image, TextButton): ChangeListener
-        -handleWeaponUnlocking(UpgradeNode, UpgradeTree, ImageButton, Image, TextButton): void
-        -exitUpgradeTree(): void
-        +remove(): boolean
-        +drawBackground(Batch, float, float, float): void
-    }
-
-    class UpgradeNode {
-        +getChildren(): List<UpgradeNode>
-        +getX(): float
-        +getY(): float
-        +getDepth(): int
-        +getWeaponType(): WeaponType
-        +getConfig(): Object
-        +getName(): String
-        +getNodeCost(): int
-        +getParent(): UpgradeNode
-    }
-
-    class UpgradeTree {
-        +subtractMaterials(int): void
-        +isWeaponUnlocked(String): boolean
-        +getMaterials(): int
-        +unlockWeapon(String): void
-    }
-    
-    class WeaponConfigs {
-
-    }
-    class ToolConfigs {
-
-    }
-    
-    class InventoryComponent {
-        +getEquippedWeapons(): ArrayList<WeaponType>
-        +replaceSlotWithWeapon(SlotType, WeaponType): void
-    }
-    
-    class Entity {
-
-    }
-
-    class FileLoader {
-
-    }
-
-    UpgradeDisplay "1" o-- "1..*" UpgradeNode: uses
-    UpgradeDisplay "*" o-- "1" FileLoader: loads weapon/tool configs
-    UpgradeNode "*" o-- "1" UpgradeTree: interacts
-    FileLoader "1" o-- "*" WeaponConfigs
-    FileLoader "1" o-- "*" ToolConfigs
-    UpgradeDisplay "1" *-- "1" Entity: uses
     Entity "*" *-- "1" InventoryComponent: has
     Entity "*" *-- "1" UpgradeTree: has
     Component <|-- InventoryComponent
     Component <|-- UpgradeTree
+
+    InventoryDisplayComponent ..> Observer 
+    Observer "observes" --* Subject
+    Subject <-- InventoryComponent
+    InventoryDisplayComponent --> InventoryComponent
+
+    class InventoryDisplayComponent {
+        +makeTable(): void
+        +makeHotbar(): void
+        +updateButtonColor(Button, WeaponType): void
+        +equipEvent(): void
+        +selectIndex(int): void
+        +show(): void
+        +hide(): void
+        +create(): void
+    }
+
+    class UpgradeTree {
+        +getUnlockedWeaponsConfigs(): List<WeaponConfig>
+    }
+
+    class InventoryComponent {
+        +getEquippedWeapons(): List<WeaponType>
+        +getConfigs(): WeaponConfigs
+        +replaceSlotWithWeapon(String, WeaponType): void
+        +changeEquipped(WeaponType): void
+    }
+
+    class Entity {
+        +getComponent(Class<T>): T
+        +getEvents(): EventSystem
+    }
+
+    class RenderComponent {
+
+    }
+
+    class UIComponent {
+        +create(): void
+    }
+
+    class Component {
+
+    }
+
+    class Observer {
+        <<interface>>
+        +update()
+    }
+
+    class Subject {
+        +attach(Observer)
+        +detach(Observer)
+        +notifyObservers()
+    }
+
 ```
