@@ -115,3 +115,12 @@ For all Boss Functionality Demonstration, Please [click here](Enemy Wiki) and ch
   - Wait for boss to spawn on map, assuming the spawner already exists on map.
   - Walk towards Ranged Boss, and see multiple projectiles firing out of boss
   - 3 Projectiles should be firing periodically
+
+## Sprint 4
+### Test Plan For Spawn Attack Task/Necromancer 
+**Test 1**
+**Objective:** Task should be inactive when it does not need to spawn enemies.
+- **Methodology:** Test through J unit testing.
+  - Mock a GdxGame
+  - Create target entity and set its position within game.
+  - Create a new entity, and add the AITaskComponent with a new SpawnAttackTask which has the maximum number of entities spawned as 0.
