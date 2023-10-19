@@ -42,4 +42,4 @@ This wiki page provides documentation for  classes and its associated test cases
 
 ## Contributors
 
-- [Your Name](https://github.com/your-github-profile)
+- [Jival Kapoor](https://github.com/jivalx)
