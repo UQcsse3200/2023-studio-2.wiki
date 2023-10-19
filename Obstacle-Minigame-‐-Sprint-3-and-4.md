@@ -95,6 +95,14 @@ has to be set to PhyiscsLayer.SHIP while the float number 0.5 is used to specify
 
 3. Find the exit goal (by distance indicator on the bottom of screen), enter the exit goal to complete the minigame
 
+<img width="852" alt="ship new game" src="https://github.com/UQcsse3200/2023-studio-2/assets/79640786/523faa23-fce9-4b75-b90f-e11b8e2c548c">
+
+4. Once the minigame is completed, the player will move on to the next map
+
+
+* Movement Buttons Reminder: WASD for movement and (Not recommended in current laggy state) "B" for break, "V" for release break.
+* Current fuel is adjusted to be 1000 for lowering the difficulty (required in current laggy state of the game)
+
 
 
 ## Assets
