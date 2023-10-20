@@ -314,8 +314,10 @@ https://github.com/UQcsse3200/2023-studio-2/assets/138426092/73e5418d-9f3d-4bd9-
 # Future Development
 - bug fixes
 - animations and audio for a better gaming experience
-
-
+# Component Interactions (Sprint 4)
+<p align="center">
+<img align="center" width="1200" src="https://github.com/UQcsse3200/2023-studio-2/assets/138426092/1fbc6528-68de-4011-8142-4f142b3111a6">
+</p>
 
 
 
