@@ -1,4 +1,4 @@
-# **Sprint 1-3**
+# **Sprint 1-4**
 ## **Introduction**
 
 In the game, the extractor minigame feature is designed as an immersive experience that allows players to repair extractor by clicking on it. The core of the extractor mini-game is a racing mini-game in which players must repair as quickly as possible to avoid affecting their schedule or causing more damage to the enemy during the repair.
@@ -77,3 +77,18 @@ else due to incident trouble have not been pushed to the main in sprint 3
 <img width="695" alt="RelatedInput components" src="https://github.com/UQcsse3200/2023-studio-2/assets/140684413/22e8ed49-762e-4063-a42c-926859af87b0">
 
 ps UML is the sprint 3 version while the code is not pushed due to some reason
+
+## Junit test
+[ExtractorWindowTest.java](source/core/src/test/com/csse3200/game/ExtractorWindowTest.java)
+
+[ExtractorGameAreaTest.java](source/core/src/test/com/csse3200/game/areas/ExtractorGameAreaTest.java)
+
+[ExtractorScreenTest.java](source/core/src/test/com/csse3200/game/screens/ExtractorScreenTest.java)
+
+[ExtinguisherInputComponentTest.java](source/core/src/test/com/csse3200/game/input/ExtinguisherInputComponentTest.java)
+
+[FireInputComponentTest.java](source/core/src/test/com/csse3200/game/input/FireInputComponentTest.java)
+
+[HoleInputComponentTest.java](source/core/src/test/com/csse3200/game/input/HoleInputComponentTest.java)
+
+[SpannerInputComponentTest.java](source/core/src/test/com/csse3200/game/input/SpannerInputComponentTest.java)
