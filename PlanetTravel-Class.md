@@ -1,6 +1,6 @@
 # PlanetTravel Class
 
-`PlanetTravel` is a class responsible for managing travel between planets and storing information about the current game state. It is part of the `com.csse3200.game.services` package and is used in the `GdxGame` project.
+`PlanetTravel` is a class responsible for managing travel between planet and storing information about the current game state. It is part of the `com.csse3200.game.services` package and is used in the `GdxGame` project.
 
 ## Table of Contents
 - [Introduction](#introduction)
