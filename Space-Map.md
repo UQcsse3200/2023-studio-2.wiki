@@ -9,7 +9,7 @@ Below is an image of the space map when you interact with the spaceship on Earth
 
 **Note:** The stars have a twinkling effect, and are randomly placed to add variation and an interesting background visual to make it seem more lively and dynamic.    
 
-![Image of what Navigation Map looks like](https://github.com/UQcsse3200/2023-studio-2/blob/8cfdad404bcf06d9fb12edd74e08ec1ff9f8f646/source/core/assets/images/navigationmap/wiki/first_view.png)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/89776901-b74c-42c6-ba44-edf1ce579295)
 
 
 ## Where to next?
@@ -17,13 +17,15 @@ To highlight to the player which planets they can click on to travel to there ar
 
 ### Arrows:
 The most obvious of these is the visual chain arrows between planets. All of the arrows are greyed out except for the one in between the current planet and the next destination. This draws the player's eyes towards it and allows them to easily identify which planets are different from the rest.
-![4 Planets in Chain](https://github.com/UQcsse3200/2023-studio-2/blob/8cfdad404bcf06d9fb12edd74e08ec1ff9f8f646/source/core/assets/images/navigationmap/wiki/4_planet_chain.png)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/7bdcd526-13f3-42e4-ba92-a6f616a5f4e9)
 
 ### Hover Scale
 The other method is the usage of a slight scaling hover effect when the player mouses over planets. When their mouse tracks over the current or next planets their images scale up seeming to jump up out towards them indicating that they can select these planets, this effect does not occur when they do this over the other planets that they cannot select, immediately identifying where they can and can't click. Whilst this effect might seem subtle, during gameplay it is very clear and noticeable.    
 
 Below is a comparison between the sprites before it has been hovered over (left), and whilst it is currently being hovered over (right).    
 
-![Comparison of Hover](https://github.com/UQcsse3200/2023-studio-2/blob/8cfdad404bcf06d9fb12edd74e08ec1ff9f8f646/source/core/assets/images/navigationmap/wiki/comparison_of_hover.png)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/d9e02ff8-b6ef-48f1-b6c8-1a719bf72aaf)
+![image](https://github.com/UQcsse3200/2023-studio-2/assets/140381186/c5c40dd2-4edd-44a3-8429-30f4583060da)
+
 
 
