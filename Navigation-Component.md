@@ -1,5 +1,5 @@
 # Introduction
-The Navigation component in our game is responsible for managing navigation between different areas or planets. It allows players to explore the game world by interacting with various planets or locations. This wiki page provides an overview of the Navigation component and its associated classes.
+The Navigation component in our game is responsible for managing navigation between different areas or planets. It allows players to explore the game world by interacting with various planets or locations. This wiki page provides an overview of the Navigation component and its associated classes
 
 # Overview
 The Navigation component utilizes LibGDX's scene2d.ui framework to create interactive UI elements representing planets or locations.
