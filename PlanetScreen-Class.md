@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The `PlanetScreen` class is a component of game codebase, responsible for representing individual planets in the game with their corresponding game areas. It manages the generation of game areas, player movement, and various game-related services.
+The `PlanetScreen` class is a component of game codebase, responsible for representing individual planets in the game with their corresponding game areas. It manages the generation of game areas, player movement, and various game-related services
 
 ## Class Overview
 
