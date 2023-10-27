@@ -6,7 +6,8 @@ The [Pause Button](https://github.com/UQcsse3200/2023-studio-2/issues/511) will 
 # Design
 The final design chosen for the pause button was drawn to emulate a metal panel with screws, in order to match the aesthetics of the spaceship and therefore align with the [Game Design](https://github.com/UQcsse3200/2023-studio-2/wiki/Game-Design-Document-%E2%80%90-Studio-2-Escaping-Earth) objective. The text for the title and buttons was the chosen font of [Kenvector Future Thin](https://eng.m.fontke.com/font/221147122/download/). The design can be seen below:
 
-<img width="478" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/140563158/fd2a414f-9084-4714-822a-4c8c46b2c81e">
+<img width="478" alt="image" src="https://github.com/UQcsse3200/2023-studio-2/assets/101425469/d7fb8024-26cf-4dae-8b6b-e37364110c9d">
+
 
 
 # Key Components for Pause Functionality
